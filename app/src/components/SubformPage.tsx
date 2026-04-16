@@ -554,7 +554,7 @@ export default function SubformPage({
           </DialogHeader>
 
           {/* 主表字段 */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 py-2">
+          <div className="grid grid-cols-1 sm:grid-cols-4 gap-4 py-2">
             {fields.map(f => (
               <div key={f.key} className={f.type === 'textarea' ? 'sm:col-span-2' : ''}>
                 <Label className="mb-1.5 block text-sm font-medium">
