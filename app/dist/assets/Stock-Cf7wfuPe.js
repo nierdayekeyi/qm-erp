@@ -1,0 +1,1 @@
+import{j as r}from"./index-sSm26qTX.js";import{A as t,S as o}from"./AggregatePage-BPecdqGJ.js";import"./vendor-react-CZYYmKVy.js";import"./vendor-libs-p9vE_ngd.js";import"./db-BpcRXjUt.js";function s(){return r.jsx(t,{config:o.库存报表})}export{s as default};

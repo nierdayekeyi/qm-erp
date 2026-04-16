@@ -1,25 +1,21 @@
 import SubformPage from '@/components/SubformPage';
 
 const mainFields = [
+  { key: '选择客户', label: '选择客户', type: 'button' as const },
   { key: '单位名称', label: '单位名称', required: true, width: 120 },
   { key: '订单编号', label: '订单编号', required: true, width: 120 },
   { key: '是否现金客户', label: '是否现金客户', width: 100 },
-  { key: '按钮', label: '按钮', width: 100 },
   { key: '客户名称', label: '客户名称', required: true, width: 120 },
-  { key: '客户名称-主键', label: '客户名称-主键', width: 100 },
   { key: '门店', label: '门店', width: 100 },
   { key: '销售日期', label: '销售日期', type: 'date' as const, width: 120 },
   { key: '客户品牌', label: '客户品牌', required: true, width: 100 },
-  { key: '修改客户品牌', label: '修改客户品牌', width: 120 },
   { key: '城市', label: '城市', required: true, width: 80 },
-  { key: '配货员', label: '配货员', width: 100 },
   { key: '手机号码', label: '手机号码', width: 120 },
   { key: '附加说明', label: '附加说明', type: 'textarea' as const },
   { key: '跟单组', label: '跟单组', required: true, width: 100 },
   { key: '内部说明', label: '内部说明', type: 'textarea' as const },
   { key: '合计数量', label: '合计数量', type: 'number' as const, width: 80, readOnly: true },
   { key: '合计金额', label: '合计金额', type: 'number' as const, width: 100, readOnly: true },
-  { key: '收款信息', label: '收款信息', width: 120 },
   { key: '收款金额', label: '收款金额', type: 'number' as const, width: 100 },
   { key: '此前应收', label: '此前应收', type: 'number' as const, width: 100 },
   { key: '录单时间', label: '录单时间', type: 'date' as const, width: 120 },
@@ -67,6 +63,15 @@ export default function Page() {
       fields={mainFields}
       subform={subformConfig}
       listFields={listFields}
+      selectCustomerConfig={{
+        fills: {
+          '客户名称': 'name',
+          '客户品牌': 'brand',
+          '城市': 'city',
+          '手机号码': 'phone',
+          '是否现金客户': 'cashCustomer',
+        },
+      }}
       erpHooks={{
         noField: '订单编号',
         quantityField: '合计数量',

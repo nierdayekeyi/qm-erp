@@ -15,7 +15,7 @@ import { generateBillNo, calculateSubformTotal, calculateSubformAmount, handleRe
 export interface FieldConfig {
   key: string;
   label: string;
-  type?: 'text' | 'number' | 'date' | 'select' | 'textarea' | 'money';
+  type?: 'text' | 'number' | 'date' | 'select' | 'textarea' | 'money' | 'button';
   width?: number;
   options?: { label: string; value: string }[];
   required?: boolean;
@@ -26,6 +26,12 @@ export interface SubformConfig {
   key: string;          // 存储在主记录上的 key，如 "items"
   label: string;        // 子表标题，如 "服装销售明细"
   fields: FieldConfig[];
+}
+
+// 客户/往来单位选择配置
+export interface SelectCustomerConfig {
+  // 选择后填充到表单的字段映射 { 表单字段名: API返回字段名 }
+  fills: Record<string, string>;
 }
 
 // ── 业务钩子类型 ────────────────────────────────────────────────
@@ -56,6 +62,8 @@ interface SubformPageProps {
   canEdit?: boolean;
   canDelete?: boolean;
   defaultSortKey?: string;
+  // 客户选择配置（传入则表单显示"选择客户"按钮）
+  selectCustomerConfig?: SelectCustomerConfig;
   // ERP业务钩子
   erpHooks?: ErpHooks;
 }
@@ -332,6 +340,7 @@ export default function SubformPage({
   listFields,
   canAdd = true, canEdit = true, canDelete = true,
   defaultSortKey,
+  selectCustomerConfig,
   erpHooks,
 }: SubformPageProps) {
   const {
@@ -350,6 +359,50 @@ export default function SubformPage({
   const [subformMaximized, setSubformMaximized] = useState(false);
   const [page, setPage] = useState(1);
   const pageSize = 20;
+
+  // 客户选择弹窗
+  const [customerOpen, setCustomerOpen] = useState(false);
+  const [customerList, setCustomerList] = useState<any[]>([]);
+  const [customerLoading, setCustomerLoading] = useState(false);
+  const [customerSearch, setCustomerSearch] = useState('');
+
+  const openCustomerPicker = async () => {
+    setCustomerOpen(true);
+    setCustomerSearch('');
+    setCustomerLoading(true);
+    try {
+      const res = await fetch('/api/crud/basic_contacts');
+      const json = await res.json();
+      // 过滤出客户类型
+      const customers = (Array.isArray(json) ? json : []).filter(
+        (c: any) => c.contactType === '客户'
+      );
+      setCustomerList(customers);
+    } catch {
+      setCustomerList([]);
+    } finally {
+      setCustomerLoading(false);
+    }
+  };
+
+  const handleSelectCustomer = (c: any) => {
+    if (selectCustomerConfig?.fills) {
+      setFormData(prev => {
+        const next = { ...prev };
+        Object.entries(selectCustomerConfig.fills).forEach(([formKey, apiKey]) => {
+          next[formKey] = c[apiKey] ?? '';
+        });
+        return next;
+      });
+    }
+    setCustomerOpen(false);
+  };
+
+  const filteredCustomers = customerSearch.trim()
+    ? customerList.filter((c: any) =>
+        c.name?.toLowerCase().includes(customerSearch.toLowerCase())
+      )
+    : customerList;
 
   // 列表中显示的主表字段
   const displayFields = useMemo(() => {
@@ -636,6 +689,57 @@ export default function SubformPage({
         </CardContent>
       </Card>
 
+      {/* 客户选择弹窗 */}
+      <Dialog open={customerOpen} onOpenChange={setCustomerOpen}>
+        <DialogContent className="max-w-2xl max-h-[70vh] flex flex-col">
+          <DialogHeader>
+            <DialogTitle>选择客户</DialogTitle>
+          </DialogHeader>
+          <div className="relative flex-1 min-h-0">
+            <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400" />
+            <Input
+              placeholder="搜索客户名称..."
+              value={customerSearch}
+              onChange={e => setCustomerSearch(e.target.value)}
+              className="pl-10 mb-3"
+              autoFocus
+            />
+            {customerLoading ? (
+              <div className="text-center py-8 text-gray-400">加载中...</div>
+            ) : filteredCustomers.length === 0 ? (
+              <div className="text-center py-8 text-gray-400">暂无客户数据</div>
+            ) : (
+              <div className="overflow-auto max-h-[50vh] border rounded-md">
+                <table className="w-full text-sm">
+                  <thead className="sticky top-0 bg-gray-50">
+                    <tr className="border-b">
+                      <th className="px-3 py-2 text-left text-gray-500 font-medium">客户名称</th>
+                      <th className="px-3 py-2 text-left text-gray-500 font-medium">品牌</th>
+                      <th className="px-3 py-2 text-left text-gray-500 font-medium">城市</th>
+                      <th className="px-3 py-2 text-left text-gray-500 font-medium">手机</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {filteredCustomers.map((c: any) => (
+                      <tr
+                        key={c.id}
+                        className="border-b cursor-pointer hover:bg-blue-50 transition-colors"
+                        onClick={() => handleSelectCustomer(c)}
+                      >
+                        <td className="px-3 py-2 font-medium">{c.name ?? '-'}</td>
+                        <td className="px-3 py-2">{c.brand ?? '-'}</td>
+                        <td className="px-3 py-2">{c.city ?? '-'}</td>
+                        <td className="px-3 py-2">{c.phone ?? '-'}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )}
+          </div>
+        </DialogContent>
+      </Dialog>
+
       {/* 新建/编辑 Dialog */}
       <Dialog open={dialogOpen} onOpenChange={setDialogOpen}>
         <DialogContent className="max-w-[95vw] max-h-[90vh] overflow-y-auto">
@@ -646,16 +750,29 @@ export default function SubformPage({
           {/* 主表字段 */}
           <div className="grid grid-cols-1 sm:grid-cols-4 gap-4 py-2">
             {fields.map(f => (
-              <div key={f.key} className={f.type === 'textarea' ? 'sm:col-span-2' : ''}>
-                <Label className="mb-1.5 block text-sm font-medium">
-                  {f.label}{f.required && <span className="text-red-500 ml-0.5">*</span>}
-                </Label>
-                <FieldInput
-                  field={f}
-                  value={formData[f.key]}
-                  onChange={v => setFormData(prev => ({ ...prev, [f.key]: v }))}
-                />
-              </div>
+              f.type === 'button' ? (
+                <div key={f.key} className="flex items-end">
+                  <Button
+                    type="button"
+                    variant="outline"
+                    className="h-9"
+                    onClick={openCustomerPicker}
+                  >
+                    {f.label}
+                  </Button>
+                </div>
+              ) : (
+                <div key={f.key} className={f.type === 'textarea' ? 'sm:col-span-2' : ''}>
+                  <Label className="mb-1.5 block text-sm font-medium">
+                    {f.label}{f.required && <span className="text-red-500 ml-0.5">*</span>}
+                  </Label>
+                  <FieldInput
+                    field={f}
+                    value={formData[f.key]}
+                    onChange={v => setFormData(prev => ({ ...prev, [f.key]: v }))}
+                  />
+                </div>
+              )
             ))}
           </div>
 
