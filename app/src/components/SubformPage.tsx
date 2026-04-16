@@ -265,8 +265,8 @@ function SubformDrawer({ config, rows, onChange, open, onClose }: {
 
   return (
     <Drawer open={open} onOpenChange={(o) => !o && onClose()}>
-      <DrawerContent direction="right" className="data-[vaul-drawer-direction=right]:w-full data-[vaul-drawer-direction=right]:max-w-full data-[vaul-drawer-direction=right]:sm:max-w-full">
-        <DrawerHeader className="flex flex-row items-center justify-between">
+      <DrawerContent direction="right" className="right-0 top-0 bottom-0 w-full !max-w-full flex flex-col">
+        <DrawerHeader className="flex flex-row items-center justify-between shrink-0 border-b px-4 py-3">
           <DrawerTitle className="text-blue-700">{config.label}</DrawerTitle>
           <div className="flex items-center gap-2">
             <Button type="button" variant="outline" size="sm" className="gap-1 h-8 text-xs" onClick={addRow}>
@@ -285,9 +285,9 @@ function SubformDrawer({ config, rows, onChange, open, onClose }: {
           {rows.length === 0 ? (
             <div className="py-12 text-center text-gray-400">暂无明细，点击"添加行"</div>
           ) : (
-            <div className="overflow-auto max-h-[calc(100vh-120px)]">
+            <div className="overflow-auto h-full">
               <table className="w-full text-xs border-collapse">
-                <thead className="sticky top-0">
+                <thead className="sticky top-0 bg-white z-10">
                   <tr className="bg-blue-50 border-b">
                     <th className="px-3 py-3 text-left text-gray-600 w-10 font-medium">#</th>
                     {config.fields.map(f => (
