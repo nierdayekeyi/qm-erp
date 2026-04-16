@@ -1,0 +1,1 @@
+import{j as r}from"./index-CeytT5z1.js";import{A as t,S as o}from"./AggregatePage-B9OdJUGw.js";import"./vendor-react-CZYYmKVy.js";import"./vendor-libs-p9vE_ngd.js";import"./db-BpcRXjUt.js";function s(){return r.jsx(t,{config:o.销售款号表})}export{s as default};

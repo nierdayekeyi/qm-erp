@@ -2,7 +2,7 @@ import CrudPage, { CrudConfig } from '@/components/CrudPage';
 
 const config: CrudConfig = {
   title: '版号名称',
-  tableName: '版号名称',
+  tableName: 'tpl_names',
   columns: [
     { key: '版号类型', label: '版号类型', sortable: false },
     { key: '版号', label: '版号', sortable: false },

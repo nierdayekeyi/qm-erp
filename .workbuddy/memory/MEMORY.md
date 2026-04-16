@@ -22,11 +22,42 @@
 - 正确的 git commit：`baseline-20260416`（首次提交）
 - 修复权限后 curl http://127.0.0.1:80/ 应返回 200
 
+**SubformPage 客户选择弹窗（2026-04-16）**
+- 往来单位 API：`/api/crud/往来单位`（表名中文）
+- 过滤条件：字段名是 `contactType`（不是`单位类型`），过滤值为 `'客户'`
+- 搜索字段：`o.name`（API返回的字段是 `name`/`单位名称`，前端用 `name`）
+- 选中后填充映射通过 `selectCustomerConfig.fills` 配置
+- 表单字段 `城市` 对应的 API 字段是 `city`（字符串，非对象）
+
+**generic_records 表名对照（2026-04-16 最终确认）**
+⚠️ 修改前端 tableName 前必须先验证：curl http://127.0.0.1:3000/api/crud/{表名}
+
+| generic_records.storeName | 条数 | 说明 |
+|---|---|---|
+| basic_colors | 4 | 颜色管理 ✓ |
+| basic_composition | 2 | 成分管理 ✓ |
+| basic_safety_category | 2 | 安全技术类别 ✓ |
+| basic_style_type | 5 | 款式类型（不是版号名称）✓ |
+| basic_supplier | 5 | 供应商 ✓ |
+| exec_stds | 3 | 执行标准 ✓ |
+| fabrics | 15 | 面料 ✓ |
+| styles | 3 | 裁剪版号（Prisma表）✓ |
+| **tpl_names** | 2 | **★版号名称★（不是款式类型）** |
+| 款号颜色 | 14 | 款号颜色 ✓ |
+| 款号信息 | 1 | 款号信息 ✓ |
+| 款式类型 | 3 | 款式类型（不是版号名称）✓ |
+| 部位管理 | 5 | 部位管理 ✓ |
+| 面料成本及用料 | 3 | 面料成本及用料 ✓ |
+| 水洗标成分 | 2 | 水洗标成分 ✓ |
+| 执行标准管理 | 1 | 执行标准管理 ✓ |
+
+表名映射文件：`app/src/_tableMap.ts`
+
 **已知问题 & 解决方案**
 - nginx 返回 403：执行 chown www-data 即可
 - ImageUpload 导致白屏：暂时用 `type: 'text'`，图片功能待解决
-- 部位管理不显示：表名需确认（可能是 `basic_parts` 不是 `basic_part`）
-- 版号名称字段不显示：需确认 `fieldMap` 字段名与后端返回匹配
+- 版号名称 = `tpl_names`（不是款式类型，不是版号名称 literal 字符串）
+- 往来单位：Prisma 表 `contacts`，API path `/api/crud/往来单位`，过滤字段 `contactType`（值 `'客户'`）
 
 **简道云表单复制进度（2026-04-13）**
 - `basic_composition` (成分管理)：字段 `name` -> 前端映射 `成分名称`

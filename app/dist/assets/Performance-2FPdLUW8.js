@@ -1,0 +1,1 @@
+import{j as t}from"./index-CeytT5z1.js";import{C as r}from"./ChartPage-DzISE78Q.js";import"./vendor-react-CZYYmKVy.js";import"./vendor-libs-p9vE_ngd.js";import"./db-BpcRXjUt.js";function p(){return t.jsx(r,{title:"业绩分析"})}export{p as default};
