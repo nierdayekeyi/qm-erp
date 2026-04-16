@@ -265,7 +265,7 @@ function SubformDrawer({ config, rows, onChange, open, onClose }: {
 
   return (
     <Drawer open={open} onOpenChange={(o) => !o && onClose()}>
-      <DrawerContent direction="right" className="right-0 top-0 bottom-0 w-full !max-w-full flex flex-col">
+      <DrawerContent direction="right" className="!fixed !inset-0 !w-full !h-full !max-w-full !m-0 !rounded-none flex flex-col">
         <DrawerHeader className="flex flex-row items-center justify-between shrink-0 border-b px-4 py-3">
           <DrawerTitle className="text-blue-700">{config.label}</DrawerTitle>
           <div className="flex items-center gap-2">
