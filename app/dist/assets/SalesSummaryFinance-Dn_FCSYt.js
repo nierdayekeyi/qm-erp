@@ -1,1 +1,0 @@
-import{j as r}from"./index-BIWU9lAv.js";import{A as t,S as o}from"./AggregatePage-CEXwTHIx.js";import"./vendor-react-CZYYmKVy.js";import"./vendor-libs-DF5wnpzC.js";import"./db-BpcRXjUt.js";function s(){return r.jsx(t,{config:o.销售汇总表_财务})}export{s as default};

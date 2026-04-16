@@ -548,7 +548,7 @@ export default function SubformPage({
 
       {/* 新建/编辑 Dialog */}
       <Dialog open={dialogOpen} onOpenChange={setDialogOpen}>
-        <DialogContent className="max-w-4xl max-h-[90vh] overflow-y-auto">
+        <DialogContent className="max-w-[95vw] max-h-[90vh] overflow-y-auto">
           <DialogHeader>
             <DialogTitle>{editingItem ? `编辑${title}` : `新建${title}`}</DialogTitle>
           </DialogHeader>

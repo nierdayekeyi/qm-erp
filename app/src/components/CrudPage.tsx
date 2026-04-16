@@ -159,6 +159,89 @@ function ImageUpload({ value, onChange, maxImages = 4 }: ImageUploadProps) {
   );
 }
 
+// ============ 展开行子表单视图 ============
+function SubformView({ subform, data }: { subform: SubformConfig; data: any }) {
+  const { title, columns: subColumns, fields, secondSubform, dataField } = subform;
+  const subData = dataField ? (Array.isArray(data[dataField]) ? data[dataField] : []) : [];
+
+  return (
+    <div className="bg-white rounded border">
+      {/* 主子表 */}
+      <div className="p-3 border-b">
+        <div className="flex items-center justify-between mb-2">
+          <span className="text-sm font-medium text-gray-700">{title}</span>
+          <span className="text-xs text-gray-400">{subData.length} 条</span>
+        </div>
+        {subData.length > 0 ? (
+          <table className="w-full text-xs">
+            <thead>
+              <tr className="bg-gray-50">
+                {subColumns.map(col => (
+                  <th key={col.key} className="px-3 py-1.5 text-left font-medium text-gray-600 whitespace-nowrap">
+                    {col.label}
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {subData.map((row: any, idx: number) => (
+                <tr key={idx} className="border-t">
+                  {subColumns.map(col => (
+                    <td key={col.key} className="px-3 py-1.5 text-gray-800 whitespace-nowrap">
+                      {row[col.key] ?? '-'}
+                    </td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        ) : (
+          <p className="text-xs text-gray-400 text-center py-2">暂无数据</p>
+        )}
+      </div>
+
+      {/* 第二层子表 */}
+      {secondSubform && (() => {
+        const sub2Data = secondSubform.dataField ? (Array.isArray(data[secondSubform.dataField]) ? data[secondSubform.dataField] : []) : [];
+        return (
+          <div className="p-3">
+            <div className="flex items-center justify-between mb-2">
+              <span className="text-sm font-medium text-gray-700">{secondSubform.title}</span>
+              <span className="text-xs text-gray-400">{sub2Data.length} 条</span>
+            </div>
+            {sub2Data.length > 0 ? (
+              <table className="w-full text-xs">
+                <thead>
+                  <tr className="bg-gray-50">
+                    {secondSubform.columns.map(col => (
+                      <th key={col.key} className="px-3 py-1.5 text-left font-medium text-gray-600 whitespace-nowrap">
+                        {col.label}
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {sub2Data.map((row: any, idx: number) => (
+                    <tr key={idx} className="border-t">
+                      {secondSubform.columns.map(col => (
+                        <td key={col.key} className="px-3 py-1.5 text-gray-800 whitespace-nowrap">
+                          {row[col.key] ?? '-'}
+                        </td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            ) : (
+              <p className="text-xs text-gray-400 text-center py-2">暂无数据</p>
+            )}
+          </div>
+        );
+      })()}
+    </div>
+  );
+}
+
 export default function CrudPage({ config }: { config: CrudConfig }) {
   const {
     title,
@@ -745,6 +828,17 @@ export default function CrudPage({ config }: { config: CrudConfig }) {
         columns={columns}
         data={filtered}
         dataKey={dataKey}
+        expandedRowRender={config.subform ? (item) => {
+          const subData = item[dataKey] || item;
+          return (
+            <div className="space-y-4">
+              <SubformView
+                subform={config.subform!}
+                data={subData}
+              />
+            </div>
+          );
+        } : undefined}
         renderActions={(item) => (
           <>
             <Button variant="ghost" size="sm" className="h-8 w-8 p-0" onClick={() => handleEdit(item)}>

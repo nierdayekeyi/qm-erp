@@ -21,11 +21,13 @@ export interface DataTableProps {
   emptyText?: string;
   /** 数据字段路径，如 'data' 表示从 item.data 取值 */
   dataKey?: string;
+  /** 展开行渲染：返回展开区域的内容，传入当前行数据 */
+  expandedRowRender?: (item: any) => React.ReactNode;
 }
 
 const PAGE_SIZE_OPTIONS = [20, 40, 60, 80, 100, 120, 140, 160, 180, 200];
 
-export function DataTable({ columns, data, pageSize: defaultPageSize = 20, renderActions, emptyText = '暂无数据', dataKey }: DataTableProps) {
+export function DataTable({ columns, data, pageSize: defaultPageSize = 20, renderActions, emptyText = '暂无数据', dataKey, expandedRowRender }: DataTableProps) {
   // 获取字段值
   const getValue = (item: any, key: string) => {
     if (dataKey) {
@@ -37,6 +39,7 @@ export function DataTable({ columns, data, pageSize: defaultPageSize = 20, rende
   const [pageSize, setPageSize] = useState(defaultPageSize);
   const [sortKey, setSortKey] = useState<string | null>(null);
   const [sortDir, setSortDir] = useState<'asc' | 'desc'>('asc');
+  const [expandedId, setExpandedId] = useState<string | null>(null);
 
   const sorted = [...data].sort((a, b) => {
     if (!sortKey) return 0;
@@ -105,23 +108,47 @@ export function DataTable({ columns, data, pageSize: defaultPageSize = 20, rende
                   </td>
                 </tr>
               ) : (
-                paged.map((item, idx) => (
-                  <tr key={item.id || idx} className="border-b hover:bg-gray-50 transition-colors">
-                    <td className="px-4 py-2 text-gray-500">{(page - 1) * pageSize + idx + 1}</td>
-                    {columns.filter(col => col.show !== false).map(col => (
-                      <td key={col.key} className="px-4 py-2 whitespace-nowrap">
-                        {col.render ? col.render(getValue(item, col.key), item) : getValue(item, col.key)}
-                      </td>
-                    ))}
-                    {renderActions && (
-                      <td className="px-4 py-2">
-                        <div className="flex items-center justify-center gap-1">
-                          {renderActions(item)}
-                        </div>
-                      </td>
-                    )}
-                  </tr>
-                ))
+                paged.map((item, idx) => {
+                  const rowId = item.id || idx;
+                  const isExpanded = expandedId === rowId;
+                  return (
+                    <>
+                      <tr
+                        key={rowId}
+                        className={`border-b transition-colors ${expandedRowRender ? 'cursor-pointer hover:bg-gray-50' : ''} ${isExpanded ? 'bg-teal-50' : ''}`}
+                        onClick={() => expandedRowRender && setExpandedId(isExpanded ? null : rowId)}
+                      >
+                        <td className="px-4 py-2 text-gray-500">
+                          <div className="flex items-center gap-2">
+                            {expandedRowRender && (
+                              <span className={`text-gray-400 transition-transform ${isExpanded ? 'rotate-90' : ''}`}>▶</span>
+                            )}
+                            {(page - 1) * pageSize + idx + 1}
+                          </div>
+                        </td>
+                        {columns.filter(col => col.show !== false).map(col => (
+                          <td key={col.key} className="px-4 py-2 whitespace-nowrap">
+                            {col.render ? col.render(getValue(item, col.key), item) : getValue(item, col.key)}
+                          </td>
+                        ))}
+                        {renderActions && (
+                          <td className="px-4 py-2" onClick={e => e.stopPropagation()}>
+                            <div className="flex items-center justify-center gap-1">
+                              {renderActions(item)}
+                            </div>
+                          </td>
+                        )}
+                      </tr>
+                      {isExpanded && expandedRowRender && (
+                        <tr key={`${rowId}-expanded`} className="bg-teal-50/30">
+                          <td colSpan={columns.length + (renderActions ? 2 : 1)} className="px-4 py-3">
+                            {expandedRowRender(item)}
+                          </td>
+                        </tr>
+                      )}
+                    </>
+                  );
+                })
               )}
             </tbody>
           </table>

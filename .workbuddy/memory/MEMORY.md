@@ -14,7 +14,21 @@
 - 下拉数据源配置：`selectOptions: { fieldKey: { apiTable: '表名', fieldKey: '字段' } }`，CrudPage 自动处理
 - 款号颜色/款号信息合并（2026-04-16）：基于 Colors.tsx 合并所有字段，Info.tsx 和 Stats.tsx 已删除
 
-**ERP 数据库新增表（2026-04-15）**
+**服务器前端部署（2026-04-16）**
+- 目录：`/opt/erp/frontend/`
+- 部署命令：先 `sudo rm -rf /opt/erp/frontend` 清空，再 `scp -r app/dist/. ubuntu:/opt/erp/frontend/`，最后 `sudo chown -R www-data:www-data /opt/erp/frontend && sudo chmod -R 755 /opt/erp/frontend`
+- **禁止**分段复制 assets，会导致权限混乱和旧 chunk 残留
+- **正确流程**：本地 `npm run build` → 全量 scp → 一次性授权
+- 正确的 git commit：`baseline-20260416`（首次提交）
+- 修复权限后 curl http://127.0.0.1:80/ 应返回 200
+
+**已知问题 & 解决方案**
+- nginx 返回 403：执行 chown www-data 即可
+- ImageUpload 导致白屏：暂时用 `type: 'text'`，图片功能待解决
+- 部位管理不显示：表名需确认（可能是 `basic_parts` 不是 `basic_part`）
+- 版号名称字段不显示：需确认 `fieldMap` 字段名与后端返回匹配
+
+**简道云表单复制进度（2026-04-13）**
 - `basic_composition` (成分管理)：字段 `name` -> 前端映射 `成分名称`
 - `basic_safety_category` (安全技术类别管理)：字段 `name` -> 前端映射 `安全技术类别名称`
 - `部位管理`：字段 `name` -> 前端映射 `部位`（表名本身就是中文）

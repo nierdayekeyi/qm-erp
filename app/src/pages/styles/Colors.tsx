@@ -43,6 +43,10 @@ const config: CrudConfig = {
     { key: '款号', label: '款号', sortable: true },
     { key: '成本', label: '成本', sortable: true },
     { key: '生产状态', label: '生产状态', sortable: true },
+    { key: '裁剪版号', label: '裁剪版号' },
+    { key: '执行标准', label: '执行标准' },
+    { key: '安全技术类别', label: '安全类别' },
+    { key: '备注', label: '备注' },
     { key: '款式图片', label: '图片', render: (value: any) => {
       const arr = Array.isArray(value) ? value : [];
       return arr.length > 0 ? (
