@@ -1,0 +1,318 @@
+{
+  "_id": "69b9093270ed57cfc8a43248",
+  "appId": "69b9093170ed57cfc8a431cf",
+  "entryId": "5d3db45e938d0137f5e3612f",
+  "name": "重要事项审批申请单",
+  "content": {
+    "items": [
+      {
+        "description": null,
+        "label": "申请人",
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": false,
+          "allowBlank": true,
+          "type": "user",
+          "widgetName": "_widget_1564324992103",
+          "value": {
+            "_id": "100000000000000000000001",
+            "nickname": "当前用户"
+          },
+          "limit": {},
+          "valueOption": 0
+        }
+      },
+      {
+        "description": null,
+        "label": "抄送人",
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": true,
+          "type": "usergroup",
+          "widgetName": "_widget_1564324992139",
+          "value": []
+        }
+      },
+      {
+        "description": null,
+        "label": "标题",
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "text",
+          "widgetName": "_widget_1564324878411"
+        }
+      },
+      {
+        "description": null,
+        "label": "内容说明",
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "textarea",
+          "widgetName": "_widget_1564324878441"
+        }
+      },
+      {
+        "description": null,
+        "label": "图片",
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": true,
+          "type": "image",
+          "widgetName": "_widget_1564326583603",
+          "maxFileCount": 10,
+          "compressed": false,
+          "onlyCamera": false,
+          "watermark": false
+        }
+      },
+      {
+        "description": null,
+        "label": "附件",
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": true,
+          "type": "upload",
+          "widgetName": "_widget_1564326583618",
+          "maxFileCount": 10
+        }
+      },
+      {
+        "description": null,
+        "label": "审批结果",
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": true,
+          "type": "separator",
+          "widgetName": "_widget_1564326583788",
+          "lineStyle": "dashed"
+        }
+      },
+      {
+        "description": null,
+        "label": "审批说明",
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "textarea",
+          "widgetName": "_widget_1564326583854",
+          "value": "."
+        }
+      },
+      {
+        "description": null,
+        "label": "图片",
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": true,
+          "type": "image",
+          "widgetName": "_widget_1564326583802",
+          "maxFileCount": 10,
+          "compressed": false,
+          "onlyCamera": false,
+          "watermark": false
+        }
+      },
+      {
+        "description": null,
+        "label": "附件",
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": true,
+          "type": "upload",
+          "widgetName": "_widget_1564326583817",
+          "maxFileCount": 10
+        }
+      }
+    ],
+    "type": "form",
+    "validators": [],
+    "submitRule": 1,
+    "layout": "normal",
+    "widget_submit_rules": {},
+    "field_layout": [
+      "_widget_1564324992103",
+      "_widget_1564324992139",
+      "_widget_1564324878411",
+      "_widget_1564324878441",
+      "_widget_1564326583603",
+      "_widget_1564326583618",
+      "_widget_1564326583788",
+      "_widget_1564326583854",
+      "_widget_1564326583802",
+      "_widget_1564326583817"
+    ],
+    "layout_fields": []
+  },
+  "attr": {
+    "isPublic": false,
+    "hasExtParams": false,
+    "extParams": [],
+    "hasCoop": false,
+    "hasFlow": true,
+    "hasCache": false,
+    "flow": {
+      "designVer": [],
+      "flowVer": "1",
+      "verId": 1,
+      "versions": [
+        {
+          "ver": "1",
+          "theme": 1
+        }
+      ]
+    },
+    "parent": "5d3db84a8a2fce3fa7a43071",
+    "comment": {
+      "enable": false,
+      "channels": [
+        "site"
+      ]
+    },
+    "mobileLayout": {
+      "label": {
+        "layout": "vertical"
+      },
+      "description": {
+        "visible": true
+      }
+    },
+    "pcLayout": {
+      "label": {
+        "layout": "vertical"
+      },
+      "description": {
+        "visible": true
+      },
+      "input": {
+        "width": "normal"
+      }
+    },
+    "maxWidgetCount": 500,
+    "formEvents": [],
+    "isPublicData": false,
+    "publicOptAuth": {}
+  },
+  "is_system_form": false,
+  "dataPermOperations": [
+    {
+      "value": "flow_read",
+      "text": "查看"
+    },
+    {
+      "value": "flow_create",
+      "text": "添加"
+    },
+    {
+      "value": "flow_copy",
+      "text": "复制"
+    },
+    {
+      "value": "flow_update",
+      "text": "编辑"
+    },
+    {
+      "value": "flow_delete",
+      "text": "删除"
+    },
+    {
+      "value": "flow_transfer",
+      "text": "调整流程负责人"
+    },
+    {
+      "value": "flow_close",
+      "text": "结束流程"
+    },
+    {
+      "value": "flow_activate",
+      "text": "激活流程"
+    },
+    {
+      "value": "flow_batch_print",
+      "text": "批量打印"
+    },
+    {
+      "value": "flow_batch_update",
+      "text": "批量修改"
+    },
+    {
+      "value": "flow_export",
+      "text": "导出"
+    },
+    {
+      "value": "flow_import",
+      "text": "导入"
+    }
+  ],
+  "optAuthConfigPerm": {
+    "_widget_1564324992103": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1564324992139": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1564324878411": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1564324878441": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1564326583603": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1564326583618": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1564326583788": {
+      "visible": true,
+      "editable": false
+    },
+    "_widget_1564326583854": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1564326583802": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1564326583817": {
+      "visible": true,
+      "editable": true
+    }
+  },
+  "printList": [
+    {
+      "id": "system",
+      "name": "系统打印"
+    }
+  ],
+  "canSearchAllFields": true,
+  "relationshipList": [],
+  "syncFields": {}
+}

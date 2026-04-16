@@ -1,0 +1,41 @@
+{
+  "name": "款号颜色",
+  "fields": [
+    {
+      "label": "成衣供应商",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "产品分类",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "年份-季节",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "季节",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "款式类型",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "款号",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "成本",
+      "type": "number",
+      "required": true
+    }
+  ],
+  "count": 7
+}

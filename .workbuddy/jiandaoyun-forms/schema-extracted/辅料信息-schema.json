@@ -1,0 +1,21 @@
+{
+  "name": "辅料信息",
+  "fields": [
+    {
+      "label": "辅料名称",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "辅料供应商",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "备注说明",
+      "type": "text",
+      "required": false
+    }
+  ],
+  "count": 3
+}

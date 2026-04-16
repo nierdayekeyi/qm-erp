@@ -1,0 +1,20 @@
+[
+  {
+    "id": "msg-1776030401299-o374sk",
+    "from": "team-lead",
+    "to": "batch-basic-forms",
+    "type": "message",
+    "content": "进度汇报",
+    "timestamp": "2026-04-12T21:46:41.299Z",
+    "read": true
+  },
+  {
+    "id": "msg-1776030417431-e2hmwq",
+    "from": "team-lead",
+    "to": "batch-basic-forms",
+    "type": "message",
+    "content": "请汇报当前进度，完成了哪些文件？",
+    "timestamp": "2026-04-12T21:46:57.431Z",
+    "read": true
+  }
+]

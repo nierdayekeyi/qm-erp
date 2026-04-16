@@ -1,0 +1,69 @@
+{
+  "form": "最后发货时间",
+  "formId": "64ba369ad765720008e8f976",
+  "fields": [
+    {
+      "label": "客户名称",
+      "type": "text",
+      "name": "_widget_1689925274758",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "补单时间",
+      "type": "datetime",
+      "name": "_widget_1689925274759",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "城市",
+      "type": "text",
+      "name": "_widget_1689925274760",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "结账时间",
+      "type": "datetime",
+      "name": "_widget_1689926313473",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "已结账",
+      "type": "text",
+      "name": "_widget_1689926379088",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "未结账",
+      "type": "text",
+      "name": "_widget_1689926379091",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    }
+  ],
+  "hiddenFields": [],
+  "subforms": [],
+  "totalFields": 6
+}

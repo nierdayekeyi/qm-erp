@@ -1,0 +1,660 @@
+<!DOCTYPE html><html><head><title>我的待办-乔麦_26年夏</title><meta charset="utf-8"><meta name="renderer" content="webkit|ie-comp|ie-stand"><meta http-equiv="X-UA-Compatible" content="IE=edge; chrome=1"><meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"><meta name="keywords" content="零代码，低代码，apaas，在线表单，流程引擎，在线报表，知识库，数据管理，快速开发工具"><meta name="description" content="简道云是零代码的应用搭建平台，可以帮助各行业人员在不使用代码的情况下搭建个性化的CRM、ERP、OA、项目管理、进销存等系统，产品包含自定义表单、自定义报表、自定义流程引擎、知识库、团队协作等功能，适用于各种业务场景。"><meta name="csrf-token" content="kUHj1sSc-dSzmkArBf0eifc7jNVQLiWXLNKQ"><script id="howxm" type="text/javascript" defer="" src="https://static.howxm.com/sdk-body-813afd9d.js"></script><script id="howxm_script" type="text/javascript" async="" src="https://static.howxm.com/sdk.js"></script><script type="text/javascript">function _getBrowserInfo() {
+    if (!navigator) {
+        return {name: "", version: ""};
+    }
+    var userAgent = navigator.userAgent;
+    var UAMatch = userAgent.match(/(opera|chrome|safari|firefox|msie|trident(?=\/))\/?\s*(\d+)/i) || [];
+    if (/trident/i.test(UAMatch[1])) {
+        var version = (/\brv[ :]+(\d+)/g.exec(userAgent) || [])[1];
+        return {name: "IE", version: version != null ? parseFloat(version) : 0};
+    }
+    if ("Chrome" === UAMatch[1]) {
+        var version = userAgent.match(/\bOPR|Edge\/(\d+)/);
+        if (version != null) {
+            return {name: "Opera", version: null != version[1] ? parseFloat(version[1]) : 0};
+        }
+    }
+    UAMatch = UAMatch[2] ? [UAMatch[1], UAMatch[2]] : [navigator.appName, navigator.appVersion, "-?"];
+    if (UAMatch[0] === "Safari") {
+        var version = userAgent.match(/version\/(\d+)/i);
+        if (version != null) {
+            UAMatch.splice(1, 1, version[1]);
+        }
+    }
+    return {name: UAMatch[0], version: UAMatch[1] != null ? parseFloat(UAMatch[1]) : 0};
+}
+
+function _isBrowserSupport() {
+    var browserInfo = _getBrowserInfo();
+    var browserName = browserInfo.name;
+    var browserVersion = browserInfo.version;
+    return !(
+        (browserName === 'Chrome' && browserVersion !== 0 && browserVersion < 50) ||
+        (browserName === "IE") ||
+        (browserName === "MSIE")
+    );
+}
+
+window._redirectBrowserNoSupportPage = function() {
+    if(!_isBrowserSupport()) {
+        window.location = "/error/notsupported";
+    }
+}</script><script type="text/javascript">_redirectBrowserNoSupportPage && _redirectBrowserNoSupportPage();</script><link href="https://g.jdycdn.com/static/app/pc/jdy-design.84911662d06af338.css" rel="stylesheet"><link href="https://g.jdycdn.com/static/app/pc/jdy-biz.047fa06946b02c9b.css" rel="stylesheet"><link href="https://g.jdycdn.com/static/app/pc/lib.0276276a3b473724.css" rel="stylesheet"><link href="https://g.jdycdn.com/static/app/pc/assets.3fd83c9520f9623e.css" rel="stylesheet"><link href="https://g.jdycdn.com/static/app/pc/form.65abf1b0fd4645e8.css" rel="stylesheet"><link href="https://g.jdycdn.com/static/app/pc/dash.1d9612ee334e8f30.css" rel="stylesheet"><link href="https://g.jdycdn.com/static/app/pc/common.2b0a07b5ac467f4f.css" rel="stylesheet"><link href="https://g.jdycdn.com/static/app/pc/dashboard.5210b90839ee8161.css" rel="stylesheet"><style>
+</style><style jdy-design-theme-key="-fd-1776024522866-0.24645208891547865-dynamic-theme">:root {--fd-color-brand-1: #E9F7F6;--fd-color-brand-2: #D8F2F0;--fd-color-brand-3: #B0E8E3;--fd-color-brand-4: #74DBD4;--fd-color-brand-5: #3CC7BE;--fd-color-brand-6: #03ABA0;--fd-color-brand-7: #05948A;--fd-color-brand-8: #037A72;--fd-color-brand-9: #01615C;--fd-color-brand-10: #004D49;--fd-color-control-outline: rgba(3,171,160,0.1);--fd-control-item-font-weight-active: 600;--fd-color-text: var(--fd-color-transparent-1);--fd-color-split-white: var(--fd-color-trans-white-3);--fd-border-radius-xs: 2px;--fd-border-radius-sm: 4px;--fd-border-radius: 6px;--fd-border-radius-lg: 6px;--fd-border-radius-xl: 10px;--fd-control-outline-width: 0;--fd-box-shadow: 0 0 2px 0 rgba(19, 29, 46, .02), 0 4px 8px 0 rgba(19, 29, 46, .06), 0 4px 24px 6px rgba(19, 29, 46, .04);--fd-box-shadow-secondary: 0 0 4px 0 rgba(19, 29, 46, .05), 0 6px 16px -1px rgba(19, 29, 46, .06), 0 6px 32px 8px rgba(19, 29, 46, .04);--fd-box-shadow-tertiary: 0 0 5px 0 rgba(19, 29, 46, .06), 0 10px 24px -2px rgba(19, 29, 46, .1), 0 10px 48px 12px rgba(19, 29, 46, .04);--fd-box-shadow-subtle: 0 0 2px 0 rgba(19, 29, 46, .02), 0 1px 4px 0 rgba(19, 29, 46, .06);--fd-color-red-1: #FEF1F0;--fd-color-red-2: #FFDFDD;--fd-color-red-3: #FFC4C2;--fd-color-red-4: #FFA3A0;--fd-color-red-5: #FD7D79;--fd-color-red-6: #EF5655;--fd-color-red-7: #C54746;--fd-color-red-8: #9F3937;--fd-color-red-9: #782A28;--fd-color-red-10: #4A1817;--fd-color-orange-1: #FFF5E8;--fd-color-orange-2: #FFE5C7;--fd-color-orange-3: #FFCF99;--fd-color-orange-4: #FFB566;--fd-color-orange-5: #FF9F3E;--fd-color-orange-6: #FA851E;--fd-color-orange-7: #D26919;--fd-color-orange-8: #B5560D;--fd-color-orange-9: #773503;--fd-color-orange-10: #471F00;--fd-color-yellow-1: #FFF7E4;--fd-color-yellow-2: #FFEEC7;--fd-color-yellow-3: #FFE29E;--fd-color-yellow-4: #FCD379;--fd-color-yellow-5: #F7BE54;--fd-color-yellow-6: #EDA426;--fd-color-yellow-7: #C77F14;--fd-color-yellow-8: #A8660A;--fd-color-yellow-9: #824A01;--fd-color-yellow-10: #4D2B00;--fd-color-maize-1: #FBF8DD;--fd-color-maize-2: #F7F3BE;--fd-color-maize-3: #F5ED98;--fd-color-maize-4: #EBE067;--fd-color-maize-5: #E0D236;--fd-color-maize-6: #D1C004;--fd-color-maize-7: #AB9E03;--fd-color-maize-8: #807602;--fd-color-maize-9: #575002;--fd-color-maize-10: #383401;--fd-color-lime-1: #F6F9E6;--fd-color-lime-2: #E7F0C0;--fd-color-lime-3: #DBE8A0;--fd-color-lime-4: #CDE079;--fd-color-lime-5: #B8CF53;--fd-color-lime-6: #9BBA04;--fd-color-lime-7: #829B03;--fd-color-lime-8: #617402;--fd-color-lime-9: #414E02;--fd-color-lime-10: #313A01;--fd-color-lightgreen-1: #F1F9EC;--fd-color-lightgreen-2: #DCF5CE;--fd-color-lightgreen-3: #C3EDAB;--fd-color-lightgreen-4: #B2E396;--fd-color-lightgreen-5: #92D66B;--fd-color-lightgreen-6: #69B83B;--fd-color-lightgreen-7: #599F30;--fd-color-lightgreen-8: #427724;--fd-color-lightgreen-9: #2C5018;--fd-color-lightgreen-10: #1F3811;--fd-color-green-1: #ECF8ED;--fd-color-green-2: #D2F3D6;--fd-color-green-3: #AFE6B6;--fd-color-green-4: #88D593;--fd-color-green-5: #64C871;--fd-color-green-6: #3BAD4A;--fd-color-green-7: #358C41;--fd-color-green-8: #316F39;--fd-color-green-9: #2B5530;--fd-color-green-10: #1F4024;--fd-color-teal-1: #E9F7F6;--fd-color-teal-2: #D8F2F0;--fd-color-teal-3: #B0E8E3;--fd-color-teal-4: #74DBD4;--fd-color-teal-5: #3CC7BE;--fd-color-teal-6: #03ABA0;--fd-color-teal-7: #05948A;--fd-color-teal-8: #037A72;--fd-color-teal-9: #01615C;--fd-color-teal-10: #004D49;--fd-color-cyan-1: #EBF8FC;--fd-color-cyan-2: #CFF1FC;--fd-color-cyan-3: #AAE6FA;--fd-color-cyan-4: #83DAF2;--fd-color-cyan-5: #4AC6E8;--fd-color-cyan-6: #0DADD9;--fd-color-cyan-7: #038CB2;--fd-color-cyan-8: #036C8A;--fd-color-cyan-9: #015066;--fd-color-cyan-10: #013B4F;--fd-color-blue-1: #EBF3FF;--fd-color-blue-2: #D9E8FF;--fd-color-blue-3: #B7D2FE;--fd-color-blue-4: #80B1FF;--fd-color-blue-5: #4D91FF;--fd-color-blue-6: #2B73F0;--fd-color-blue-7: #3062C1;--fd-color-blue-8: #174291;--fd-color-blue-9: #143266;--fd-color-blue-10: #0B224D;--fd-color-indigo-1: #EDF1FF;--fd-color-indigo-2: #DCE3FD;--fd-color-indigo-3: #C3CEFA;--fd-color-indigo-4: #9AACF9;--fd-color-indigo-5: #7187F5;--fd-color-indigo-6: #5169E0;--fd-color-indigo-7: #3F52BF;--fd-color-indigo-8: #2D3EA1;--fd-color-indigo-9: #212F80;--fd-color-indigo-10: #131E5C;--fd-color-violet-1: #F2EFFE;--fd-color-violet-2: #E3DBFF;--fd-color-violet-3: #CDC0FC;--fd-color-violet-4: #B09CF7;--fd-color-violet-5: #9176F5;--fd-color-violet-6: #7758E8;--fd-color-violet-7: #6246C7;--fd-color-violet-8: #5036AD;--fd-color-violet-9: #3F2B8A;--fd-color-violet-10: #2E2259;--fd-color-purple-1: #FAF0FE;--fd-color-purple-2: #F6DFFF;--fd-color-purple-3: #EEC5FF;--fd-color-purple-4: #E5A4FF;--fd-color-purple-5: #D181F0;--fd-color-purple-6: #B94FDB;--fd-color-purple-7: #9A31BD;--fd-color-purple-8: #81299E;--fd-color-purple-9: #601E75;--fd-color-purple-10: #40204D;--fd-color-lilac-1: #FBECF9;--fd-color-lilac-2: #FAD9F4;--fd-color-lilac-3: #F0B3E6;--fd-color-lilac-4: #ECA0E0;--fd-color-lilac-5: #E47AD3;--fd-color-lilac-6: #D952C3;--fd-color-lilac-7: #AE349A;--fd-color-lilac-8: #822773;--fd-color-lilac-9: #571A4D;--fd-color-lilac-10: #41143A;--fd-color-bluegrey-1: #EDEEF1;--fd-color-bluegrey-2: #D7DBE0;--fd-color-bluegrey-3: #BCC2CC;--fd-color-bluegrey-4: #9FA7B2;--fd-color-bluegrey-5: #778291;--fd-color-bluegrey-6: #5B687A;--fd-color-bluegrey-7: #465263;--fd-color-bluegrey-8: #36404F;--fd-color-bluegrey-9: #272F3B;--fd-color-bluegrey-10: #191E26;--fd-color-trans-white-1: rgba(255, 255, 255, 1);--fd-color-trans-white-2: rgba(255, 255, 255, 0.9);--fd-color-trans-white-3: rgba(255, 255, 255, 0.78);--fd-color-trans-white-4: rgba(255, 255, 255, 0.66);--fd-color-trans-white-5: rgba(255, 255, 255, 0.47);--fd-color-trans-white-6: rgba(255, 255, 255, 0.37);--fd-color-trans-white-7: rgba(255, 255, 255, 0.29);--fd-color-trans-white-8: rgba(255, 255, 255, 0.24);--fd-color-trans-white-9: rgba(255, 255, 255, 0.19);--fd-color-trans-white-10: rgba(255, 255, 255, 0.13);--fd-color-trans-white-11: rgba(255, 255, 255, 0.07);--fd-color-trans-white-12: rgba(255, 255, 255, 0.03);--fd-color-trans-white-13: rgba(255, 255, 255, 0);--fd-color-transparent-1: rgba(19, 29, 46, 1);--fd-color-transparent-2: rgba(19, 29, 46, 0.9);--fd-color-transparent-3: rgba(19, 29, 46, 0.78);--fd-color-transparent-4: rgba(19, 29, 46, 0.66);--fd-color-transparent-5: rgba(19, 29, 46, 0.47);--fd-color-transparent-6: rgba(19, 29, 46, 0.37);--fd-color-transparent-7: rgba(19, 29, 46, 0.29);--fd-color-transparent-8: rgba(19, 29, 46, 0.24);--fd-color-transparent-9: rgba(19, 29, 46, 0.19);--fd-color-transparent-10: rgba(19, 29, 46, 0.13);--fd-color-transparent-11: rgba(19, 29, 46, 0.08);--fd-color-transparent-12: rgba(19, 29, 46, 0.05);--fd-color-transparent-13: rgba(19, 29, 46, 0);--fd-color-grey-1: #FFFFFF;--fd-color-grey-2: #F7F8FA;--fd-color-grey-3: #F0F2F5;--fd-color-grey-4: #E6E8ED;--fd-color-grey-5: #DADEE5;--fd-color-grey-6: #C9CED6;--fd-color-grey-7: #B4B9C2;--fd-color-grey-8: #9EA4AD;--fd-color-grey-9: #878D99;--fd-color-grey-10: #646C7A;--fd-color-grey-11: #49515E;--fd-color-grey-12: #2E3642;--fd-color-grey-13: #151C29;}
+.x-button-css-var {--fd-button-text-hover-background: transparent;--fd-button-text-active-background: transparent;--fd-button-text-danger-hover-background: transparent;--fd-button-text-danger-active-background: transparent;}
+.x-input-css-var {--fd-input-active-shadow: none;--fd-input-warning-active-shadow: none;--fd-input-error-active-shadow: none;}</style><style type="text/css"> @font-face {
+                font-family: 'fx-pc';
+                src: url(https://g.jdycdn.com/static/app/pc/098579c1e864.woff) format('woff'), url(https://g.jdycdn.com/static/app/pc/224f8e806122.ttf) format('truetype');
+            }
+            </style><script id="howxm-init-script" appid="2f2ef255-4629-4d86-9da4-5ed9e35be64d" crossorigin="anonymous">function _howxm(){_howxmQueue.push(arguments)}window._howxmQueue=window._howxmQueue||[],_howxm("setAppID","2f2ef255-4629-4d86-9da4-5ed9e35be64d"),function(){if(!document.getElementById("howxm_script")){var e=document.createElement("script"),t=document.getElementsByTagName("script")[0];e.setAttribute("id","howxm_script"),e.type="text/javascript",e.async=!0,e.src="https://static.howxm.com/sdk.js",t.parentNode.insertBefore(e,t)}}();</script><style type="text/css">.asideButton_asideBtn__l1LRP {
+  display: flex;
+  cursor: pointer;
+  position: fixed;
+  z-index: 999999999;
+  flex-direction: column;
+  align-items: center;
+  padding: 12px 8px;
+  color: var(--background-color);
+  background: var(--primary-color);
+}
+@media (max-width: 576px) {
+  .asideButton_asideBtn__l1LRP {
+    padding: 8px 6px;
+  }
+}
+.asideButton_asideBtn__l1LRP svg {
+  width: 20px;
+  height: 20px;
+}
+
+.asideButton_asideText__Fma8G {
+  margin-top: 4px;
+  font-size: 14px;
+  line-height: 16px;
+  word-break: break-all;
+  writing-mode: vertical-rl;
+  font-family: "PingFang SC";
+  letter-spacing: 2px;
+}
+@media (max-width: 576px) {
+  .asideButton_asideText__Fma8G {
+    font-size: 12px;
+  }
+}
+
+.asideButton_asideLeft__YLzZJ {
+  border-radius: 0 4px 4px 0;
+  padding-left: 24px !important;
+}
+.asideButton_asideLeft__YLzZJ:hover {
+  left: -8px;
+  transition: 0.4s cubic-bezier(0, 0, 0.14, 1.41);
+}
+@media (max-width: 576px) {
+  .asideButton_asideLeft__YLzZJ {
+    padding-left: 22px !important;
+  }
+}
+
+.asideButton_asideRight__DlCpY {
+  border-radius: 4px 0 0 4px;
+  padding-right: 24px !important;
+}
+.asideButton_asideRight__DlCpY:hover {
+  right: -8px;
+  transition: 0.4s cubic-bezier(0, 0, 0.14, 1.41);
+}
+@media (max-width: 576px) {
+  .asideButton_asideRight__DlCpY {
+    padding-right: 22px !important;
+  }
+}
+
+.asideButton_SlideInBottomLeft__KoMOz {
+  transform: translateX(0) !important;
+}
+
+.asideButton_SlideInMiddleLeft__5NGzb {
+  transform: translate(0, -50%) !important;
+}
+
+.asideButton_SlideInBottomRight__qEab4 {
+  transform: translateX(0) !important;
+}
+
+.asideButton_SlideInMiddleRight__uBmnC {
+  transform: translate(0, -50%) !important;
+}
+
+.asideButton_SlideInCustomized__YV-Cg {
+  transform: translateX(0) !important;
+}
+
+.asideButton_BOTTOM_LEFT__Taq-M {
+  left: -16px;
+  bottom: 40px;
+  transform: translateX(-120%);
+}
+@media (max-width: 576px) {
+  .asideButton_BOTTOM_LEFT__Taq-M {
+    bottom: 20px;
+  }
+}
+
+.asideButton_BOTTOM_RIGHT__-Jp90 {
+  right: -16px;
+  bottom: 40px;
+  transform: translateX(120%);
+}
+@media (max-width: 576px) {
+  .asideButton_BOTTOM_RIGHT__-Jp90 {
+    bottom: 20px;
+  }
+}
+
+.asideButton_MIDDLE_LEFT__btgKv {
+  left: -16px;
+  top: 50%;
+  transform: translate(-120%, -50%);
+}
+
+.asideButton_MIDDLE_RIGHT__Z7P4B {
+  right: -16px;
+  top: 50%;
+  transform: translate(120%, -50%);
+}
+
+.asideButton_CUSTOMIZED_LEFT__mPFWV {
+  left: -16px;
+  transform: translateX(-120%);
+}
+
+.asideButton_CUSTOMIZED_RIGHT__tyWAn {
+  right: -16px;
+  transform: translateX(120%);
+}</style><style type="text/css">.modalWidget_widgetTransition__iHARV {
+  transition: height 0.3s;
+}
+
+.modalWidget_widget__J6QdN {
+  width: 100%;
+  overflow: hidden;
+  max-height: 70vh;
+  display: block !important;
+  height: 74px;
+  background: var(--background-color) url("data:image/gif;base64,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") no-repeat center center;
+  background-size: 35px 35px !important;
+}
+@media (max-width: 576px) {
+  .modalWidget_widget__J6QdN {
+    width: 100%;
+    max-height: 70vh;
+  }
+}
+
+.modalWidget_widgetWrapper__shri5 {
+  display: flex;
+  align-items: flex-end;
+  position: fixed;
+  z-index: 999999999;
+  overflow: hidden;
+  border-radius: 6px;
+  transition: all 0.4s ease;
+  min-height: 74px;
+  box-shadow: 0 0 16px rgba(16, 24, 40, 0.08), 0 24px 48px -12px rgba(16, 24, 40, 0.24);
+  background: var(--background-color);
+}
+@media (max-width: 576px) {
+  .modalWidget_widgetWrapper__shri5 {
+    width: unset !important;
+    top: unset !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: -100vh !important;
+    border-radius: 6px 6px 0 0 !important;
+  }
+}
+
+.modalWidget_SMALL__27ybt {
+  width: 320px;
+}
+
+.modalWidget_NORMAL__9OG9Q {
+  width: 400px;
+}
+
+.modalWidget_LARGE__B3Vb6 {
+  width: 500px;
+}
+
+.modalWidget_XLARGE__nJzUI {
+  width: 540px;
+}
+
+@media (max-width: 576px) {
+  .modalWidget_slideIn__YILmi {
+    bottom: 0 !important;
+  }
+}
+
+.modalWidget_TOP_RIGHT__-MM3w {
+  right: -600px;
+  top: 24px;
+}
+
+.modalWidget_TOP_LEFT__rD2pf {
+  left: -600px;
+  top: 24px;
+}
+
+.modalWidget_BOTTOM_RIGHT__A5CVf {
+  right: -600px;
+  bottom: 24px;
+}
+
+.modalWidget_BOTTOM_LEFT__I-iRM {
+  left: -600px;
+  bottom: 24px;
+}
+
+.modalWidget_MIDDLE_RIGHT__MnWgo {
+  right: -600px;
+  top: 50%;
+  transform: translate(0, -50%);
+}
+@media (max-width: 576px) {
+  .modalWidget_MIDDLE_RIGHT__MnWgo {
+    transform: none;
+  }
+}
+
+.modalWidget_CUSTOMIZED_LEFT__hxTsh {
+  left: -600px;
+}
+
+.modalWidget_CUSTOMIZED_RIGHT__JtwA2 {
+  right: -600px;
+}
+
+.modalWidget_MIDDLE_LEFT__Zu0PH {
+  left: -600px;
+  top: 50%;
+  transform: translate(0, -50%);
+}
+@media (max-width: 576px) {
+  .modalWidget_MIDDLE_LEFT__Zu0PH {
+    transform: none;
+  }
+}
+
+.modalWidget_BOTTOM_CENTER__lVzf4 {
+  left: calc(50% - 274px);
+  bottom: -600px;
+}
+
+.modalWidget_CENTER__LKeA8 {
+  left: 50%;
+  top: 50%;
+  opacity: 0;
+  transition: all 0.3s !important;
+  transition-delay: 100ms;
+  transform: translate(-50%, -50%) scale(0.7);
+}
+@media (max-width: 576px) {
+  .modalWidget_CENTER__LKeA8 {
+    transform: translate(0%, 100%);
+  }
+}
+
+.modalWidget_SlideInRight__ZzXGi {
+  right: 24px;
+  opacity: 1;
+}
+
+.modalWidget_SlideInRightBottom__H-zZZ {
+  right: 24px;
+  bottom: 24px;
+  opacity: 1;
+}
+
+.modalWidget_SlideInCustomizedLeft__lG1w0 {
+  left: 24px;
+  opacity: 1;
+}
+
+.modalWidget_SlideInCustomizedRight__Yb7iC {
+  right: 24px;
+  opacity: 1;
+}
+
+.modalWidget_SlideInLeft__-l5Nw {
+  left: 24px;
+  opacity: 1;
+}
+
+.modalWidget_SlideInLeftBottom__8ys-L {
+  left: 24px;
+  bottom: 24px;
+  opacity: 1;
+}
+
+.modalWidget_FadeInCenter__d2mH1 {
+  opacity: 1 !important;
+  transform: translate(-50%, -50%) scale(1);
+}
+@media (max-width: 576px) {
+  .modalWidget_FadeInCenter__d2mH1 {
+    transform: none;
+  }
+}
+
+.modalWidget_SlideInBottom__rUiVc {
+  opacity: 1;
+  bottom: 24px;
+}</style><style type="text/css">.publicModalWidget_howxmModalOpen__LJybT {
+  overflow: hidden;
+}
+
+.publicModalWidget_backdropBase__b7Rju {
+  position: fixed;
+  top: 100vh;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: none;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  z-index: 999999999;
+}
+@media (max-width: 576px) {
+  .publicModalWidget_backdropBase__b7Rju {
+    display: block;
+  }
+}
+
+.publicModalWidget_backdropIn__Ih-DJ {
+  top: 0;
+  opacity: 1;
+}
+
+.publicModalWidget_backdropPositionCenter__oADIk {
+  display: block;
+}</style><style type="text/css">.index_loading__c3Eal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  z-index: 2147483647;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  line-height: 3;
+  font-size: 14px;
+}
+
+.index_loader__eiV3Z {
+  width: 35px;
+  height: 35px;
+  border: 5px dotted #fff;
+  border-radius: 50%;
+  display: inline-block;
+  position: relative;
+  animation: index_rotation__RfJ17 2s linear infinite;
+}
+
+.index_overflowHidden__j13KP {
+  overflow: hidden !important;
+}</style><style type="text/css">.button_button__LB2x2 {
+  font-family: "PingFang SC";
+  text-align: center;
+  font-size: 14px;
+  padding: 4px 8px;
+  line-height: 20px;
+  outline: none;
+  cursor: pointer;
+  border-radius: 4px;
+  border: none;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}</style><style type="text/css">:root {
+  --bannerHeight: 0px;
+  --animationDuration: 0.5s;
+}
+
+@keyframes banner_bannerAnimation__L8GQe {
+  from {
+    height: 0;
+  }
+  to {
+    height: auto;
+  }
+}
+.banner_bannerWrapper__PVdqW {
+  left: 0;
+  right: 0;
+  height: 0;
+  background: var(--background-color);
+  color: var(--primary-color);
+  z-index: 999999999;
+  cursor: pointer;
+}
+
+@media (min-width: 576px) {
+  .banner_DESKTOP__Cq2W9 {
+    display: block;
+  }
+}
+@media (max-width: 576px) {
+  .banner_DESKTOP__Cq2W9 {
+    display: none;
+  }
+}
+
+@media (min-width: 576px) {
+  .banner_MOBILE__nBnET {
+    display: none;
+  }
+}
+@media (max-width: 576px) {
+  .banner_MOBILE__nBnET {
+    display: block;
+  }
+}
+
+.banner_TOP__qeC3k {
+  position: absolute;
+  top: -200px;
+}
+
+.banner_BOTTOM__-BzRS {
+  position: fixed;
+  bottom: -200px;
+}
+
+.banner_animation-TOP__d5z-3 {
+  top: 0;
+}
+
+.banner_animation-BOTTOM__aGxRF {
+  bottom: 0;
+}
+
+.banner_animatedBanner__mKgfS {
+  animation-duration: var(--animationDuration);
+  animation-name: banner_bannerAnimation__L8GQe;
+  animation-fill-mode: forwards;
+}
+
+.banner_slide-TOP__Wnj6r {
+  animation: banner_fadeInTop__hIS5x var(--animationDuration) ease;
+}
+
+.banner_slide-BOTTOM__ZjFwV {
+  animation: banner_fadeInBottom__n1zxc var(--animationDuration) ease;
+}
+
+@keyframes banner_fadeInTop__hIS5x {
+  from {
+    margin-top: calc(-1 * var(--bannerHeight));
+  }
+  to {
+    margin-top: 0;
+  }
+}
+@keyframes banner_fadeInBottom__n1zxc {
+  from {
+    margin-bottom: calc(-1 * var(--bannerHeight));
+  }
+  to {
+    margin-bottom: 0;
+  }
+}
+.banner_bannerOuter__jGtZy {
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  container-type: inline-size;
+}
+
+.banner_bannerInner__O7SRN {
+  padding: 10px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  flex-grow: 1;
+}
+@media (max-width: 576px) {
+  .banner_bannerInner__O7SRN {
+    flex-direction: column;
+    gap: 6px;
+  }
+}
+
+@container (width < 576px) {
+  .banner_bannerInner__O7SRN {
+    flex-direction: column;
+    gap: 6px;
+  }
+}
+@container (width < 576px) {
+  .banner_safeArea__MUrWO {
+    padding-bottom: max(16px, env(safe-area-inset-bottom));
+  }
+}
+.banner_content__9sNp5 {
+  font-family: "PingFang SC";
+  font-size: 16px;
+  max-width: 85%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: pre-line;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+.banner_content__9sNp5 h1,
+.banner_content__9sNp5 h2,
+.banner_content__9sNp5 h3,
+.banner_content__9sNp5 h4,
+.banner_content__9sNp5 h5,
+.banner_content__9sNp5 h6 {
+  margin-top: 0;
+  margin-bottom: 0;
+  color: var(--primary-color) !important;
+}
+.banner_content__9sNp5 h1 a,
+.banner_content__9sNp5 h2 a,
+.banner_content__9sNp5 h3 a,
+.banner_content__9sNp5 h4 a,
+.banner_content__9sNp5 h5 a,
+.banner_content__9sNp5 h6 a {
+  color: var(--primary-color) !important;
+}
+.banner_content__9sNp5 h1 {
+  font-size: 32px;
+  line-height: 1.3;
+}
+.banner_content__9sNp5 h2 {
+  font-size: 24px;
+  line-height: 1.35;
+}
+.banner_content__9sNp5 h3 {
+  font-size: 20px;
+  line-height: 1.4;
+}
+.banner_content__9sNp5 h4 {
+  font-size: 18px;
+  line-height: 1.45;
+}
+.banner_content__9sNp5 h5 {
+  font-size: 16px;
+  line-height: 1.5;
+}
+.banner_content__9sNp5 h6 {
+  font-size: 14px;
+  line-height: 1.5;
+}
+.banner_content__9sNp5 p {
+  margin: 0;
+  padding: 0;
+}
+.banner_content__9sNp5 p > a {
+  color: var(--primary-color);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.banner_close__r0get {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  flex-shrink: 0;
+}
+.banner_close__r0get:hover {
+  border-color: rgba(var(--primary-color-rgb), 1);
+}</style><style type="text/css">:root {
+  --bannerHeight: 0px;
+  --animationDuration: 0.5s;
+}
+
+@keyframes publishedBanner_slideDown__DCRvy {
+  from {
+    padding-top: 0;
+  }
+  to {
+    padding-top: var(--bannerHeight);
+  }
+}
+.publishedBanner_animatedDown__-dmLC {
+  animation: publishedBanner_slideDown__DCRvy var(--animationDuration) forwards;
+}</style><meta name="referrer" content="unsafe-url"></head><body><div id="root"><div class="fx-bg-page-wrapper jdy-page-app-view"><div class="app-view-body"><div class="x-biz-resize-pane fx-themed-resize-pane app-resize-pane color-teal light expand"><div class="left-pane app-view-menu" style="width: 280px; left: 0px;"><div class="fx-app-switch-trigger app-switcher"><div class="back-icon-wrapper"><i class="x-icon iconfont-fx-pc back-icon icon-angle-left"></i></div><div class="app-switch-content"><div class="x-biz-app-icon middle color-cover-3 current-app-icon"><div class="icon-cover icon-cover-preset"><svg fill="none" viewBox="0 0 256 256" class="preset-icon"><g filter="url(#jdy-biz-57)"><path d="M62.281 44.692A21 21 0 0 1 81.968 31h91.064a21 21 0 0 1 19.687 13.692L201 67H54l8.281-22.308Z" fill="url(#jdy-biz-59)"></path><path fill-rule="evenodd" clip-rule="evenodd" d="M46 67c-13.255 0-24 10.745-24 24v107c0 13.255 10.745 24 24 24h164c13.255 0 24-10.745 24-24V91c0-13.255-10.745-24-24-24H46Zm57.986 29.93c.582 0 1.117.318 1.397.828l20.898 38.161c.604 1.103 2.189 1.103 2.793 0l20.898-38.161c.28-.51.815-.827 1.397-.827h15.389a1.592 1.592 0 0 1 1.379 2.387l-24.967 43.296a1.592 1.592 0 0 0 1.379 2.388h13.912c.879 0 1.592.712 1.592 1.592v8.822c0 .879-.713 1.592-1.592 1.592h-20.868c-.88 0-1.592.713-1.592 1.592v4.627c0 .879.712 1.592 1.592 1.592h20.868c.879 0 1.592.713 1.592 1.592v8.823c0 .879-.713 1.592-1.592 1.592h-20.868c-.88 0-1.592.713-1.592 1.592v17.839c0 .879-.713 1.592-1.592 1.592h-13.463a1.592 1.592 0 0 1-1.592-1.592v-17.839c0-.879-.712-1.592-1.592-1.592H97.03c-.88 0-1.592-.713-1.592-1.592v-8.823c0-.879.713-1.592 1.592-1.592h20.732c.88 0 1.592-.713 1.592-1.592V158.6c0-.879-.712-1.592-1.592-1.592H97.03c-.88 0-1.592-.713-1.592-1.592v-8.822c0-.88.713-1.592 1.592-1.592h13.776a1.592 1.592 0 0 0 1.379-2.388L87.218 99.318a1.592 1.592 0 0 1 1.379-2.387h15.389Z" fill="url(#jdy-biz-58)"></path></g><defs><linearGradient id="jdy-biz-59" x1="127.5" y1="40.818" x2="127.5" y2="67" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity="0.85"></stop><stop offset="1" stop-color="#fff" stop-opacity="0.6"></stop></linearGradient><linearGradient id="jdy-biz-58" x1="101.453" y1="95.741" x2="126.93" y2="264.915" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"></stop><stop offset="1" stop-color="#fff" stop-opacity="0.8"></stop></linearGradient><filter id="jdy-biz-57" x="14.201" y="28.685" width="227.599" height="206.599" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feFlood flood-opacity="0" result="BackgroundImageFix"></feFlood><feColorMatrix in="SourceAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"></feColorMatrix><feOffset dy="5.484"></feOffset><feGaussianBlur stdDeviation="3.9"></feGaussianBlur><feComposite in2="hardAlpha" operator="out"></feComposite><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.06 0"></feColorMatrix><feBlend in2="BackgroundImageFix" result="effect1_dropShadow_32136_178453"></feBlend><feBlend in="SourceGraphic" in2="effect1_dropShadow_32136_178453" result="shape"></feBlend></filter></defs></svg></div></div><div class="current-app-name" title="乔麦_26年夏">乔麦_26年夏</div><div class="favorite-icon"><i class="x-icon iconfont-fx-pc icon-star"></i></div></div></div><div class="menu-wrapper"><div class="fx-app-flow-manage-wrapper"><div class="x-list-tree fx-indicator-tree app-flow-manage-menu light"><div class="tree-node app-flow-menu-item tree-node-key-todo node-selected" style="height: 40px; margin-bottom: 0px;"><span class="node-indent" style="width: 0px; flex: 0 0 0px;"></span><span class="node-switcher"><span class="group-icon"><i class="x-icon iconfont-fx-pc item-icon icon-flow-todo"></i></span></span><span title="" class="node-content-wrapper"><div class="node-content"><span class="node-title"><div class="fx-flow-menu-node"><span class="node-text-wrapper"><span class="node-text" title="我的待办">我的待办</span></span><span class="node-suffix"></span></div></span></div></span></div><div class="tree-node app-flow-menu-item tree-node-key-create" style="height: 40px; margin-bottom: 0px;"><span class="node-indent" style="width: 0px; flex: 0 0 0px;"></span><span class="node-switcher"><span class="group-icon"><i class="x-icon iconfont-fx-pc item-icon icon-flow-create"></i></span></span><span title="" class="node-content-wrapper"><div class="node-content"><span class="node-title"><div class="fx-flow-menu-node"><span class="node-text-wrapper"><span class="node-text" title="我发起的">我发起的</span></span><span class="node-suffix"></span></div></span></div></span></div><div class="tree-node app-flow-menu-item tree-node-key-transactors" style="height: 40px; margin-bottom: 0px;"><span class="node-indent" style="width: 0px; flex: 0 0 0px;"></span><span class="node-switcher"><span class="group-icon"><i class="x-icon iconfont-fx-pc item-icon icon-flow-transactors"></i></span></span><span title="" class="node-content-wrapper"><div class="node-content"><span class="node-title"><div class="fx-flow-menu-node"><span class="node-text-wrapper"><span class="node-text" title="我处理的">我处理的</span></span><span class="node-suffix"></span></div></span></div></span></div><div class="tree-node app-flow-menu-item tree-node-key-ccUsers" style="height: 40px; margin-bottom: 0px;"><span class="node-indent" style="width: 0px; flex: 0 0 0px;"></span><span class="node-switcher"><span class="group-icon"><i class="x-icon iconfont-fx-pc item-icon icon-flow-ccusers"></i></span></span><span title="" class="node-content-wrapper"><div class="node-content"><span class="node-title"><div class="fx-flow-menu-node"><span class="node-text-wrapper"><span class="node-text" title="抄送我的">抄送我的</span></span><span class="node-suffix"></span></div></span></div></span></div></div><div class="x-divider x-divider-horizontal flow-manage-menu-divider"></div></div><div class="fx-app-menu-tool menu-tool color-teal light has-add"><div class="tool-content"><div class="fx-entry-create"><button type="button" class="x-button x-button-css-var size-normal style-text-normal has-icon is-only-icon add-button"><span class="x-button-icon-wrapper">​<span class="x-button-icon"><i class="x-icon iconfont-fx-pc icon-plus"></i></span></span></button><div class="entry-create-tip"></div></div><div class="fx-search-list size-normal"><div class="x-input x-input-css-var x-biz-error-input search-source has-prefix input-normal" style="width: 100%;"><div class="x-inner-wrapper"><span class="x-prefix"><i class="x-svgicon x-svgicon-SearchOutlined"><svg viewBox="0 0 1024 1024" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M892.8 835.2 726.4 668.8C772.8 609.6 800 536 800 456c0-190.4-153.6-344-344-344S112 265.6 112 456s153.6 344 344 344c80 0 155.2-27.2 212.8-73.6l166.4 166.4c8 8 17.6 11.2 28.8 11.2s20.8-3.2 28.8-11.2c14.4-16 14.4-41.6 0-57.6zM456 720c-145.6 0-264-118.4-264-264s118.4-264 264-264 264 118.4 264 264-118.4 264-264 264z"></path></svg></i></span><input type="text" class="input-inner" placeholder="输入名称来搜索" autocomplete="new-password" value="" style=""></div></div></div></div></div><div class="x-list-tree fx-indicator-tree fx-app-menu-tree light content-ellipsis"><div class="tree-node tree-node-key-5af3c8197c03da518c20e056 draggable" draggable="true" style="height: 40px; margin-bottom: 0px;"><span class="node-indent" style="width: 0px; flex: 0 0 0px;"></span><span title="销售管理" class="node-content-wrapper"><div class="node-content"><span class="node-icon"><span class="group-icon"><div class="fx-menu-entry-icon group"><svg fill="none" viewBox="0 0 256 256" class="x-biz-entry-icon menu-entry-icon group"><path d="M14 52c0-13.255 10.745-24 24-24h39.94a31.143 31.143 0 0 1 16.72 4.869l21.717 13.82a31.144 31.144 0 0 0 16.72 4.869H208c13.255 0 24 10.745 24 24V200.2c0 13.255-10.745 24-24 24H38c-13.255 0-24-10.745-24-24V52Z" fill="#F7BE54"></path><path d="M0 200.2V52c0-20.987 17.013-38 38-38v14l-.62.008C24.413 28.336 14 38.952 14 52v148.2l.008.619c.323 12.763 10.61 23.05 23.373 23.373l.619.008h170l.619-.008c12.763-.323 23.05-10.61 23.373-23.373l.008-.619V75.558c0-13.255-10.745-24-24-24v-14c20.987 0 38 17.013 38 38V200.2c0 20.987-17.013 38-38 38H38C17.341 238.2.533 221.714.013 201.181L0 200.2ZM208 37.558v14h-74.902v-14H208ZM77.94 14a45.145 45.145 0 0 1 24.237 7.058l21.717 13.82a17.14 17.14 0 0 0 9.204 2.68v14l-.556-.005a31.144 31.144 0 0 1-16.165-4.864L94.66 32.868A31.143 31.143 0 0 0 77.94 28V14Zm0 0v14H38V14h39.94Z" fill="#EDA426"></path><path d="M14 83h218v118c0 12.703-10.297 23-23 23H37c-12.703 0-23-10.297-23-23V83Z" fill="url(#jdy-biz-60)"></path><defs><linearGradient id="jdy-biz-60" x1="123" y1="83" x2="123" y2="224" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE29E"></stop><stop offset="1" stop-color="#FCD379"></stop></linearGradient></defs></svg></div></span></span><span class="node-title"><a class="x-biz-hyperlink compact fx-entry-node" target="_self"><div><div class="setting group-create"><i class="x-icon iconfont-fx-pc entry-set-icon icon-plus"></i></div><div class="setting"><i class="x-icon iconfont-fx-pc entry-set-icon icon-ellipsis"></i></div></div><div class="entry-name"><span class="name-text">销售管理</span></div></a></span></div><div class="node-drop-indicator"></div></span></div><div class="tree-node tree-node-key-5a7de2a56d167b285872afb5 draggable" draggable="true" style="height: 40px; margin-bottom: 0px;"><span class="node-indent" style="width: 0px; flex: 0 0 0px;"></span><span title="平车生产-车间" class="node-content-wrapper"><div class="node-content"><span class="node-icon"><span class="group-icon"><div class="fx-menu-entry-icon group"><svg fill="none" viewBox="0 0 256 256" class="x-biz-entry-icon menu-entry-icon group"><path d="M14 52c0-13.255 10.745-24 24-24h39.94a31.143 31.143 0 0 1 16.72 4.869l21.717 13.82a31.144 31.144 0 0 0 16.72 4.869H208c13.255 0 24 10.745 24 24V200.2c0 13.255-10.745 24-24 24H38c-13.255 0-24-10.745-24-24V52Z" fill="#F7BE54"></path><path d="M0 200.2V52c0-20.987 17.013-38 38-38v14l-.62.008C24.413 28.336 14 38.952 14 52v148.2l.008.619c.323 12.763 10.61 23.05 23.373 23.373l.619.008h170l.619-.008c12.763-.323 23.05-10.61 23.373-23.373l.008-.619V75.558c0-13.255-10.745-24-24-24v-14c20.987 0 38 17.013 38 38V200.2c0 20.987-17.013 38-38 38H38C17.341 238.2.533 221.714.013 201.181L0 200.2ZM208 37.558v14h-74.902v-14H208ZM77.94 14a45.145 45.145 0 0 1 24.237 7.058l21.717 13.82a17.14 17.14 0 0 0 9.204 2.68v14l-.556-.005a31.144 31.144 0 0 1-16.165-4.864L94.66 32.868A31.143 31.143 0 0 0 77.94 28V14Zm0 0v14H38V14h39.94Z" fill="#EDA426"></path><path d="M14 83h218v118c0 12.703-10.297 23-23 23H37c-12.703 0-23-10.297-23-23V83Z" fill="url(#jdy-biz-61)"></path><defs><linearGradient id="jdy-biz-61" x1="123" y1="83" x2="123" y2="224" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE29E"></stop><stop offset="1" stop-color="#FCD379"></stop></linearGradient></defs></svg></div></span></span><span class="node-title"><a class="x-biz-hyperlink compact fx-entry-node" target="_self"><div><div class="setting group-create"><i class="x-icon iconfont-fx-pc entry-set-icon icon-plus"></i></div><div class="setting"><i class="x-icon iconfont-fx-pc entry-set-icon icon-ellipsis"></i></div></div><div class="entry-name"><span class="name-text">平车生产-车间</span></div></a></span></div><div class="node-drop-indicator"></div></span></div><div class="tree-node tree-node-key-5d256d144535a856856d85ea draggable" draggable="true" style="height: 40px; margin-bottom: 0px;"><span class="node-indent" style="width: 0px; flex: 0 0 0px;"></span><span title="平车生产-后道" class="node-content-wrapper"><div class="node-content"><span class="node-icon"><span class="group-icon"><div class="fx-menu-entry-icon group"><svg fill="none" viewBox="0 0 256 256" class="x-biz-entry-icon menu-entry-icon group"><path d="M14 52c0-13.255 10.745-24 24-24h39.94a31.143 31.143 0 0 1 16.72 4.869l21.717 13.82a31.144 31.144 0 0 0 16.72 4.869H208c13.255 0 24 10.745 24 24V200.2c0 13.255-10.745 24-24 24H38c-13.255 0-24-10.745-24-24V52Z" fill="#F7BE54"></path><path d="M0 200.2V52c0-20.987 17.013-38 38-38v14l-.62.008C24.413 28.336 14 38.952 14 52v148.2l.008.619c.323 12.763 10.61 23.05 23.373 23.373l.619.008h170l.619-.008c12.763-.323 23.05-10.61 23.373-23.373l.008-.619V75.558c0-13.255-10.745-24-24-24v-14c20.987 0 38 17.013 38 38V200.2c0 20.987-17.013 38-38 38H38C17.341 238.2.533 221.714.013 201.181L0 200.2ZM208 37.558v14h-74.902v-14H208ZM77.94 14a45.145 45.145 0 0 1 24.237 7.058l21.717 13.82a17.14 17.14 0 0 0 9.204 2.68v14l-.556-.005a31.144 31.144 0 0 1-16.165-4.864L94.66 32.868A31.143 31.143 0 0 0 77.94 28V14Zm0 0v14H38V14h39.94Z" fill="#EDA426"></path><path d="M14 83h218v118c0 12.703-10.297 23-23 23H37c-12.703 0-23-10.297-23-23V83Z" fill="url(#jdy-biz-62)"></path><defs><linearGradient id="jdy-biz-62" x1="123" y1="83" x2="123" y2="224" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE29E"></stop><stop offset="1" stop-color="#FCD379"></stop></linearGradient></defs></svg></div></span></span><span class="node-title"><a class="x-biz-hyperlink compact fx-entry-node" target="_self"><div><div class="setting group-create"><i class="x-icon iconfont-fx-pc entry-set-icon icon-plus"></i></div><div class="setting"><i class="x-icon iconfont-fx-pc entry-set-icon icon-ellipsis"></i></div></div><div class="entry-name"><span class="name-text">平车生产-后道</span></div></a></span></div><div class="node-drop-indicator"></div></span></div><div class="tree-node tree-node-key-5d256d303608e6632e6ab95c draggable" draggable="true" style="height: 40px; margin-bottom: 0px;"><span class="node-indent" style="width: 0px; flex: 0 0 0px;"></span><span title="平车生产-仓库" class="node-content-wrapper"><div class="node-content"><span class="node-icon"><span class="group-icon"><div class="fx-menu-entry-icon group"><svg fill="none" viewBox="0 0 256 256" class="x-biz-entry-icon menu-entry-icon group"><path d="M14 52c0-13.255 10.745-24 24-24h39.94a31.143 31.143 0 0 1 16.72 4.869l21.717 13.82a31.144 31.144 0 0 0 16.72 4.869H208c13.255 0 24 10.745 24 24V200.2c0 13.255-10.745 24-24 24H38c-13.255 0-24-10.745-24-24V52Z" fill="#F7BE54"></path><path d="M0 200.2V52c0-20.987 17.013-38 38-38v14l-.62.008C24.413 28.336 14 38.952 14 52v148.2l.008.619c.323 12.763 10.61 23.05 23.373 23.373l.619.008h170l.619-.008c12.763-.323 23.05-10.61 23.373-23.373l.008-.619V75.558c0-13.255-10.745-24-24-24v-14c20.987 0 38 17.013 38 38V200.2c0 20.987-17.013 38-38 38H38C17.341 238.2.533 221.714.013 201.181L0 200.2ZM208 37.558v14h-74.902v-14H208ZM77.94 14a45.145 45.145 0 0 1 24.237 7.058l21.717 13.82a17.14 17.14 0 0 0 9.204 2.68v14l-.556-.005a31.144 31.144 0 0 1-16.165-4.864L94.66 32.868A31.143 31.143 0 0 0 77.94 28V14Zm0 0v14H38V14h39.94Z" fill="#EDA426"></path><path d="M14 83h218v118c0 12.703-10.297 23-23 23H37c-12.703 0-23-10.297-23-23V83Z" fill="url(#jdy-biz-63)"></path><defs><linearGradient id="jdy-biz-63" x1="123" y1="83" x2="123" y2="224" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE29E"></stop><stop offset="1" stop-color="#FCD379"></stop></linearGradient></defs></svg></div></span></span><span class="node-title"><a class="x-biz-hyperlink compact fx-entry-node" target="_self"><div><div class="setting group-create"><i class="x-icon iconfont-fx-pc entry-set-icon icon-plus"></i></div><div class="setting"><i class="x-icon iconfont-fx-pc entry-set-icon icon-ellipsis"></i></div></div><div class="entry-name"><span class="name-text">平车生产-仓库</span></div></a></span></div><div class="node-drop-indicator"></div></span></div><div class="tree-node tree-node-key-5d3db84a8a2fce3fa7a43071 draggable" draggable="true" style="height: 40px; margin-bottom: 0px;"><span class="node-indent" style="width: 0px; flex: 0 0 0px;"></span><span title="任务中心" class="node-content-wrapper"><div class="node-content"><span class="node-icon"><span class="group-icon"><div class="fx-menu-entry-icon group"><svg fill="none" viewBox="0 0 256 256" class="x-biz-entry-icon menu-entry-icon group"><path d="M14 52c0-13.255 10.745-24 24-24h39.94a31.143 31.143 0 0 1 16.72 4.869l21.717 13.82a31.144 31.144 0 0 0 16.72 4.869H208c13.255 0 24 10.745 24 24V200.2c0 13.255-10.745 24-24 24H38c-13.255 0-24-10.745-24-24V52Z" fill="#F7BE54"></path><path d="M0 200.2V52c0-20.987 17.013-38 38-38v14l-.62.008C24.413 28.336 14 38.952 14 52v148.2l.008.619c.323 12.763 10.61 23.05 23.373 23.373l.619.008h170l.619-.008c12.763-.323 23.05-10.61 23.373-23.373l.008-.619V75.558c0-13.255-10.745-24-24-24v-14c20.987 0 38 17.013 38 38V200.2c0 20.987-17.013 38-38 38H38C17.341 238.2.533 221.714.013 201.181L0 200.2ZM208 37.558v14h-74.902v-14H208ZM77.94 14a45.145 45.145 0 0 1 24.237 7.058l21.717 13.82a17.14 17.14 0 0 0 9.204 2.68v14l-.556-.005a31.144 31.144 0 0 1-16.165-4.864L94.66 32.868A31.143 31.143 0 0 0 77.94 28V14Zm0 0v14H38V14h39.94Z" fill="#EDA426"></path><path d="M14 83h218v118c0 12.703-10.297 23-23 23H37c-12.703 0-23-10.297-23-23V83Z" fill="url(#jdy-biz-64)"></path><defs><linearGradient id="jdy-biz-64" x1="123" y1="83" x2="123" y2="224" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE29E"></stop><stop offset="1" stop-color="#FCD379"></stop></linearGradient></defs></svg></div></span></span><span class="node-title"><a class="x-biz-hyperlink compact fx-entry-node" target="_self"><div><div class="setting group-create"><i class="x-icon iconfont-fx-pc entry-set-icon icon-plus"></i></div><div class="setting"><i class="x-icon iconfont-fx-pc entry-set-icon icon-ellipsis"></i></div></div><div class="entry-name"><span class="name-text">任务中心</span></div></a></span></div><div class="node-drop-indicator"></div></span></div><div class="tree-node tree-node-key-5a7ebb26b427ef2852c7988e draggable" draggable="true" style="height: 40px; margin-bottom: 0px;"><span class="node-indent" style="width: 0px; flex: 0 0 0px;"></span><span title="基础信息" class="node-content-wrapper"><div class="node-content"><span class="node-icon"><span class="group-icon"><div class="fx-menu-entry-icon group"><svg fill="none" viewBox="0 0 256 256" class="x-biz-entry-icon menu-entry-icon group"><path d="M14 52c0-13.255 10.745-24 24-24h39.94a31.143 31.143 0 0 1 16.72 4.869l21.717 13.82a31.144 31.144 0 0 0 16.72 4.869H208c13.255 0 24 10.745 24 24V200.2c0 13.255-10.745 24-24 24H38c-13.255 0-24-10.745-24-24V52Z" fill="#F7BE54"></path><path d="M0 200.2V52c0-20.987 17.013-38 38-38v14l-.62.008C24.413 28.336 14 38.952 14 52v148.2l.008.619c.323 12.763 10.61 23.05 23.373 23.373l.619.008h170l.619-.008c12.763-.323 23.05-10.61 23.373-23.373l.008-.619V75.558c0-13.255-10.745-24-24-24v-14c20.987 0 38 17.013 38 38V200.2c0 20.987-17.013 38-38 38H38C17.341 238.2.533 221.714.013 201.181L0 200.2ZM208 37.558v14h-74.902v-14H208ZM77.94 14a45.145 45.145 0 0 1 24.237 7.058l21.717 13.82a17.14 17.14 0 0 0 9.204 2.68v14l-.556-.005a31.144 31.144 0 0 1-16.165-4.864L94.66 32.868A31.143 31.143 0 0 0 77.94 28V14Zm0 0v14H38V14h39.94Z" fill="#EDA426"></path><path d="M14 83h218v118c0 12.703-10.297 23-23 23H37c-12.703 0-23-10.297-23-23V83Z" fill="url(#jdy-biz-65)"></path><defs><linearGradient id="jdy-biz-65" x1="123" y1="83" x2="123" y2="224" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE29E"></stop><stop offset="1" stop-color="#FCD379"></stop></linearGradient></defs></svg></div></span></span><span class="node-title"><a class="x-biz-hyperlink compact fx-entry-node" target="_self"><div><div class="setting group-create"><i class="x-icon iconfont-fx-pc entry-set-icon icon-plus"></i></div><div class="setting"><i class="x-icon iconfont-fx-pc entry-set-icon icon-ellipsis"></i></div></div><div class="entry-name"><span class="name-text">基础信息</span></div></a></span></div><div class="node-drop-indicator"></div></span></div><div class="tree-node tree-node-key-5a9a99380bb69a14958789d3 draggable" draggable="true" style="height: 40px; margin-bottom: 0px;"><span class="node-indent" style="width: 0px; flex: 0 0 0px;"></span><span title="样板管理" class="node-content-wrapper"><div class="node-content"><span class="node-icon"><span class="group-icon"><div class="fx-menu-entry-icon group"><svg fill="none" viewBox="0 0 256 256" class="x-biz-entry-icon menu-entry-icon group"><path d="M14 52c0-13.255 10.745-24 24-24h39.94a31.143 31.143 0 0 1 16.72 4.869l21.717 13.82a31.144 31.144 0 0 0 16.72 4.869H208c13.255 0 24 10.745 24 24V200.2c0 13.255-10.745 24-24 24H38c-13.255 0-24-10.745-24-24V52Z" fill="#F7BE54"></path><path d="M0 200.2V52c0-20.987 17.013-38 38-38v14l-.62.008C24.413 28.336 14 38.952 14 52v148.2l.008.619c.323 12.763 10.61 23.05 23.373 23.373l.619.008h170l.619-.008c12.763-.323 23.05-10.61 23.373-23.373l.008-.619V75.558c0-13.255-10.745-24-24-24v-14c20.987 0 38 17.013 38 38V200.2c0 20.987-17.013 38-38 38H38C17.341 238.2.533 221.714.013 201.181L0 200.2ZM208 37.558v14h-74.902v-14H208ZM77.94 14a45.145 45.145 0 0 1 24.237 7.058l21.717 13.82a17.14 17.14 0 0 0 9.204 2.68v14l-.556-.005a31.144 31.144 0 0 1-16.165-4.864L94.66 32.868A31.143 31.143 0 0 0 77.94 28V14Zm0 0v14H38V14h39.94Z" fill="#EDA426"></path><path d="M14 83h218v118c0 12.703-10.297 23-23 23H37c-12.703 0-23-10.297-23-23V83Z" fill="url(#jdy-biz-66)"></path><defs><linearGradient id="jdy-biz-66" x1="123" y1="83" x2="123" y2="224" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE29E"></stop><stop offset="1" stop-color="#FCD379"></stop></linearGradient></defs></svg></div></span></span><span class="node-title"><a class="x-biz-hyperlink compact fx-entry-node" target="_self"><div><div class="setting group-create"><i class="x-icon iconfont-fx-pc entry-set-icon icon-plus"></i></div><div class="setting"><i class="x-icon iconfont-fx-pc entry-set-icon icon-ellipsis"></i></div></div><div class="entry-name"><span class="name-text">样板管理</span></div></a></span></div><div class="node-drop-indicator"></div></span></div><div class="tree-node tree-node-key-5a7de33ba9c1bd5712812734 draggable" draggable="true" style="height: 40px; margin-bottom: 0px;"><span class="node-indent" style="width: 0px; flex: 0 0 0px;"></span><span title="款式信息" class="node-content-wrapper"><div class="node-content"><span class="node-icon"><span class="group-icon"><div class="fx-menu-entry-icon group"><svg fill="none" viewBox="0 0 256 256" class="x-biz-entry-icon menu-entry-icon group"><path d="M14 52c0-13.255 10.745-24 24-24h39.94a31.143 31.143 0 0 1 16.72 4.869l21.717 13.82a31.144 31.144 0 0 0 16.72 4.869H208c13.255 0 24 10.745 24 24V200.2c0 13.255-10.745 24-24 24H38c-13.255 0-24-10.745-24-24V52Z" fill="#F7BE54"></path><path d="M0 200.2V52c0-20.987 17.013-38 38-38v14l-.62.008C24.413 28.336 14 38.952 14 52v148.2l.008.619c.323 12.763 10.61 23.05 23.373 23.373l.619.008h170l.619-.008c12.763-.323 23.05-10.61 23.373-23.373l.008-.619V75.558c0-13.255-10.745-24-24-24v-14c20.987 0 38 17.013 38 38V200.2c0 20.987-17.013 38-38 38H38C17.341 238.2.533 221.714.013 201.181L0 200.2ZM208 37.558v14h-74.902v-14H208ZM77.94 14a45.145 45.145 0 0 1 24.237 7.058l21.717 13.82a17.14 17.14 0 0 0 9.204 2.68v14l-.556-.005a31.144 31.144 0 0 1-16.165-4.864L94.66 32.868A31.143 31.143 0 0 0 77.94 28V14Zm0 0v14H38V14h39.94Z" fill="#EDA426"></path><path d="M14 83h218v118c0 12.703-10.297 23-23 23H37c-12.703 0-23-10.297-23-23V83Z" fill="url(#jdy-biz-67)"></path><defs><linearGradient id="jdy-biz-67" x1="123" y1="83" x2="123" y2="224" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE29E"></stop><stop offset="1" stop-color="#FCD379"></stop></linearGradient></defs></svg></div></span></span><span class="node-title"><a class="x-biz-hyperlink compact fx-entry-node" target="_self"><div><div class="setting group-create"><i class="x-icon iconfont-fx-pc entry-set-icon icon-plus"></i></div><div class="setting"><i class="x-icon iconfont-fx-pc entry-set-icon icon-ellipsis"></i></div></div><div class="entry-name"><span class="name-text">款式信息</span></div></a></span></div><div class="node-drop-indicator"></div></span></div><div class="tree-node tree-node-key-5a994285a760e726a0dae4ff draggable" draggable="true" style="height: 40px; margin-bottom: 0px;"><span class="node-indent" style="width: 0px; flex: 0 0 0px;"></span><span title="辅料仓库" class="node-content-wrapper"><div class="node-content"><span class="node-icon"><span class="group-icon"><div class="fx-menu-entry-icon group"><svg fill="none" viewBox="0 0 256 256" class="x-biz-entry-icon menu-entry-icon group"><path d="M14 52c0-13.255 10.745-24 24-24h39.94a31.143 31.143 0 0 1 16.72 4.869l21.717 13.82a31.144 31.144 0 0 0 16.72 4.869H208c13.255 0 24 10.745 24 24V200.2c0 13.255-10.745 24-24 24H38c-13.255 0-24-10.745-24-24V52Z" fill="#F7BE54"></path><path d="M0 200.2V52c0-20.987 17.013-38 38-38v14l-.62.008C24.413 28.336 14 38.952 14 52v148.2l.008.619c.323 12.763 10.61 23.05 23.373 23.373l.619.008h170l.619-.008c12.763-.323 23.05-10.61 23.373-23.373l.008-.619V75.558c0-13.255-10.745-24-24-24v-14c20.987 0 38 17.013 38 38V200.2c0 20.987-17.013 38-38 38H38C17.341 238.2.533 221.714.013 201.181L0 200.2ZM208 37.558v14h-74.902v-14H208ZM77.94 14a45.145 45.145 0 0 1 24.237 7.058l21.717 13.82a17.14 17.14 0 0 0 9.204 2.68v14l-.556-.005a31.144 31.144 0 0 1-16.165-4.864L94.66 32.868A31.143 31.143 0 0 0 77.94 28V14Zm0 0v14H38V14h39.94Z" fill="#EDA426"></path><path d="M14 83h218v118c0 12.703-10.297 23-23 23H37c-12.703 0-23-10.297-23-23V83Z" fill="url(#jdy-biz-68)"></path><defs><linearGradient id="jdy-biz-68" x1="123" y1="83" x2="123" y2="224" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE29E"></stop><stop offset="1" stop-color="#FCD379"></stop></linearGradient></defs></svg></div></span></span><span class="node-title"><a class="x-biz-hyperlink compact fx-entry-node" target="_self"><div><div class="setting group-create"><i class="x-icon iconfont-fx-pc entry-set-icon icon-plus"></i></div><div class="setting"><i class="x-icon iconfont-fx-pc entry-set-icon icon-ellipsis"></i></div></div><div class="entry-name"><span class="name-text">辅料仓库</span></div></a></span></div><div class="node-drop-indicator"></div></span></div><div class="tree-node tree-node-key-5a7e78e48d9d456a0980fb4f draggable" draggable="true" style="height: 40px; margin-bottom: 0px;"><span class="node-indent" style="width: 0px; flex: 0 0 0px;"></span><span title="面料仓库" class="node-content-wrapper"><div class="node-content"><span class="node-icon"><span class="group-icon"><div class="fx-menu-entry-icon group"><svg fill="none" viewBox="0 0 256 256" class="x-biz-entry-icon menu-entry-icon group"><path d="M14 52c0-13.255 10.745-24 24-24h39.94a31.143 31.143 0 0 1 16.72 4.869l21.717 13.82a31.144 31.144 0 0 0 16.72 4.869H208c13.255 0 24 10.745 24 24V200.2c0 13.255-10.745 24-24 24H38c-13.255 0-24-10.745-24-24V52Z" fill="#F7BE54"></path><path d="M0 200.2V52c0-20.987 17.013-38 38-38v14l-.62.008C24.413 28.336 14 38.952 14 52v148.2l.008.619c.323 12.763 10.61 23.05 23.373 23.373l.619.008h170l.619-.008c12.763-.323 23.05-10.61 23.373-23.373l.008-.619V75.558c0-13.255-10.745-24-24-24v-14c20.987 0 38 17.013 38 38V200.2c0 20.987-17.013 38-38 38H38C17.341 238.2.533 221.714.013 201.181L0 200.2ZM208 37.558v14h-74.902v-14H208ZM77.94 14a45.145 45.145 0 0 1 24.237 7.058l21.717 13.82a17.14 17.14 0 0 0 9.204 2.68v14l-.556-.005a31.144 31.144 0 0 1-16.165-4.864L94.66 32.868A31.143 31.143 0 0 0 77.94 28V14Zm0 0v14H38V14h39.94Z" fill="#EDA426"></path><path d="M14 83h218v118c0 12.703-10.297 23-23 23H37c-12.703 0-23-10.297-23-23V83Z" fill="url(#jdy-biz-69)"></path><defs><linearGradient id="jdy-biz-69" x1="123" y1="83" x2="123" y2="224" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE29E"></stop><stop offset="1" stop-color="#FCD379"></stop></linearGradient></defs></svg></div></span></span><span class="node-title"><a class="x-biz-hyperlink compact fx-entry-node" target="_self"><div><div class="setting group-create"><i class="x-icon iconfont-fx-pc entry-set-icon icon-plus"></i></div><div class="setting"><i class="x-icon iconfont-fx-pc entry-set-icon icon-ellipsis"></i></div></div><div class="entry-name"><span class="name-text">面料仓库</span></div></a></span></div><div class="node-drop-indicator"></div></span></div><div class="tree-node tree-node-key-63b7d899cbb567000aa82246 draggable" draggable="true" style="height: 40px; margin-bottom: 0px;"><span class="node-indent" style="width: 0px; flex: 0 0 0px;"></span><span title="工艺管理" class="node-content-wrapper"><div class="node-content"><span class="node-icon"><span class="group-icon"><div class="fx-menu-entry-icon group"><svg fill="none" viewBox="0 0 256 256" class="x-biz-entry-icon menu-entry-icon group"><path d="M14 52c0-13.255 10.745-24 24-24h39.94a31.143 31.143 0 0 1 16.72 4.869l21.717 13.82a31.144 31.144 0 0 0 16.72 4.869H208c13.255 0 24 10.745 24 24V200.2c0 13.255-10.745 24-24 24H38c-13.255 0-24-10.745-24-24V52Z" fill="#F7BE54"></path><path d="M0 200.2V52c0-20.987 17.013-38 38-38v14l-.62.008C24.413 28.336 14 38.952 14 52v148.2l.008.619c.323 12.763 10.61 23.05 23.373 23.373l.619.008h170l.619-.008c12.763-.323 23.05-10.61 23.373-23.373l.008-.619V75.558c0-13.255-10.745-24-24-24v-14c20.987 0 38 17.013 38 38V200.2c0 20.987-17.013 38-38 38H38C17.341 238.2.533 221.714.013 201.181L0 200.2ZM208 37.558v14h-74.902v-14H208ZM77.94 14a45.145 45.145 0 0 1 24.237 7.058l21.717 13.82a17.14 17.14 0 0 0 9.204 2.68v14l-.556-.005a31.144 31.144 0 0 1-16.165-4.864L94.66 32.868A31.143 31.143 0 0 0 77.94 28V14Zm0 0v14H38V14h39.94Z" fill="#EDA426"></path><path d="M14 83h218v118c0 12.703-10.297 23-23 23H37c-12.703 0-23-10.297-23-23V83Z" fill="url(#jdy-biz-70)"></path><defs><linearGradient id="jdy-biz-70" x1="123" y1="83" x2="123" y2="224" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE29E"></stop><stop offset="1" stop-color="#FCD379"></stop></linearGradient></defs></svg></div></span></span><span class="node-title"><a class="x-biz-hyperlink compact fx-entry-node" target="_self"><div><div class="setting group-create"><i class="x-icon iconfont-fx-pc entry-set-icon icon-plus"></i></div><div class="setting"><i class="x-icon iconfont-fx-pc entry-set-icon icon-ellipsis"></i></div></div><div class="entry-name"><span class="name-text">工艺管理</span></div></a></span></div><div class="node-drop-indicator"></div></span></div><div class="tree-node tree-node-key-5b6d41d456923108bedf774d draggable" draggable="true" style="height: 40px; margin-bottom: 0px;"><span class="node-indent" style="width: 0px; flex: 0 0 0px;"></span><span title="成衣管理" class="node-content-wrapper"><div class="node-content"><span class="node-icon"><span class="group-icon"><div class="fx-menu-entry-icon group"><svg fill="none" viewBox="0 0 256 256" class="x-biz-entry-icon menu-entry-icon group"><path d="M14 52c0-13.255 10.745-24 24-24h39.94a31.143 31.143 0 0 1 16.72 4.869l21.717 13.82a31.144 31.144 0 0 0 16.72 4.869H208c13.255 0 24 10.745 24 24V200.2c0 13.255-10.745 24-24 24H38c-13.255 0-24-10.745-24-24V52Z" fill="#F7BE54"></path><path d="M0 200.2V52c0-20.987 17.013-38 38-38v14l-.62.008C24.413 28.336 14 38.952 14 52v148.2l.008.619c.323 12.763 10.61 23.05 23.373 23.373l.619.008h170l.619-.008c12.763-.323 23.05-10.61 23.373-23.373l.008-.619V75.558c0-13.255-10.745-24-24-24v-14c20.987 0 38 17.013 38 38V200.2c0 20.987-17.013 38-38 38H38C17.341 238.2.533 221.714.013 201.181L0 200.2ZM208 37.558v14h-74.902v-14H208ZM77.94 14a45.145 45.145 0 0 1 24.237 7.058l21.717 13.82a17.14 17.14 0 0 0 9.204 2.68v14l-.556-.005a31.144 31.144 0 0 1-16.165-4.864L94.66 32.868A31.143 31.143 0 0 0 77.94 28V14Zm0 0v14H38V14h39.94Z" fill="#EDA426"></path><path d="M14 83h218v118c0 12.703-10.297 23-23 23H37c-12.703 0-23-10.297-23-23V83Z" fill="url(#jdy-biz-71)"></path><defs><linearGradient id="jdy-biz-71" x1="123" y1="83" x2="123" y2="224" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE29E"></stop><stop offset="1" stop-color="#FCD379"></stop></linearGradient></defs></svg></div></span></span><span class="node-title"><a class="x-biz-hyperlink compact fx-entry-node" target="_self"><div><div class="setting group-create"><i class="x-icon iconfont-fx-pc entry-set-icon icon-plus"></i></div><div class="setting"><i class="x-icon iconfont-fx-pc entry-set-icon icon-ellipsis"></i></div></div><div class="entry-name"><span class="name-text">成衣管理</span></div></a></span></div><div class="node-drop-indicator"></div></span></div><div class="tree-node tree-node-key-5b4e8b9068304f247f6a8162 draggable" draggable="true" style="height: 40px; margin-bottom: 0px;"><span class="node-indent" style="width: 0px; flex: 0 0 0px;"></span><span title="裁剪管理" class="node-content-wrapper"><div class="node-content"><span class="node-icon"><span class="group-icon"><div class="fx-menu-entry-icon group"><svg fill="none" viewBox="0 0 256 256" class="x-biz-entry-icon menu-entry-icon group"><path d="M14 52c0-13.255 10.745-24 24-24h39.94a31.143 31.143 0 0 1 16.72 4.869l21.717 13.82a31.144 31.144 0 0 0 16.72 4.869H208c13.255 0 24 10.745 24 24V200.2c0 13.255-10.745 24-24 24H38c-13.255 0-24-10.745-24-24V52Z" fill="#F7BE54"></path><path d="M0 200.2V52c0-20.987 17.013-38 38-38v14l-.62.008C24.413 28.336 14 38.952 14 52v148.2l.008.619c.323 12.763 10.61 23.05 23.373 23.373l.619.008h170l.619-.008c12.763-.323 23.05-10.61 23.373-23.373l.008-.619V75.558c0-13.255-10.745-24-24-24v-14c20.987 0 38 17.013 38 38V200.2c0 20.987-17.013 38-38 38H38C17.341 238.2.533 221.714.013 201.181L0 200.2ZM208 37.558v14h-74.902v-14H208ZM77.94 14a45.145 45.145 0 0 1 24.237 7.058l21.717 13.82a17.14 17.14 0 0 0 9.204 2.68v14l-.556-.005a31.144 31.144 0 0 1-16.165-4.864L94.66 32.868A31.143 31.143 0 0 0 77.94 28V14Zm0 0v14H38V14h39.94Z" fill="#EDA426"></path><path d="M14 83h218v118c0 12.703-10.297 23-23 23H37c-12.703 0-23-10.297-23-23V83Z" fill="url(#jdy-biz-72)"></path><defs><linearGradient id="jdy-biz-72" x1="123" y1="83" x2="123" y2="224" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE29E"></stop><stop offset="1" stop-color="#FCD379"></stop></linearGradient></defs></svg></div></span></span><span class="node-title"><a class="x-biz-hyperlink compact fx-entry-node" target="_self"><div><div class="setting group-create"><i class="x-icon iconfont-fx-pc entry-set-icon icon-plus"></i></div><div class="setting"><i class="x-icon iconfont-fx-pc entry-set-icon icon-ellipsis"></i></div></div><div class="entry-name"><span class="name-text">裁剪管理</span></div></a></span></div><div class="node-drop-indicator"></div></span></div><div class="tree-node tree-node-key-5bd67eecdc06894168b887f9 draggable" draggable="true" style="height: 40px; margin-bottom: 0px;"><span class="node-indent" style="width: 0px; flex: 0 0 0px;"></span><span title="毛衣生产" class="node-content-wrapper"><div class="node-content"><span class="node-icon"><span class="group-icon"><div class="fx-menu-entry-icon group"><svg fill="none" viewBox="0 0 256 256" class="x-biz-entry-icon menu-entry-icon group"><path d="M14 52c0-13.255 10.745-24 24-24h39.94a31.143 31.143 0 0 1 16.72 4.869l21.717 13.82a31.144 31.144 0 0 0 16.72 4.869H208c13.255 0 24 10.745 24 24V200.2c0 13.255-10.745 24-24 24H38c-13.255 0-24-10.745-24-24V52Z" fill="#F7BE54"></path><path d="M0 200.2V52c0-20.987 17.013-38 38-38v14l-.62.008C24.413 28.336 14 38.952 14 52v148.2l.008.619c.323 12.763 10.61 23.05 23.373 23.373l.619.008h170l.619-.008c12.763-.323 23.05-10.61 23.373-23.373l.008-.619V75.558c0-13.255-10.745-24-24-24v-14c20.987 0 38 17.013 38 38V200.2c0 20.987-17.013 38-38 38H38C17.341 238.2.533 221.714.013 201.181L0 200.2ZM208 37.558v14h-74.902v-14H208ZM77.94 14a45.145 45.145 0 0 1 24.237 7.058l21.717 13.82a17.14 17.14 0 0 0 9.204 2.68v14l-.556-.005a31.144 31.144 0 0 1-16.165-4.864L94.66 32.868A31.143 31.143 0 0 0 77.94 28V14Zm0 0v14H38V14h39.94Z" fill="#EDA426"></path><path d="M14 83h218v118c0 12.703-10.297 23-23 23H37c-12.703 0-23-10.297-23-23V83Z" fill="url(#jdy-biz-73)"></path><defs><linearGradient id="jdy-biz-73" x1="123" y1="83" x2="123" y2="224" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE29E"></stop><stop offset="1" stop-color="#FCD379"></stop></linearGradient></defs></svg></div></span></span><span class="node-title"><a class="x-biz-hyperlink compact fx-entry-node" target="_self"><div><div class="setting group-create"><i class="x-icon iconfont-fx-pc entry-set-icon icon-plus"></i></div><div class="setting"><i class="x-icon iconfont-fx-pc entry-set-icon icon-ellipsis"></i></div></div><div class="entry-name"><span class="name-text">毛衣生产</span></div></a></span></div><div class="node-drop-indicator"></div></span></div><div class="tree-node tree-node-key-5a938cff95a7527951f07ea0 draggable" draggable="true" style="height: 40px; margin-bottom: 0px;"><span class="node-indent" style="width: 0px; flex: 0 0 0px;"></span><span title="员工管理" class="node-content-wrapper"><div class="node-content"><span class="node-icon"><span class="group-icon"><div class="fx-menu-entry-icon group"><svg fill="none" viewBox="0 0 256 256" class="x-biz-entry-icon menu-entry-icon group"><path d="M14 52c0-13.255 10.745-24 24-24h39.94a31.143 31.143 0 0 1 16.72 4.869l21.717 13.82a31.144 31.144 0 0 0 16.72 4.869H208c13.255 0 24 10.745 24 24V200.2c0 13.255-10.745 24-24 24H38c-13.255 0-24-10.745-24-24V52Z" fill="#F7BE54"></path><path d="M0 200.2V52c0-20.987 17.013-38 38-38v14l-.62.008C24.413 28.336 14 38.952 14 52v148.2l.008.619c.323 12.763 10.61 23.05 23.373 23.373l.619.008h170l.619-.008c12.763-.323 23.05-10.61 23.373-23.373l.008-.619V75.558c0-13.255-10.745-24-24-24v-14c20.987 0 38 17.013 38 38V200.2c0 20.987-17.013 38-38 38H38C17.341 238.2.533 221.714.013 201.181L0 200.2ZM208 37.558v14h-74.902v-14H208ZM77.94 14a45.145 45.145 0 0 1 24.237 7.058l21.717 13.82a17.14 17.14 0 0 0 9.204 2.68v14l-.556-.005a31.144 31.144 0 0 1-16.165-4.864L94.66 32.868A31.143 31.143 0 0 0 77.94 28V14Zm0 0v14H38V14h39.94Z" fill="#EDA426"></path><path d="M14 83h218v118c0 12.703-10.297 23-23 23H37c-12.703 0-23-10.297-23-23V83Z" fill="url(#jdy-biz-74)"></path><defs><linearGradient id="jdy-biz-74" x1="123" y1="83" x2="123" y2="224" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE29E"></stop><stop offset="1" stop-color="#FCD379"></stop></linearGradient></defs></svg></div></span></span><span class="node-title"><a class="x-biz-hyperlink compact fx-entry-node" target="_self"><div><div class="setting group-create"><i class="x-icon iconfont-fx-pc entry-set-icon icon-plus"></i></div><div class="setting"><i class="x-icon iconfont-fx-pc entry-set-icon icon-ellipsis"></i></div></div><div class="entry-name"><span class="name-text">员工管理</span></div></a></span></div><div class="node-drop-indicator"></div></span></div><div class="tree-node tree-node-key-5aa5f6ad75165e5939b03dc6 draggable" draggable="true" style="height: 40px; margin-bottom: 0px;"><span class="node-indent" style="width: 0px; flex: 0 0 0px;"></span><span title="财务管理" class="node-content-wrapper"><div class="node-content"><span class="node-icon"><span class="group-icon"><div class="fx-menu-entry-icon group"><svg fill="none" viewBox="0 0 256 256" class="x-biz-entry-icon menu-entry-icon group"><path d="M14 52c0-13.255 10.745-24 24-24h39.94a31.143 31.143 0 0 1 16.72 4.869l21.717 13.82a31.144 31.144 0 0 0 16.72 4.869H208c13.255 0 24 10.745 24 24V200.2c0 13.255-10.745 24-24 24H38c-13.255 0-24-10.745-24-24V52Z" fill="#F7BE54"></path><path d="M0 200.2V52c0-20.987 17.013-38 38-38v14l-.62.008C24.413 28.336 14 38.952 14 52v148.2l.008.619c.323 12.763 10.61 23.05 23.373 23.373l.619.008h170l.619-.008c12.763-.323 23.05-10.61 23.373-23.373l.008-.619V75.558c0-13.255-10.745-24-24-24v-14c20.987 0 38 17.013 38 38V200.2c0 20.987-17.013 38-38 38H38C17.341 238.2.533 221.714.013 201.181L0 200.2ZM208 37.558v14h-74.902v-14H208ZM77.94 14a45.145 45.145 0 0 1 24.237 7.058l21.717 13.82a17.14 17.14 0 0 0 9.204 2.68v14l-.556-.005a31.144 31.144 0 0 1-16.165-4.864L94.66 32.868A31.143 31.143 0 0 0 77.94 28V14Zm0 0v14H38V14h39.94Z" fill="#EDA426"></path><path d="M14 83h218v118c0 12.703-10.297 23-23 23H37c-12.703 0-23-10.297-23-23V83Z" fill="url(#jdy-biz-75)"></path><defs><linearGradient id="jdy-biz-75" x1="123" y1="83" x2="123" y2="224" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE29E"></stop><stop offset="1" stop-color="#FCD379"></stop></linearGradient></defs></svg></div></span></span><span class="node-title"><a class="x-biz-hyperlink compact fx-entry-node" target="_self"><div><div class="setting group-create"><i class="x-icon iconfont-fx-pc entry-set-icon icon-plus"></i></div><div class="setting"><i class="x-icon iconfont-fx-pc entry-set-icon icon-ellipsis"></i></div></div><div class="entry-name"><span class="name-text">财务管理</span></div></a></span></div><div class="node-drop-indicator"></div></span></div><div class="tree-node tree-node-key-5af3c886dbeb5e20900b00bb draggable" draggable="true" style="height: 40px; margin-bottom: 0px;"><span class="node-indent" style="width: 0px; flex: 0 0 0px;"></span><span title="仓库管理" class="node-content-wrapper"><div class="node-content"><span class="node-icon"><span class="group-icon"><div class="fx-menu-entry-icon group"><svg fill="none" viewBox="0 0 256 256" class="x-biz-entry-icon menu-entry-icon group"><path d="M14 52c0-13.255 10.745-24 24-24h39.94a31.143 31.143 0 0 1 16.72 4.869l21.717 13.82a31.144 31.144 0 0 0 16.72 4.869H208c13.255 0 24 10.745 24 24V200.2c0 13.255-10.745 24-24 24H38c-13.255 0-24-10.745-24-24V52Z" fill="#F7BE54"></path><path d="M0 200.2V52c0-20.987 17.013-38 38-38v14l-.62.008C24.413 28.336 14 38.952 14 52v148.2l.008.619c.323 12.763 10.61 23.05 23.373 23.373l.619.008h170l.619-.008c12.763-.323 23.05-10.61 23.373-23.373l.008-.619V75.558c0-13.255-10.745-24-24-24v-14c20.987 0 38 17.013 38 38V200.2c0 20.987-17.013 38-38 38H38C17.341 238.2.533 221.714.013 201.181L0 200.2ZM208 37.558v14h-74.902v-14H208ZM77.94 14a45.145 45.145 0 0 1 24.237 7.058l21.717 13.82a17.14 17.14 0 0 0 9.204 2.68v14l-.556-.005a31.144 31.144 0 0 1-16.165-4.864L94.66 32.868A31.143 31.143 0 0 0 77.94 28V14Zm0 0v14H38V14h39.94Z" fill="#EDA426"></path><path d="M14 83h218v118c0 12.703-10.297 23-23 23H37c-12.703 0-23-10.297-23-23V83Z" fill="url(#jdy-biz-76)"></path><defs><linearGradient id="jdy-biz-76" x1="123" y1="83" x2="123" y2="224" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE29E"></stop><stop offset="1" stop-color="#FCD379"></stop></linearGradient></defs></svg></div></span></span><span class="node-title"><a class="x-biz-hyperlink compact fx-entry-node" target="_self"><div><div class="setting group-create"><i class="x-icon iconfont-fx-pc entry-set-icon icon-plus"></i></div><div class="setting"><i class="x-icon iconfont-fx-pc entry-set-icon icon-ellipsis"></i></div></div><div class="entry-name"><span class="name-text">仓库管理</span></div></a></span></div><div class="node-drop-indicator"></div></span></div><div class="tree-node tree-node-key-5b2a013f35e4396e9a23fe07 draggable" draggable="true" style="height: 40px; margin-bottom: 0px;"><span class="node-indent" style="width: 0px; flex: 0 0 0px;"></span><span title="销售统计" class="node-content-wrapper"><div class="node-content"><span class="node-icon"><span class="group-icon"><div class="fx-menu-entry-icon group"><svg fill="none" viewBox="0 0 256 256" class="x-biz-entry-icon menu-entry-icon group"><path d="M14 52c0-13.255 10.745-24 24-24h39.94a31.143 31.143 0 0 1 16.72 4.869l21.717 13.82a31.144 31.144 0 0 0 16.72 4.869H208c13.255 0 24 10.745 24 24V200.2c0 13.255-10.745 24-24 24H38c-13.255 0-24-10.745-24-24V52Z" fill="#F7BE54"></path><path d="M0 200.2V52c0-20.987 17.013-38 38-38v14l-.62.008C24.413 28.336 14 38.952 14 52v148.2l.008.619c.323 12.763 10.61 23.05 23.373 23.373l.619.008h170l.619-.008c12.763-.323 23.05-10.61 23.373-23.373l.008-.619V75.558c0-13.255-10.745-24-24-24v-14c20.987 0 38 17.013 38 38V200.2c0 20.987-17.013 38-38 38H38C17.341 238.2.533 221.714.013 201.181L0 200.2ZM208 37.558v14h-74.902v-14H208ZM77.94 14a45.145 45.145 0 0 1 24.237 7.058l21.717 13.82a17.14 17.14 0 0 0 9.204 2.68v14l-.556-.005a31.144 31.144 0 0 1-16.165-4.864L94.66 32.868A31.143 31.143 0 0 0 77.94 28V14Zm0 0v14H38V14h39.94Z" fill="#EDA426"></path><path d="M14 83h218v118c0 12.703-10.297 23-23 23H37c-12.703 0-23-10.297-23-23V83Z" fill="url(#jdy-biz-77)"></path><defs><linearGradient id="jdy-biz-77" x1="123" y1="83" x2="123" y2="224" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE29E"></stop><stop offset="1" stop-color="#FCD379"></stop></linearGradient></defs></svg></div></span></span><span class="node-title"><a class="x-biz-hyperlink compact fx-entry-node" target="_self"><div><div class="setting group-create"><i class="x-icon iconfont-fx-pc entry-set-icon icon-plus"></i></div><div class="setting"><i class="x-icon iconfont-fx-pc entry-set-icon icon-ellipsis"></i></div></div><div class="entry-name"><span class="name-text">销售统计</span></div></a></span></div><div class="node-drop-indicator"></div></span></div><div class="tree-node tree-node-key-5f046756b32d7a0006941c6e draggable" draggable="true" style="height: 40px; margin-bottom: 0px;"><span class="node-indent" style="width: 0px; flex: 0 0 0px;"></span><span title="销售统计-财务" class="node-content-wrapper"><div class="node-content"><span class="node-icon"><span class="group-icon"><div class="fx-menu-entry-icon group"><svg fill="none" viewBox="0 0 256 256" class="x-biz-entry-icon menu-entry-icon group"><path d="M14 52c0-13.255 10.745-24 24-24h39.94a31.143 31.143 0 0 1 16.72 4.869l21.717 13.82a31.144 31.144 0 0 0 16.72 4.869H208c13.255 0 24 10.745 24 24V200.2c0 13.255-10.745 24-24 24H38c-13.255 0-24-10.745-24-24V52Z" fill="#F7BE54"></path><path d="M0 200.2V52c0-20.987 17.013-38 38-38v14l-.62.008C24.413 28.336 14 38.952 14 52v148.2l.008.619c.323 12.763 10.61 23.05 23.373 23.373l.619.008h170l.619-.008c12.763-.323 23.05-10.61 23.373-23.373l.008-.619V75.558c0-13.255-10.745-24-24-24v-14c20.987 0 38 17.013 38 38V200.2c0 20.987-17.013 38-38 38H38C17.341 238.2.533 221.714.013 201.181L0 200.2ZM208 37.558v14h-74.902v-14H208ZM77.94 14a45.145 45.145 0 0 1 24.237 7.058l21.717 13.82a17.14 17.14 0 0 0 9.204 2.68v14l-.556-.005a31.144 31.144 0 0 1-16.165-4.864L94.66 32.868A31.143 31.143 0 0 0 77.94 28V14Zm0 0v14H38V14h39.94Z" fill="#EDA426"></path><path d="M14 83h218v118c0 12.703-10.297 23-23 23H37c-12.703 0-23-10.297-23-23V83Z" fill="url(#jdy-biz-78)"></path><defs><linearGradient id="jdy-biz-78" x1="123" y1="83" x2="123" y2="224" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE29E"></stop><stop offset="1" stop-color="#FCD379"></stop></linearGradient></defs></svg></div></span></span><span class="node-title"><a class="x-biz-hyperlink compact fx-entry-node" target="_self"><div><div class="setting group-create"><i class="x-icon iconfont-fx-pc entry-set-icon icon-plus"></i></div><div class="setting"><i class="x-icon iconfont-fx-pc entry-set-icon icon-ellipsis"></i></div></div><div class="entry-name"><span class="name-text">销售统计-财务</span></div></a></span></div><div class="node-drop-indicator"></div></span></div><div class="tree-node tree-node-key-5b4ff76bba4f62256658e30b draggable" draggable="true" style="height: 40px; margin-bottom: 0px;"><span class="node-indent" style="width: 0px; flex: 0 0 0px;"></span><span title="财务统计" class="node-content-wrapper"><div class="node-content"><span class="node-icon"><span class="group-icon"><div class="fx-menu-entry-icon group"><svg fill="none" viewBox="0 0 256 256" class="x-biz-entry-icon menu-entry-icon group"><path d="M14 52c0-13.255 10.745-24 24-24h39.94a31.143 31.143 0 0 1 16.72 4.869l21.717 13.82a31.144 31.144 0 0 0 16.72 4.869H208c13.255 0 24 10.745 24 24V200.2c0 13.255-10.745 24-24 24H38c-13.255 0-24-10.745-24-24V52Z" fill="#F7BE54"></path><path d="M0 200.2V52c0-20.987 17.013-38 38-38v14l-.62.008C24.413 28.336 14 38.952 14 52v148.2l.008.619c.323 12.763 10.61 23.05 23.373 23.373l.619.008h170l.619-.008c12.763-.323 23.05-10.61 23.373-23.373l.008-.619V75.558c0-13.255-10.745-24-24-24v-14c20.987 0 38 17.013 38 38V200.2c0 20.987-17.013 38-38 38H38C17.341 238.2.533 221.714.013 201.181L0 200.2ZM208 37.558v14h-74.902v-14H208ZM77.94 14a45.145 45.145 0 0 1 24.237 7.058l21.717 13.82a17.14 17.14 0 0 0 9.204 2.68v14l-.556-.005a31.144 31.144 0 0 1-16.165-4.864L94.66 32.868A31.143 31.143 0 0 0 77.94 28V14Zm0 0v14H38V14h39.94Z" fill="#EDA426"></path><path d="M14 83h218v118c0 12.703-10.297 23-23 23H37c-12.703 0-23-10.297-23-23V83Z" fill="url(#jdy-biz-79)"></path><defs><linearGradient id="jdy-biz-79" x1="123" y1="83" x2="123" y2="224" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE29E"></stop><stop offset="1" stop-color="#FCD379"></stop></linearGradient></defs></svg></div></span></span><span class="node-title"><a class="x-biz-hyperlink compact fx-entry-node" target="_self"><div><div class="setting group-create"><i class="x-icon iconfont-fx-pc entry-set-icon icon-plus"></i></div><div class="setting"><i class="x-icon iconfont-fx-pc entry-set-icon icon-ellipsis"></i></div></div><div class="entry-name"><span class="name-text">财务统计</span></div></a></span></div><div class="node-drop-indicator"></div></span></div><div class="tree-node tree-node-key-5b0148af33e25017a7505565 draggable" draggable="true" style="height: 40px; margin-bottom: 0px;"><span class="node-indent" style="width: 0px; flex: 0 0 0px;"></span><span title="原料统计" class="node-content-wrapper"><div class="node-content"><span class="node-icon"><span class="group-icon"><div class="fx-menu-entry-icon group"><svg fill="none" viewBox="0 0 256 256" class="x-biz-entry-icon menu-entry-icon group"><path d="M14 52c0-13.255 10.745-24 24-24h39.94a31.143 31.143 0 0 1 16.72 4.869l21.717 13.82a31.144 31.144 0 0 0 16.72 4.869H208c13.255 0 24 10.745 24 24V200.2c0 13.255-10.745 24-24 24H38c-13.255 0-24-10.745-24-24V52Z" fill="#F7BE54"></path><path d="M0 200.2V52c0-20.987 17.013-38 38-38v14l-.62.008C24.413 28.336 14 38.952 14 52v148.2l.008.619c.323 12.763 10.61 23.05 23.373 23.373l.619.008h170l.619-.008c12.763-.323 23.05-10.61 23.373-23.373l.008-.619V75.558c0-13.255-10.745-24-24-24v-14c20.987 0 38 17.013 38 38V200.2c0 20.987-17.013 38-38 38H38C17.341 238.2.533 221.714.013 201.181L0 200.2ZM208 37.558v14h-74.902v-14H208ZM77.94 14a45.145 45.145 0 0 1 24.237 7.058l21.717 13.82a17.14 17.14 0 0 0 9.204 2.68v14l-.556-.005a31.144 31.144 0 0 1-16.165-4.864L94.66 32.868A31.143 31.143 0 0 0 77.94 28V14Zm0 0v14H38V14h39.94Z" fill="#EDA426"></path><path d="M14 83h218v118c0 12.703-10.297 23-23 23H37c-12.703 0-23-10.297-23-23V83Z" fill="url(#jdy-biz-80)"></path><defs><linearGradient id="jdy-biz-80" x1="123" y1="83" x2="123" y2="224" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE29E"></stop><stop offset="1" stop-color="#FCD379"></stop></linearGradient></defs></svg></div></span></span><span class="node-title"><a class="x-biz-hyperlink compact fx-entry-node" target="_self"><div><div class="setting group-create"><i class="x-icon iconfont-fx-pc entry-set-icon icon-plus"></i></div><div class="setting"><i class="x-icon iconfont-fx-pc entry-set-icon icon-ellipsis"></i></div></div><div class="entry-name"><span class="name-text">原料统计</span></div></a></span></div><div class="node-drop-indicator"></div></span></div><div class="tree-node tree-node-key-5f046b12f532dc0006f78279 draggable" draggable="true" style="height: 40px; margin-bottom: 0px;"><span class="node-indent" style="width: 0px; flex: 0 0 0px;"></span><span title="原料统计-财务" class="node-content-wrapper"><div class="node-content"><span class="node-icon"><span class="group-icon"><div class="fx-menu-entry-icon group"><svg fill="none" viewBox="0 0 256 256" class="x-biz-entry-icon menu-entry-icon group"><path d="M14 52c0-13.255 10.745-24 24-24h39.94a31.143 31.143 0 0 1 16.72 4.869l21.717 13.82a31.144 31.144 0 0 0 16.72 4.869H208c13.255 0 24 10.745 24 24V200.2c0 13.255-10.745 24-24 24H38c-13.255 0-24-10.745-24-24V52Z" fill="#F7BE54"></path><path d="M0 200.2V52c0-20.987 17.013-38 38-38v14l-.62.008C24.413 28.336 14 38.952 14 52v148.2l.008.619c.323 12.763 10.61 23.05 23.373 23.373l.619.008h170l.619-.008c12.763-.323 23.05-10.61 23.373-23.373l.008-.619V75.558c0-13.255-10.745-24-24-24v-14c20.987 0 38 17.013 38 38V200.2c0 20.987-17.013 38-38 38H38C17.341 238.2.533 221.714.013 201.181L0 200.2ZM208 37.558v14h-74.902v-14H208ZM77.94 14a45.145 45.145 0 0 1 24.237 7.058l21.717 13.82a17.14 17.14 0 0 0 9.204 2.68v14l-.556-.005a31.144 31.144 0 0 1-16.165-4.864L94.66 32.868A31.143 31.143 0 0 0 77.94 28V14Zm0 0v14H38V14h39.94Z" fill="#EDA426"></path><path d="M14 83h218v118c0 12.703-10.297 23-23 23H37c-12.703 0-23-10.297-23-23V83Z" fill="url(#jdy-biz-81)"></path><defs><linearGradient id="jdy-biz-81" x1="123" y1="83" x2="123" y2="224" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE29E"></stop><stop offset="1" stop-color="#FCD379"></stop></linearGradient></defs></svg></div></span></span><span class="node-title"><a class="x-biz-hyperlink compact fx-entry-node" target="_self"><div><div class="setting group-create"><i class="x-icon iconfont-fx-pc entry-set-icon icon-plus"></i></div><div class="setting"><i class="x-icon iconfont-fx-pc entry-set-icon icon-ellipsis"></i></div></div><div class="entry-name"><span class="name-text">原料统计-财务</span></div></a></span></div><div class="node-drop-indicator"></div></span></div><div class="tree-node tree-node-key-5c8f4e99784b1242445733c4 draggable" draggable="true" style="height: 40px; margin-bottom: 0px;"><span class="node-indent" style="width: 0px; flex: 0 0 0px;"></span><span title="经营报表" class="node-content-wrapper"><div class="node-content"><span class="node-icon"><span class="group-icon"><div class="fx-menu-entry-icon group"><svg fill="none" viewBox="0 0 256 256" class="x-biz-entry-icon menu-entry-icon group"><path d="M14 52c0-13.255 10.745-24 24-24h39.94a31.143 31.143 0 0 1 16.72 4.869l21.717 13.82a31.144 31.144 0 0 0 16.72 4.869H208c13.255 0 24 10.745 24 24V200.2c0 13.255-10.745 24-24 24H38c-13.255 0-24-10.745-24-24V52Z" fill="#F7BE54"></path><path d="M0 200.2V52c0-20.987 17.013-38 38-38v14l-.62.008C24.413 28.336 14 38.952 14 52v148.2l.008.619c.323 12.763 10.61 23.05 23.373 23.373l.619.008h170l.619-.008c12.763-.323 23.05-10.61 23.373-23.373l.008-.619V75.558c0-13.255-10.745-24-24-24v-14c20.987 0 38 17.013 38 38V200.2c0 20.987-17.013 38-38 38H38C17.341 238.2.533 221.714.013 201.181L0 200.2ZM208 37.558v14h-74.902v-14H208ZM77.94 14a45.145 45.145 0 0 1 24.237 7.058l21.717 13.82a17.14 17.14 0 0 0 9.204 2.68v14l-.556-.005a31.144 31.144 0 0 1-16.165-4.864L94.66 32.868A31.143 31.143 0 0 0 77.94 28V14Zm0 0v14H38V14h39.94Z" fill="#EDA426"></path><path d="M14 83h218v118c0 12.703-10.297 23-23 23H37c-12.703 0-23-10.297-23-23V83Z" fill="url(#jdy-biz-82)"></path><defs><linearGradient id="jdy-biz-82" x1="123" y1="83" x2="123" y2="224" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE29E"></stop><stop offset="1" stop-color="#FCD379"></stop></linearGradient></defs></svg></div></span></span><span class="node-title"><a class="x-biz-hyperlink compact fx-entry-node" target="_self"><div><div class="setting group-create"><i class="x-icon iconfont-fx-pc entry-set-icon icon-plus"></i></div><div class="setting"><i class="x-icon iconfont-fx-pc entry-set-icon icon-ellipsis"></i></div></div><div class="entry-name"><span class="name-text">经营报表</span></div></a></span></div><div class="node-drop-indicator"></div></span></div><div class="tree-node tree-node-key-5a938d51f27ac74a6191a70a draggable" draggable="true" style="height: 40px; margin-bottom: 0px;"><span class="node-indent" style="width: 0px; flex: 0 0 0px;"></span><span title="统计汇总" class="node-content-wrapper"><div class="node-content"><span class="node-icon"><span class="group-icon"><div class="fx-menu-entry-icon group"><svg fill="none" viewBox="0 0 256 256" class="x-biz-entry-icon menu-entry-icon group"><path d="M14 52c0-13.255 10.745-24 24-24h39.94a31.143 31.143 0 0 1 16.72 4.869l21.717 13.82a31.144 31.144 0 0 0 16.72 4.869H208c13.255 0 24 10.745 24 24V200.2c0 13.255-10.745 24-24 24H38c-13.255 0-24-10.745-24-24V52Z" fill="#F7BE54"></path><path d="M0 200.2V52c0-20.987 17.013-38 38-38v14l-.62.008C24.413 28.336 14 38.952 14 52v148.2l.008.619c.323 12.763 10.61 23.05 23.373 23.373l.619.008h170l.619-.008c12.763-.323 23.05-10.61 23.373-23.373l.008-.619V75.558c0-13.255-10.745-24-24-24v-14c20.987 0 38 17.013 38 38V200.2c0 20.987-17.013 38-38 38H38C17.341 238.2.533 221.714.013 201.181L0 200.2ZM208 37.558v14h-74.902v-14H208ZM77.94 14a45.145 45.145 0 0 1 24.237 7.058l21.717 13.82a17.14 17.14 0 0 0 9.204 2.68v14l-.556-.005a31.144 31.144 0 0 1-16.165-4.864L94.66 32.868A31.143 31.143 0 0 0 77.94 28V14Zm0 0v14H38V14h39.94Z" fill="#EDA426"></path><path d="M14 83h218v118c0 12.703-10.297 23-23 23H37c-12.703 0-23-10.297-23-23V83Z" fill="url(#jdy-biz-83)"></path><defs><linearGradient id="jdy-biz-83" x1="123" y1="83" x2="123" y2="224" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE29E"></stop><stop offset="1" stop-color="#FCD379"></stop></linearGradient></defs></svg></div></span></span><span class="node-title"><a class="x-biz-hyperlink compact fx-entry-node" target="_self"><div><div class="setting group-create"><i class="x-icon iconfont-fx-pc entry-set-icon icon-plus"></i></div><div class="setting"><i class="x-icon iconfont-fx-pc entry-set-icon icon-ellipsis"></i></div></div><div class="entry-name"><span class="name-text">统计汇总</span></div></a></span></div><div class="node-drop-indicator"></div></span></div><div class="tree-node tree-node-key-5b6d500a24208742e24c4350 draggable" draggable="true" style="height: 40px; margin-bottom: 0px;"><span class="node-indent" style="width: 0px; flex: 0 0 0px;"></span><span title="系统使用说明" class="node-content-wrapper"><div class="node-content"><span class="node-icon"><div class="fx-menu-entry-icon form"><svg fill="none" viewBox="0 0 256 256" class="x-biz-entry-icon menu-entry-icon form" style="--fx-icon-color-gradient-primary-0: #02A1F0; --fx-icon-color-gradient-primary-1: #38BCFF; --fx-icon-color-gradient-primary-2: #83D8FC;"><g filter="url(#jdy-biz-84)"><path d="M20 40.058c0-15.464 12.536-28 28-28h120.322a28.002 28.002 0 0 1 21.557 10.13l39.677 47.864A27.997 27.997 0 0 1 236 87.922v128.136c0 15.464-12.536 28-28 28H48c-15.464 0-28-12.536-28-28v-176Z" fill="url(#jdy-biz-85)"></path><path d="M169.36 11.941c7.961.554 15.385 4.28 20.509 10.369L229.3 69.164a28.487 28.487 0 0 1 6.7 17.411l-.068 1.366c-.351-5.785-5.18-10.3-11.017-10.3h-25.214c-12.506 0-22.643-10.066-22.643-22.483V23.522c0-5.436-3.74-10.17-9.058-11.463l1.36-.118Z" fill="var(--fx-icon-color-gradient-primary-2, #83D8FC)"></path><path d="M50.115 105.128a8.225 8.225 0 0 1 8.225-8.225h56.243a8.225 8.225 0 0 1 8.225 8.225v8.474a8.225 8.225 0 0 1-8.225 8.224H58.34a8.224 8.224 0 0 1-8.225-8.224v-8.474Zm0 54a8.225 8.225 0 0 1 8.225-8.225h137.243a8.225 8.225 0 0 1 8.225 8.225v8.474a8.225 8.225 0 0 1-8.225 8.224H58.34a8.224 8.224 0 0 1-8.225-8.224v-8.474Z" fill="#fff"></path></g><defs><linearGradient id="jdy-biz-85" x1="236" y1="244.058" x2="-22.327" y2="77.839" gradientUnits="userSpaceOnUse"><stop stop-color="var(--fx-icon-color-gradient-primary-0, #02A1F0)"></stop><stop offset="1" stop-color="var(--fx-icon-color-gradient-primary-1, #38BCFF)"></stop></linearGradient><filter id="jdy-biz-84" x="20" y="11.941" width="221.192" height="237.309" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feFlood flood-opacity="0" result="BackgroundImageFix"></feFlood><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"></feBlend><feColorMatrix in="SourceAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"></feColorMatrix><feOffset dx="5.192" dy="5.192"></feOffset><feGaussianBlur stdDeviation="3.635"></feGaussianBlur><feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"></feComposite><feColorMatrix values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.28 0"></feColorMatrix><feBlend in2="shape" result="effect1_innerShadow_485_729511"></feBlend></filter></defs></svg></div></span><span class="node-title"><a class="x-biz-hyperlink compact fx-entry-node" href="/dashboard/app/69b9093170ed57cfc8a431cf/form/5b6d500a24208742e24c4350/edit" target="_self"><div><div class="setting"><i class="x-icon iconfont-fx-pc entry-set-icon icon-ellipsis"></i></div></div><div class="entry-name"><span class="name-text">系统使用说明</span></div></a></span></div><div class="node-drop-indicator"></div></span></div><div class="tree-node tree-node-key-5f27920fb21f0f00068ef94b draggable" draggable="true" style="height: 40px; margin-bottom: 0px;"><span class="node-indent" style="width: 0px; flex: 0 0 0px;"></span><span title="供应商面料管理" class="node-content-wrapper"><div class="node-content"><span class="node-icon"><span class="group-icon"><div class="fx-menu-entry-icon group"><svg fill="none" viewBox="0 0 256 256" class="x-biz-entry-icon menu-entry-icon group"><path d="M14 52c0-13.255 10.745-24 24-24h39.94a31.143 31.143 0 0 1 16.72 4.869l21.717 13.82a31.144 31.144 0 0 0 16.72 4.869H208c13.255 0 24 10.745 24 24V200.2c0 13.255-10.745 24-24 24H38c-13.255 0-24-10.745-24-24V52Z" fill="#F7BE54"></path><path d="M0 200.2V52c0-20.987 17.013-38 38-38v14l-.62.008C24.413 28.336 14 38.952 14 52v148.2l.008.619c.323 12.763 10.61 23.05 23.373 23.373l.619.008h170l.619-.008c12.763-.323 23.05-10.61 23.373-23.373l.008-.619V75.558c0-13.255-10.745-24-24-24v-14c20.987 0 38 17.013 38 38V200.2c0 20.987-17.013 38-38 38H38C17.341 238.2.533 221.714.013 201.181L0 200.2ZM208 37.558v14h-74.902v-14H208ZM77.94 14a45.145 45.145 0 0 1 24.237 7.058l21.717 13.82a17.14 17.14 0 0 0 9.204 2.68v14l-.556-.005a31.144 31.144 0 0 1-16.165-4.864L94.66 32.868A31.143 31.143 0 0 0 77.94 28V14Zm0 0v14H38V14h39.94Z" fill="#EDA426"></path><path d="M14 83h218v118c0 12.703-10.297 23-23 23H37c-12.703 0-23-10.297-23-23V83Z" fill="url(#jdy-biz-86)"></path><defs><linearGradient id="jdy-biz-86" x1="123" y1="83" x2="123" y2="224" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE29E"></stop><stop offset="1" stop-color="#FCD379"></stop></linearGradient></defs></svg></div></span></span><span class="node-title"><a class="x-biz-hyperlink compact fx-entry-node" target="_self"><div><div class="setting group-create"><i class="x-icon iconfont-fx-pc entry-set-icon icon-plus"></i></div><div class="setting"><i class="x-icon iconfont-fx-pc entry-set-icon icon-ellipsis"></i></div></div><div class="entry-name"><span class="name-text">供应商面料管理</span></div></a></span></div><div class="node-drop-indicator"></div></span></div><div class="tree-node tree-node-key-6829aa4789543ced15c309c3 draggable" draggable="true" style="height: 40px; margin-bottom: 0px;"><span class="node-indent" style="width: 0px; flex: 0 0 0px;"></span><span title="盘点统计表" class="node-content-wrapper"><div class="node-content"><span class="node-icon"><div class="fx-menu-entry-icon dash"><svg fill="none" viewBox="0 0 256 256" class="x-biz-entry-icon menu-entry-icon dash" style="--fx-icon-color-gradient-primary-0: #7859EB; --fx-icon-color-gradient-primary-1: #957CF7; --fx-icon-color-gradient-primary-2: #B3A3FF;"><g filter="url(#jdy-biz-87)"><rect x="15" y="18.509" width="226" height="183.64" rx="28" fill="url(#jdy-biz-88)"></rect><path d="M95.714 202.149H41.232C25.09 202.149 15 189.289 15 175.914v-3.531h226v2.522c0 13.375-11.098 27.244-26.232 27.244h-54.482l14.338 28.678c2.683 5.367-1.219 11.682-7.22 11.682H88.596c-6 0-9.903-6.315-7.22-11.682l14.338-28.678Z" fill="var(--fx-icon-color-gradient-primary-2, #83D8FC)"></path><path d="M188.131 53.945c6.093-.994 11.367 4.28 10.373 10.374l-4.827 29.573c-.365 2.236-3.108 3.12-4.71 1.519l-8.415-8.415-40.3 40.304c-5.429 5.429-14.231 5.428-19.66-.001l-16.464-16.466-29.346 29.347a10.423 10.423 0 0 1-7.372 3.054c-9.288 0-13.94-11.229-7.373-17.798l34.261-34.263c5.429-5.429 14.231-5.43 19.66 0l16.464 16.465 35.386-35.388-8.767-8.768c-1.601-1.602-.717-4.345 1.518-4.71l29.572-4.827Z" fill="#fff"></path></g><defs><linearGradient id="jdy-biz-88" x1="241" y1="202.149" x2="19.234" y2="13.531" gradientUnits="userSpaceOnUse"><stop stop-color="var(--fx-icon-color-gradient-primary-0, #02A1F0)"></stop><stop offset="1" stop-color="var(--fx-icon-color-gradient-primary-1, #38BCFF)"></stop></linearGradient><filter id="jdy-biz-87" x="15" y="18.509" width="231.239" height="229.239" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feFlood flood-opacity="0" result="BackgroundImageFix"></feFlood><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"></feBlend><feColorMatrix in="SourceAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"></feColorMatrix><feOffset dx="5.239" dy="5.239"></feOffset><feGaussianBlur stdDeviation="3.667"></feGaussianBlur><feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"></feComposite><feColorMatrix values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.28 0"></feColorMatrix><feBlend in2="shape" result="effect1_innerShadow_485_729678"></feBlend></filter></defs></svg></div></span><span class="node-title"><a class="x-biz-hyperlink compact fx-entry-node" href="/dashboard/app/69b9093170ed57cfc8a431cf/dash/6829aa4789543ced15c309c3/edit" target="_self"><div><div class="setting"><i class="x-icon iconfont-fx-pc entry-set-icon icon-ellipsis"></i></div></div><div class="entry-name"><span class="name-text">盘点统计表</span></div></a></span></div><div class="node-drop-indicator"></div></span></div></div></div><div class="fx-app-menu-manage"><div class="manage-btn-wrapper"><i class="x-icon iconfont-fx-pc icon-set"></i><span>应用后台</span></div></div><div class="resize-line"></div><button type="button" class="x-button x-button-css-var size-small style-text-normal has-icon is-only-icon sidebar-toggle"><span class="x-button-icon-wrapper">​<span class="x-button-icon"><svg viewBox="0 0 1024 1024"><path d="M512 904c-9.6 0-20.8-3.2-27.2-11.2l-352-344c-8-8-11.2-17.6-12.8-28.8 0-11.2 3.2-20.8 11.2-28.8l352-360c16-16 40-16 56 0s16 40 0 56L216 518.4l323.2 316.8c16 16 16 40 0 56-6.4 8-17.6 12.8-27.2 12.8zm380.8-12.8c16-16 14.4-41.6 0-56L568 518.4l324.8-331.2c16-16 14.4-41.6 0-56-16-16-41.6-14.4-56 0l-352 360c-8 8-11.2 17.6-11.2 28.8s4.8 20.8 12.8 28.8l352 344c8 8 17.6 11.2 27.2 11.2 8 0 19.2-4.8 27.2-12.8z"></path></svg></span></span></button></div><div class="right-pane app-view-content" style="left: 280px;"><div class="fx-non-fixed-navigation-bar app-view-content-header"><div class="navigation-right"><div class="fx-nav-groups compact-nav-groups"><div class="nav-group"><div class="comp-item contacts"><div class="fx-nav-contact"><i class="x-icon iconfont-fx-pc icon-contact"></i></div></div><div class="x-divider x-divider-vertical nav-divider"></div></div><div class="nav-group"><div class="comp-item message"><div class="fx-nav-message"><div class="x-badge size-middle"><i class="x-svgicon"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" class="bell_svg__icon" viewBox="0 0 1024 1024" fill="currentColor" aria-hidden="true" focusable="false"><path d="M846.4 844.8c0-1.6 1.6-1.6 1.6-3.2s1.6-1.6 1.6-3.2 1.6-1.6 1.6-3.2 1.6-3.2 1.6-3.2c0-1.6 0-1.6 1.6-3.2 1.6-4.8 1.6-11.2 0-16 0-3.2-1.6-4.8-1.6-8l-38.4-91.2V460.8c0-128-80-238.4-193.6-281.6v-9.6c0-60.8-49.6-108.8-108.8-108.8s-108.8 49.6-108.8 108.8v9.6c-113.6 43.2-193.6 153.6-193.6 281.6v252.8l-38.4 91.2c-1.6 3.2-1.6 4.8-1.6 8-1.6 4.8-1.6 11.2 0 16 0 1.6 0 1.6 1.6 3.2 0 1.6 0 3.2 1.6 3.2 0 1.6 1.6 1.6 1.6 3.2s1.6 1.6 1.6 3.2 1.6 1.6 1.6 3.2l3.2 3.2c1.6 1.6 1.6 1.6 3.2 1.6l3.2 3.2c1.6 1.6 4.8 3.2 6.4 3.2 3.2 1.6 4.8 1.6 8 1.6s4.8 1.6 8 1.6h180.8c9.6 59.2 60.8 104 123.2 104s113.6-44.8 123.2-104H816c3.2 0 4.8 0 8-1.6 3.2 0 4.8-1.6 8-1.6 1.6-1.6 4.8-1.6 6.4-3.2 1.6 0 1.6-1.6 3.2-3.2 1.6 0 1.6-1.6 3.2-1.6 0-1.6 1.6-1.6 1.6-3.2"></path></svg></i><span class="badge-count badge-count-dot" style="margin-left: -6px; margin-bottom: -8px;"></span></div></div></div><div class="comp-item guideVideo"></div><div class="comp-item help"><div class="fx-nav-chatBot"><div><i class="x-icon iconfont-fx-pc icon-help"></i></div></div></div><div class="comp-item profile"><div class="fx-user-panel"><div class="x-avatar user-avatar color-5 circle 22" style="width: 22px; height: 22px; line-height: 20px; font-size: 12px;">林</div></div></div></div></div></div></div><div class="fx-app-content"><div class="app-navigation"><div class="x-tab horizontal-tab fx-flow-manage-filter-tab size-normal theme-default"><div class="tab-header filter-tab-header"><div class="tab-header-box"><ul class="tab-header-wrapper" style="transform: translate(0px, 0px);"><li class="tab-header-item tab-header-active" data-tab-id="all"><div class="tab-header-content">我的待办（全部）</div></li></ul></div></div><div class="x-tab-content"></div></div></div><div class="app-content fx-flow-manage-pane"><div class="fx-flow-list-toolbar"><div class="left"><div class="x-tab horizontal-tab fx-flow-center-list-tab tab-title-group size-normal theme-modern"><div class="tab-header"><div class="tab-header-box"><ul class="tab-header-wrapper" style="transform: translate(0px, 0px);"><li class="tab-header-item tab-header-active" data-tab-id="all"><div class="tab-header-content"><span class="flow-tab-text">全部（0）</span></div></li><li class="tab-header-item" data-tab-id="timeout"><div class="tab-header-content"><span class="flow-tab-text">已超时</span></div></li><li class="tab-header-item" data-tab-id="urged"><div class="tab-header-content"><span class="flow-tab-text">催办</span></div></li><li class="tab-header-item" data-tab-id="backed"><div class="tab-header-content"><span class="flow-tab-text">回退</span></div></li><li class="tab-header-item" data-tab-id="saved"><div class="tab-header-content"><span class="flow-tab-text">暂存</span></div></li></ul></div></div><div class="x-tab-content"></div></div></div><div class="right"><div class="x-biz-search-input search-ipt solid"><div class="input-wrapper"><div class="input-content show-search-icon"><div class="input-prefix"><i class="x-svgicon x-svgicon-SearchOutlined"><svg viewBox="0 0 1024 1024" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M892.8 835.2 726.4 668.8C772.8 609.6 800 536 800 456c0-190.4-153.6-344-344-344S112 265.6 112 456s153.6 344 344 344c80 0 155.2-27.2 212.8-73.6l166.4 166.4c8 8 17.6 11.2 28.8 11.2s20.8-3.2 28.8-11.2c14.4-16 14.4-41.6 0-57.6zM456 720c-145.6 0-264-118.4-264-264s118.4-264 264-264 264 118.4 264 264-118.4 264-264 264z"></path></svg></i></div><input type="text" placeholder="搜索流程信息" value="" style=""></div></div></div><div class="flow-btn"><i class="x-icon iconfont-fx-pc icon-filter"></i>筛选</div><div class="flow-btn"><i class="x-icon iconfont-fx-pc icon-sort"></i>排序</div><div class="flow-btn"><i class="x-icon iconfont-fx-pc icon-widget-checkboxgroup"></i>批量提交</div></div></div><div class="fx-flow-manage-list"><div class="fx-flow-manage-empty"><div class="x-result flow-empty size-large"><div class="result-img"><img src="https://g.jdycdn.com/static/app/pc/e8ff133b4a50.png" alt="" style="height: 140px;"></div><div class="result-description">暂无待办任务</div></div></div></div></div></div></div></div></div></div></div><script type="text/javascript">window.jdy_config = {"site":"https://www.jiandaoyun.com","link_site":"https://link.jiandaoyun.com","api_site":"https://api.jiandaoyun.com","kms_site":"https://kms.jiandaoyun.com","assets_site":"https://g.jdycdn.com","assets_path":"https://g.jdycdn.com/app/pc/v10203","amap":{"security_config":{},"js_sdk_url":"https://webapi.amap.com/maps?v=2.0&key=c471351bf394765d2c41e58ac7540233","geo_json_path":"https://g.jdycdn.com/shared/geojson/2024-03-28","key":"c471351bf394765d2c41e58ac7540233"},"cookie_domain":".jiandaoyun.com","version":"10.20.3","track_log_host":"https://track.jiandaoyun.com/log/v1","track_log_token":"tGNCydA0h/9THLPQfxl6PnkZJsgms8L9Zu/K6JkGf4GXqjLlVdFcrHBZawrOFC0bnFScHqyYe6nkMwYd0gymtQ==","track_enable":true,"transmission_encryption_enable":true,"websocket_site":"https://messaging.jiandaoyun.com","help_site":"https://hc.jiandaoyun.com","edu_site":"https://edu.fanruan.com","home_site":"https://www.jiandaoyun.com","price":"https://www.jiandaoyun.com/index/price","template":"https://www.jiandaoyun.com/index/solution_center","home_site_links":{"term_purchase":"https://www.jiandaoyun.com/index/term/purchase","term_link":"https://www.jiandaoyun.com/index/term/links","term_index":"https://www.jiandaoyun.com/index/term","term_privacy":"https://www.jiandaoyun.com/index/term/privacy"},"brand_name":{"zh_cn":"简道云","zh_tw":"簡道雲","en_us":"Jian Daoyun","de_de":"Jodoo","es_es":"Jodoo","fr_fr":"Jodoo","id_id":"Jodoo","ja_jp":"Jodoo","km_kh":"Jodoo","ko_kr":"Jodoo","pt_pt":"Jodoo","ru_ru":"Jodoo","th_th":"Jodoo","vi_vn":"Jodoo"},"brand_logo":{"pure":"https://g.jdycdn.com/shared/images/logo/pure.png","text":"https://g.jdycdn.com/shared/images/logo/logo_text.png"},"suite_name":{"1":{"zh_cn":{"name":"简道云"},"zh_tw":{"name":"簡道雲"},"en_us":{"name":"Jian Daoyun"}},"99":{"zh_cn":{"name":"九数云"},"zh_tw":{"name":"九數雲"},"en_us":{"name":"Jiushuyun"}},"100":{"zh_cn":{"name":"九数云（独立版）"},"zh_tw":{"name":"九數雲（獨立版）"},"en_us":{"name":"jiushuyun (Standalone)"}}},"locale":"zh_cn","timezone":{"label":"Asia/Shanghai","etc":"Etc/GMT-8"},"region":{"use12Hour":false,"dateTimeFormat":{"ymd_hms":"YYYY-MM-DD HH:mm:ss","ymd_hm":"YYYY-MM-DD HH:mm","ymd":"YYYY-MM-DD","ym":"YYYY-MM","hms":"HH:mm:ss","hm":"HH:mm"},"weekStart":1,"yearStart":4,"decimalSeparator":".","thousandSeparator":","},"function_map":{"dd_addon":true,"guest_corp_import":true,"open_plugin_payment":true,"pay":true,"order_info":true,"user_cancel":true,"fine_report_server":true,"contact_phone":true,"platform_phone":true,"mfa":true,"platform_sms":true,"business_info":true,"corp_coop":true,"corp_wechat":true,"user_profile_wechat":true,"corp_wxwork":true,"corp_dingtalk":true,"corp_lark":true,"oauth_google":false,"form_widget":{"phone":true,"location":true,"address":true,"ocr":true},"form_widget_format":{"text_format":true},"dash_widget":{"map":true},"channel_notify":{"sms":true,"email":true,"wechat":true,"coop_integration":true},"bpa":true,"tenant_verify":true,"user_video_guide":true,"qixin_search_service":true,"login_location_service":true,"scan_codes":true,"user_third_party_guide":true,"custom_workbench":true,"jsy_server":true,"kms":true,"email_unbind":true,"current_service_level":true,"member_auto_sync":true,"help_mobile":true,"register_banner":true,"signin_banner":true,"tenant_register":true,"office_print":true,"support":true,"user_persona":true,"crm":true,"corp_mfa":false,"notify_text_wx_hint":true,"direct_user_provisioning":false,"dash_point_map":true,"wechat_service":true,"corp_worth":true,"register_persona":true,"email_register_front":false,"account_exclusive_banner":false,"register_animation":true,"product_center":true,"coin":true,"auto_fill":true,"flow_system_message":false,"all_watermark_content":true,"attachment_control":true,"app_attachment_control":true,"license_plate_widget":true,"ai_lab":true,"fr_passport":true,"phone_authn":true,"tpl_center_lang":false,"archive":true,"ai_search_entry":true,"mobile_contact_change":true},"locale_list":["zh_cn","zh_tw","en_us","id_id","de_de","es_es","fr_fr","pt_pt","vi_vn","ru_ru","th_th","km_kh","ja_jp","ko_kr"],"anonymous_locale_list":["zh_cn","zh_tw","en_us"],"calling_code_list":[{"label":"","children":[{"text":{"zh_cn":"中国 +86","en_us":"China +86","zh_tw":"中國 +86"},"value":"+86"},{"text":{"zh_cn":"中国台湾 +886","en_us":"Taiwan +886","zh_tw":"中國台灣 +886"},"value":"+886"},{"text":{"zh_cn":"中国香港 +852","en_us":"Hong Kong +852","zh_tw":"中國香港 +852"},"value":"+852"},{"text":{"zh_cn":"中国澳门 +853","en_us":"Macao +853","zh_tw":"中國澳門 +853"},"value":"+853"}]}],"link":{"feedback":"https://t6ixa9nyl6.jiandaoyun.com/f/627e1385364620000707ee7d","evaluate":"","learning_path":"https://edu.fanruan.com/studypath/jiandaoyun","customize_better_version":"https://www.jiandaoyun.com/f/5a1fd19603f8b9264c1f96df","purchase_coin":"/profile/order/create?type=coin","technical_support_link":"/help/chat_online","application_customization_link":"https://www.jiandaoyun.com/f/5a1fd19603f8b9264c1f96df","template_customization_link":"https://t6ixa9nyl6.jiandaoyun.com/f/5e70960fc5a9e20006a08f86","open_platform_feedback_link":"https://t6ixa9nyl6.jiandaoyun.com/f/6005518bc9f3660006e9d764","isv_query_link":"https://sotm18v5qn.jiandaoyun.com/q/6260fcfc4cedf60007a36ec7","user_feedback_link":"https://t6ixa9nyl6.jiandaoyun.com/f/5d413d0956cd4e7ca4e3dc46","sys_admin_apply_link":"https://t6ixa9nyl6.jiandaoyun.com/f/68d64397289963782b5b1817","dash_learn_center":"https://t6ixa9nyl6.jiandaoyun.com/dash/645c4b2015da800008d8fed8","private_plugin_usage_agreement":"https://hc.jiandaoyun.com/open/17159","upload_certificate":"https://t6ixa9nyl6.jiandaoyun.com/f/65a88d95a482d53427773d5c","ums_merchant_apply_link":"https://t6ixa9nyl6.jiandaoyun.com/f/673bf2fba905aa4f20350b53","paid_app_inquiry":"https://t6ixa9nyl6.jiandaoyun.com/f/68da35a5dc42561c046c0cdc"},"trace":{"src":"https://hm.baidu.com/hm.js?de47dd1629940fe88b02865de93dd9fe","register_gtm":"https://www.googletagmanager.com/gtm.js?id=GTM-PPSMWVW","baidu_ocpc":"https://fxgate.baidu.com/angelia/fcagl.js?production=_f7L2XwGXjyszb4d1e2oxPybgD","sensorsdata":"https://fanruan-pro.datasink.sensorsdata.cn/sa?project=JDY&token=e5fd34f3af22b588"},"common_front_metadata":{"keywords":"零代码，低代码，apaas，在线表单，流程引擎，在线报表，知识库，数据管理，快速开发工具","description":"简道云是零代码的应用搭建平台，可以帮助各行业人员在不使用代码的情况下搭建个性化的CRM、ERP、OA、项目管理、进销存等系统，产品包含自定义表单、自定义报表、自定义流程引擎、知识库、团队协作等功能，适用于各种业务场景。"},"platform_front_meta":{"keywords":"零代码，低代码，apaas，在线表单，流程引擎，在线报表，知识库，数据管理，快速开发工具","description":"零代码平台助力企业低成本快速搭建管理应用，支持超大数据量计算与可视化分析，灵活实现从数据采集、流转到处理、分析及展示的全流程管理"},"sentry":{"pc":{"dsn":"https://660607b28c55438cac8fc9a104e308f1@sentry.jiandaoyun.com/31","sample_ratio":1},"mobile":{"dsn":"https://fa1a6340d4d34c23985c81b3e3447b86@sentry.jiandaoyun.com/25","sample_ratio":1}},"corp_sentry":{"pc":{"dsn":"https://7b27a984a0b7296485d7346837089ced@sentry.jiandaoyun.com/142","sample_ratio":1},"mobile":{"dsn":"https://2be525e7956e5bed8a8d239185bbd8a2@sentry.jiandaoyun.com/149","sample_ratio":1}},"howxm":{"project_id":"2f2ef255-4629-4d86-9da4-5ed9e35be64d"},"clarity":{"enable":true,"tag":"lo5g4bhan7","time_range":[0,5],"page_range":["register","workbench","automation-design"],"user_exclude":["invited"]},"currency":"cny","domain_white_list":{"domain":["hc.jiandaoyun.com","kms.jiandaoyun.com","fs.jiandaoyun.com","www.jiandaoyun.com","link.jiandaoyun.com","api.jiandaoyun.com","dingtalk.jiandaoyun.com","wxwork.jiandaoyun.com","lark.jiandaoyun.com","iam.jiushuyun.com"],"link_domain":"jiandaoyun.com"},"captcha":{"type":"svg","params":{}},"user_guide":{"type":"entry"},"message_center":{"type_enable":{"data_notify":["comment_mention","dash_alert","data_export_import","crm"],"app_log":["api","webhook","etl_execute","etl_sync","data_trigger","app_update"],"usage_notify":[],"operation_notify":["product_news","app_template_publish"],"kms_doc":["kms_doc_mention"],"tenant_coop":["corp_coop","manage_group","contact"]}},"member_invite":{"tabs":["add","import","link"],"show_tips":["add","import"],"add_tab_display_fields":[{"field":"nickname","required":true},{"field":"username","required":false},{"field":"phone","required":false},{"field":"email","required":false},{"field":"dept","required":false}]},"constants":{"CORP_COOP_FREE_GUEST_DOCKER_CAPACITY":20,"CORP_COOP_MAX_ROLE_SIZE":200,"CORP_COOP_MAX_IMPORT_CORP_SIZE":200,"MAX_DEPT_NAME_LENGTH":50,"MAX_DEPT_LABEL_NAME_LENGTH":32,"MAX_DEPT_LABEL_COUNT":200}};
+if (window.jdy_config && window.jdy_config.amap && window.jdy_config.amap.security_config) {
+    window._AMapSecurityConfig = window.jdy_config.amap.security_config
+}
+window.jdy_csrf_token = "kUHj1sSc-dSzmkArBf0eifc7jNVQLiWXLNKQ";
+window.jdy_env = "production";
+window.jdy_static = {"jdy_ver":"10.20.3","internal_link_site":"https://www.jiandaoyun.com","locale":"zh_cn"};
+window.jdy_tenant_info = {"id":"5af3ae516839cf39dac3504d","corp_id":"wpxjrqDwAALqDDj8GzgCSkBNg8s6Kt1A","integrate_id":"wpxjrqDwAALqDDj8GzgCSkBNg8s6Kt1A","integrate_type":"WxWork","is_corp_secret":false,"has_link":false,"has_name_modify":false,"has_crm":false,"has_kms":false,"name":"信阳云逸服饰","owner_id":"5af3ae516839cf39dac3504d","isv_auth":{"is_canceled":false,"authorizer_username":"woxjrqDwAAaGnyt48y5oSpnkDXJ64UYA","corp_name":"信阳市云逸服饰有限公司","corp_size":"501-1000","is_encrypted_app":true,"industry":"manufacturing","corp_industry":"制造业","corp_sub_industry":"服装/纺织"},"cp_auth":{"is_canceled":false},"modules":{"aggregate_unlimit":false,"kms":true,"trigger_migration_status":2,"aggregate_batch_migration_status":1,"trigger_charge_migration_status":1,"aggregate_migration_status":1,"ai_lab":true,"app_locale":false},"wx_enable":false,"wxwork":{"open_data":false},"size":7,"mfa_enabled":false,"is_wxwork_suite_corp":false,"watermark":{"enabled":false,"color":"light","density":"normal"},"op":{"crm_videos_1":true,"crm_videos_2":true},"corp_theme":{"enabled":false},"timezone":{"label":"Default","etc":"None"},"region":{"use12Hour":false,"dateTimeFormat":{"ymd_hms":"YYYY-MM-DD HH:mm:ss","ymd_hm":"YYYY-MM-DD HH:mm","ymd":"YYYY-MM-DD","ym":"YYYY-MM","hms":"HH:mm:ss","hm":"HH:mm"},"weekStart":1,"yearStart":4,"decimalSeparator":".","thousandSeparator":","},"trigger_migration_status":2,"entity_localization":false};
+window.jdy_jssdk_auth_params = {
+    jsSdkTenantId: "5af3ae516839cf39dac3504d",
+    jsSdkScenario: "other"
+};</script><script type="text/javascript">window.jdy_workbench_config = {"corpId":"wpxjrqDwAALqDDj8GzgCSkBNg8s6Kt1A","guide":"","hasTrial":false,"isTrialBuffer":false,"isExpiring":false};
+
+window.jdy_password_strength = {"custom_check_enabled":false,"password_length":8,"password_compose":[]};</script><script type="text/javascript">(function () {
+    window.jdy_auto_install_app = {}
+})();
+
+</script><script defer="" src="https://g.jdycdn.com/static/app/pc/manifest.6d7615a2574f0ce5.js"></script><script defer="" src="https://g.jdycdn.com/static/app/pc/basic-libs.91f0572082e91205.js"></script><script defer="" src="https://g.jdycdn.com/static/app/pc/jdy-design.d8c8bdee02cbead7.js"></script><script defer="" src="https://g.jdycdn.com/static/app/pc/jdy-biz.6a257c5ea2e89f1b.js"></script><script defer="" src="https://g.jdycdn.com/static/app/pc/jdy-chart.f50a648db3c86b98.js"></script><script defer="" src="https://g.jdycdn.com/static/app/pc/vancharts.13e4dfed3b3be49a.js"></script><script defer="" src="https://g.jdycdn.com/static/app/pc/rich-text.e268ae740e4d7975.js"></script><script defer="" src="https://g.jdycdn.com/static/app/pc/lib.6647e1f2d8a370dc.js"></script><script defer="" src="https://g.jdycdn.com/static/app/pc/codemirror.8eb752383a3f424e.js"></script><script defer="" src="https://g.jdycdn.com/static/app/pc/less.0caa7d3df6447b98.js"></script><script defer="" src="https://g.jdycdn.com/static/app/pc/quill.6f00f8ec396b1700.js"></script><script defer="" src="https://g.jdycdn.com/static/app/pc/formula.e84cf62ab9cb7bf7.js"></script><script defer="" src="https://g.jdycdn.com/static/app/pc/assets.bf782a1cc35867ed.js"></script><script defer="" src="https://g.jdycdn.com/static/app/pc/custom-widget.688da0d7ba644691.js"></script><script defer="" src="https://g.jdycdn.com/static/app/pc/form.8d55931ef0d3d954.js"></script><script defer="" src="https://g.jdycdn.com/static/app/pc/dash.b9cfd5ae8d74cd4e.js"></script><script defer="" src="https://g.jdycdn.com/static/app/pc/common.732c03cc135d03be.js"></script><script defer="" src="https://g.jdycdn.com/static/app/pc/dashboard.5fdcc32394f44f99.js"></script></body></html>

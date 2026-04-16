@@ -1,0 +1,290 @@
+{
+  "form": "发货账本",
+  "formId": "5a7dd630759ffb570ce1114b",
+  "fields": [
+    {
+      "label": "发货经手人",
+      "type": "user",
+      "name": "_widget_1528119552295",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "日期时间",
+      "type": "datetime",
+      "name": "_widget_1520244584780",
+      "visible": true,
+      "required": true,
+      "alias": "insertdate",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "发货编号",
+      "type": "text",
+      "name": "_widget_1545899799225",
+      "visible": true,
+      "required": false,
+      "alias": "fahuobianhao",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "发货编号重复时点击",
+      "type": "radiogroup",
+      "name": "_widget_1564027874257",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "发货工厂",
+      "type": "combo",
+      "name": "_widget_1564989446674",
+      "visible": true,
+      "required": true,
+      "alias": "warehouse",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "床号",
+      "type": "text",
+      "name": "_widget_1733976854842",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "是否启用多尺码发货",
+      "type": "radiogroup",
+      "name": "_widget_1626065909782",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "每日发货记录",
+      "type": "subform",
+      "name": "_widget_1519988620106",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "组名",
+      "type": "text",
+      "name": "_widget_1591096682044",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "尺码",
+      "type": "text",
+      "name": "_widget_1562319356477",
+      "visible": true,
+      "required": true,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "订单编号",
+      "type": "combo",
+      "name": "_widget_1563538565493",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "客户名称",
+      "type": "text",
+      "name": "_widget_1562319356507",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "客户缩写",
+      "type": "text",
+      "name": "_widget_1562321452174",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "备注",
+      "type": "text",
+      "name": "_widget_1562319356579",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "交货时间",
+      "type": "datetime",
+      "name": "_widget_1562319356637",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "数量合计",
+      "type": "number",
+      "name": "_widget_1534917077846",
+      "visible": true,
+      "required": false,
+      "alias": "shuliangheji_sum",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "金额合计",
+      "type": "number",
+      "name": "_widget_1530664592803",
+      "visible": true,
+      "required": false,
+      "alias": "jinerheji_sum",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "_款号",
+      "type": "text",
+      "name": "_widget_1562659057819",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "_款号_去掉前面年份和季度",
+      "type": "text",
+      "name": "_widget_1677294367114",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "_水洗标成分_子表",
+      "type": "subform",
+      "name": "_widget_1562659057654",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "水洗标成分",
+      "type": "text",
+      "name": "_widget_1562659057613",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "完成判断",
+      "type": "number",
+      "name": "_widget_1563538129120",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    }
+  ],
+  "hiddenFields": [
+    {
+      "label": "_工厂+部门+类别+状态",
+      "type": "text",
+      "name": "_widget_1566910698817",
+      "visible": false,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "二维码",
+      "type": "text",
+      "name": "_widget_1566381740149",
+      "visible": false,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "_当前日期",
+      "type": "text",
+      "name": "_widget_1530665159433",
+      "visible": false,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "_订单状态",
+      "type": "text",
+      "name": "_widget_1545964761899",
+      "visible": false,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "_编号",
+      "type": "number",
+      "name": "_widget_1545899799274",
+      "visible": false,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "_未完成",
+      "type": "number",
+      "name": "_widget_1550632226372",
+      "visible": false,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    }
+  ],
+  "subforms": [],
+  "totalFields": 28
+}

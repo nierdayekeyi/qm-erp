@@ -1,0 +1,1040 @@
+{
+  "销售订单": {
+    "group": "销售管理",
+    "id": "5af3c821119e46519245094b",
+    "fields": [
+      {
+        "name": "单位类型_聚合指标_完成判断聚合指标",
+        "required": false,
+        "type": "text"
+      },
+      {
+        "name": "单位名称订单编号是否现金客户",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "客户名称​",
+        "required": true,
+        "type": "select"
+      },
+      {
+        "name": "客户品牌联系地址",
+        "required": true,
+        "type": "address"
+      },
+      {
+        "name": "城市配货员经手人当前用户手机号码附加说明",
+        "required": true,
+        "type": "user"
+      },
+      {
+        "name": "跟单组",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "内部说明",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "客户订单原图选择拖拽或单击后粘贴图片，单张20MB以内销售订单1",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "销售货号款号2",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "颜色",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "销售货号_",
+        "required": true,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "服装销售": {
+    "group": "销售管理",
+    "id": "5b15398ea59e56633de2eb82",
+    "fields": [
+      {
+        "name": "完成判断",
+        "required": false,
+        "type": "text"
+      },
+      {
+        "name": "订单编号销售单编号购买单位销售编号联系方式联系地址",
+        "required": true,
+        "type": "address"
+      },
+      {
+        "name": "销售日期_销售日期",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "经手人",
+        "required": true,
+        "type": "user"
+      },
+      {
+        "name": "品牌销售工厂",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "跟单组_销售单标题",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "城市服装销售1",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "销售货号",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "剩余未发订单是否保存是",
+        "required": true,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "退货管理": {
+    "group": "销售管理",
+    "id": "5b15fef8a59e56633de60137",
+    "fields": [
+      {
+        "name": "退货单位_单位类型",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "退单编号",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "品牌",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "联系地址请选择地址",
+        "required": true,
+        "type": "address"
+      },
+      {
+        "name": "城市门店",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "联系方式",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "经手人",
+        "required": true,
+        "type": "user"
+      },
+      {
+        "name": "退货日期收货工厂",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "退货原因",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "财务审核乔乔麦-山海附加说明内部说明",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "跟单组退货内容1",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "销售货号",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "单价参考单价",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "金额",
+        "required": true,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "销售款号": {
+    "group": "销售管理",
+    "id": "5b220139eed01519e1c14cad",
+    "fields": [
+      {
+        "name": "成衣供应商_款号状态_款号去重成衣供应商",
+        "required": false,
+        "type": "text"
+      },
+      {
+        "name": "对应款号",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "生产款号价格",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "产品分类圆领方领外套销售信息1",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "品牌",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "_品牌编码",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "品牌编码",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "生产颜色",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "销售货号进货价",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "售价库存上限库存下限_聚合指标",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "_款号",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "商品编码",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "_品牌+款号+颜色_款号+颜色",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "_货号+颜色",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "款式类型",
+        "required": true,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "服装销售_价格记忆": {
+    "group": "销售管理",
+    "id": "5d609d68e2157f5e975d9892",
+    "fields": [],
+    "subforms": []
+  },
+  "品牌管理": {
+    "group": "销售管理",
+    "id": "5b6ceff98f7df442fef829ff",
+    "fields": [
+      {
+        "name": "品牌代码",
+        "required": true,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "最后发货时间": {
+    "group": "销售管理",
+    "id": "64ba369ad765720008e8f976",
+    "fields": [],
+    "subforms": []
+  },
+  "发货账本": {
+    "group": "平车生产-车间",
+    "id": "5a7dd630759ffb570ce1114b",
+    "fields": [
+      {
+        "name": "发货经手人",
+        "required": false,
+        "type": "user"
+      },
+      {
+        "name": "日期时间发货编号发货编号重复时点击",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "发货工厂床号是否启用多尺码发货是否每日发货记录1",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "组名组长",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "款号",
+        "required": true,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "车间报废账本": {
+    "group": "平车生产-车间",
+    "id": "5d21a3746f0b2d591e441bc1",
+    "fields": [
+      {
+        "name": "收货经手人",
+        "required": true,
+        "type": "user"
+      },
+      {
+        "name": "发货编号",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "报废工厂车间报废记录1",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "组名组长",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "款号",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "name": "报废原因",
+        "required": true,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "收货账本": {
+    "group": "平车生产-后道",
+    "id": "5a833764759ffb570ce112d0",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "后道报废返工账本": {
+    "group": "平车生产-后道",
+    "id": "5d21a8a66f0b2d591e441bc2",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "成品入库": {
+    "group": "平车生产-仓库",
+    "id": "5a7d5e18759ffb570ce1113f",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "成品报废/丢失/返工改码账本": {
+    "group": "平车生产-仓库",
+    "id": "5d21af3d6f0b2d591e441bc3",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "成品测试账本": {
+    "group": "平车生产-仓库",
+    "id": "5d21b26d6f0b2d591e441bc4",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "重要事项审批申请单": {
+    "group": "任务中心",
+    "id": "5e1f6f15a7e4e3e9e82a8d7e",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "车间发货任务单": {
+    "group": "任务中心",
+    "id": "5e1f7bb8a7e4e3e9e82a8d7f",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "车间收货任务单": {
+    "group": "任务中心",
+    "id": "5e1f85f6a7e4e3e9e82a8d80",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "后道收货任务单": {
+    "group": "任务中心",
+    "id": "5e1f8d48a7e4e3e9e82a8d81",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "每日工作任务单": {
+    "group": "任务中心",
+    "id": "5e1f9346a7e4e3e9e82a8d82",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "往来单位": {
+    "group": "基础信息",
+    "id": "5a72b5ab759ffb570ce1111e",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "单位名称": {
+    "group": "基础信息",
+    "id": "5bbf5f1e5f4e50a4c6d5e43f",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "颜色管理": {
+    "group": "基础信息",
+    "id": "5a723e86759ffb570ce1111b",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "部位管理": {
+    "group": "基础信息",
+    "id": "5a723f6c759ffb570ce1111c",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "加工厂管理": {
+    "group": "基础信息",
+    "id": "5a7272ab759ffb570ce1111d",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "外发工艺管理": {
+    "group": "基础信息",
+    "id": "5d34da116f0b2d591e441be2",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "成分管理": {
+    "group": "基础信息",
+    "id": "5b10c70e00a58e9b2e47fba7",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "执行标准管理": {
+    "group": "基础信息",
+    "id": "5b10c7a200a58e9b2e47fba8",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "安全技术类别管理": {
+    "group": "基础信息",
+    "id": "5b10c82600a58e9b2e47fba9",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "版号名称": {
+    "group": "样板管理",
+    "id": "5bb8e5375f4e50a4c6d5e43a",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "款式类型": {
+    "group": "款式信息",
+    "id": "5a7259c6759ffb570ce11117",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "款号颜色": {
+    "group": "款式信息",
+    "id": "5a725b11759ffb570ce11118",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "款号信息": {
+    "group": "款式信息",
+    "id": "5a725c4c759ffb570ce11119",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "辅料信息": {
+    "group": "辅料仓库",
+    "id": "5a7273e4759ffb570ce11120",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "辅料订货": {
+    "group": "辅料仓库",
+    "id": "5a7274da759ffb570ce11121",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "辅料到货": {
+    "group": "辅料仓库",
+    "id": "5a7275bf759ffb570ce11122",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "辅料清单": {
+    "group": "辅料仓库",
+    "id": "5a72768d759ffb570ce11123",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "面料信息": {
+    "group": "面料仓库",
+    "id": "5a722a6e759ffb570ce11113",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "面料订货": {
+    "group": "供应商面料管理",
+    "id": "5b15cb39a59e56633de2f2c1",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "面料进货": {
+    "group": "面料仓库",
+    "id": "5a722c9a759ffb570ce11115",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "面料调拨": {
+    "group": "面料仓库",
+    "id": "5a722d87759ffb570ce11116",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "面料盘点": {
+    "group": "面料仓库",
+    "id": "5e695f1a5b6e338efb60e6a4",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "工艺信息": {
+    "group": "工艺管理",
+    "id": "5a723174759ffb570ce11114",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "工艺加工": {
+    "group": "工艺管理",
+    "id": "5a723278759ffb570ce11115",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "成衣进货": {
+    "group": "成衣管理",
+    "id": "5a727846759ffb570ce11125",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "成衣退货": {
+    "group": "成衣管理",
+    "id": "5a72793e759ffb570ce11126",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "生产计划": {
+    "group": "裁剪管理",
+    "id": "5a724729759ffb570ce1111a",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "裁剪领料分配": {
+    "group": "裁剪管理",
+    "id": "5b6cf66a8f7df442fef82a00",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "员工信息": {
+    "group": "员工管理",
+    "id": "5a723d1e759ffb570ce1111e",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "组别管理": {
+    "group": "员工管理",
+    "id": "5a723e15759ffb570ce1111f",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "月工资单": {
+    "group": "员工管理",
+    "id": "5a72408d759ffb570ce1111b",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "员工预支": {
+    "group": "员工管理",
+    "id": "5b6ce82a8f7df442fef829fe",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "计件工资表": {
+    "group": "员工管理",
+    "id": "5b6ce9168f7df442fef829ff",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "收款账号": {
+    "group": "财务管理",
+    "id": "5a7260b6759ffb570ce11122",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "费用账本": {
+    "group": "财务管理",
+    "id": "5a7261a7759ffb570ce11123",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "报销单": {
+    "group": "财务管理",
+    "id": "5a72627e759ffb570ce11124",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "员工薪资": {
+    "group": "财务管理",
+    "id": "5a726356759ffb570ce11125",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "付款单": {
+    "group": "财务管理",
+    "id": "5a726432759ffb570ce11126",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "付款申请单": {
+    "group": "财务管理",
+    "id": "5a7264ff759ffb570ce11127",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "收款单": {
+    "group": "财务管理",
+    "id": "5a7265c4759ffb570ce11128",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "调账单": {
+    "group": "财务管理",
+    "id": "5a72668a759ffb570ce11129",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "拨款单": {
+    "group": "财务管理",
+    "id": "5b10c63f00a58e9b2e47fba6",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "费用二级科目": {
+    "group": "财务管理",
+    "id": "5d34d9fe6f0b2d591e441be1",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "库存盘点": {
+    "group": "仓库管理",
+    "id": "5a726743759ffb570ce1112a",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "上下限设置": {
+    "group": "仓库管理",
+    "id": "5a72680f759ffb570ce1112b",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  },
+  "面料到货": {
+    "group": "供应商面料管理",
+    "id": "5b15d0afa59e56633de30b05",
+    "fields": [
+      {
+        "name": "该页面不知飘去何处了你可能输错了地址，或该网页已删除或移动。​返回首页",
+        "required": false,
+        "type": "text"
+      }
+    ],
+    "subforms": []
+  }
+}

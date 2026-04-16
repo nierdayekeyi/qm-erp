@@ -1,0 +1,46 @@
+[
+  {
+    "text": "​推荐字段",
+    "class": "x-button x-button-css-var size-small style-negative has-icon fx-ai-field-suggest"
+  },
+  {
+    "text": "​字段回收站",
+    "class": "fx-field-recycle"
+  },
+  {
+    "text": "完成判断",
+    "class": "fx-field-layout x-grid-col-6 fx-design-field field"
+  },
+  {
+    "text": "完成判断",
+    "class": "field-layout-content"
+  },
+  {
+    "text": "完成判断",
+    "class": "field-label"
+  },
+  {
+    "text": "完成判断",
+    "class": "field-name"
+  },
+  {
+    "text": "*订单编号",
+    "class": "fx-field-layout x-grid-col-6 fx-design-field field"
+  },
+  {
+    "text": "*订单编号",
+    "class": "field-layout-content"
+  },
+  {
+    "text": "*订单编号",
+    "class": "field-label"
+  },
+  {
+    "text": "*",
+    "class": "field-required"
+  },
+  {
+    "text": "订单编号",
+    "class": "field-name"
+  }
+]

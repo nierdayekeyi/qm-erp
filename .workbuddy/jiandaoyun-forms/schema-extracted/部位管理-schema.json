@@ -1,0 +1,11 @@
+{
+  "name": "部位管理",
+  "fields": [
+    {
+      "label": "部位",
+      "type": "text",
+      "required": true
+    }
+  ],
+  "count": 1
+}

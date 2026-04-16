@@ -1,0 +1,13 @@
+{
+  "name": "销售款号",
+  "fields": [
+    {
+      "label": "成衣供应商",
+      "required": false
+    },
+    {
+      "label": "款号状态",
+      "required": false
+    }
+  ]
+}

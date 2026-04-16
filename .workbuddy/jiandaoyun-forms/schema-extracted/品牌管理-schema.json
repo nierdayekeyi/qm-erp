@@ -1,0 +1,16 @@
+{
+  "name": "品牌管理",
+  "fields": [
+    {
+      "label": "品牌代码",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "品牌",
+      "type": "text",
+      "required": true
+    }
+  ],
+  "count": 2
+}

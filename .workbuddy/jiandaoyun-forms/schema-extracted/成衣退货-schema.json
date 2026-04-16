@@ -1,0 +1,51 @@
+{
+  "name": "成衣退货",
+  "fields": [
+    {
+      "label": "成衣供应商",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "仓库区",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "退货编号",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "加工厂",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "联系方式",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "退货日期",
+      "type": "datetime",
+      "required": true
+    },
+    {
+      "label": "附加说明",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "合计数量",
+      "type": "number",
+      "required": false
+    },
+    {
+      "label": "合计金额",
+      "type": "number",
+      "required": false
+    }
+  ],
+  "count": 9
+}

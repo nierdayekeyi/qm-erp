@@ -1,0 +1,96 @@
+{
+  "name": "发货账本",
+  "fields": [
+    {
+      "label": "日期时间",
+      "type": "datetime",
+      "required": true
+    },
+    {
+      "label": "发货编号",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "发货编号重复时点击",
+      "type": "radiogroup",
+      "required": false
+    },
+    {
+      "label": "发货工厂",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "床号",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "是否启用多尺码发货",
+      "type": "radiogroup",
+      "required": false
+    },
+    {
+      "label": "组名",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "二维码",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "尺码",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "订单编号",
+      "type": "combo",
+      "required": false
+    },
+    {
+      "label": "客户名称",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "客户缩写",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "备注",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "交货时间",
+      "type": "datetime",
+      "required": false
+    },
+    {
+      "label": "数量合计",
+      "type": "number",
+      "required": false
+    },
+    {
+      "label": "金额合计",
+      "type": "number",
+      "required": false
+    },
+    {
+      "label": "水洗标成分",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "完成判断",
+      "type": "number",
+      "required": false
+    }
+  ],
+  "count": 18
+}

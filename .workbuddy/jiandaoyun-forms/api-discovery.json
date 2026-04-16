@@ -1,0 +1,94 @@
+{
+  "requests": [
+    {
+      "method": "POST",
+      "url": "https://sentry.jiandaoyun.com/api/31/envelope/?sentry_version=7&sentry_key=660607b28c55438cac8fc9a104e308f1&sentry_client=sentry.javascript.browser%2F10.3.0",
+      "type": "fetch"
+    },
+    {
+      "method": "POST",
+      "url": "https://sentry.jiandaoyun.com/api/31/envelope/?sentry_version=7&sentry_key=660607b28c55438cac8fc9a104e308f1&sentry_client=sentry.javascript.browser%2F10.3.0",
+      "type": "fetch"
+    },
+    {
+      "method": "POST",
+      "url": "https://sentry.jiandaoyun.com/api/31/envelope/?sentry_version=7&sentry_key=660607b28c55438cac8fc9a104e308f1&sentry_client=sentry.javascript.browser%2F10.3.0",
+      "type": "fetch"
+    },
+    {
+      "method": "POST",
+      "url": "https://sophon.howxm.com/api/sdk/v2/2f2ef255-4629-4d86-9da4-5ed9e35be64d/se",
+      "type": "fetch"
+    },
+    {
+      "method": "POST",
+      "url": "https://sophon.howxm.com/api/sdk/v2/2f2ef255-4629-4d86-9da4-5ed9e35be64d/se",
+      "type": "fetch"
+    },
+    {
+      "method": "POST",
+      "url": "https://sentry.jiandaoyun.com/api/31/envelope/?sentry_version=7&sentry_key=660607b28c55438cac8fc9a104e308f1&sentry_client=sentry.javascript.browser%2F10.3.0",
+      "type": "fetch"
+    },
+    {
+      "method": "POST",
+      "url": "https://sentry.jiandaoyun.com/api/31/envelope/?sentry_version=7&sentry_key=660607b28c55438cac8fc9a104e308f1&sentry_client=sentry.javascript.browser%2F10.3.0",
+      "type": "fetch"
+    },
+    {
+      "method": "POST",
+      "url": "https://sophon.howxm.com/api/sdk/v2/2f2ef255-4629-4d86-9da4-5ed9e35be64d/se",
+      "type": "fetch"
+    }
+  ],
+  "responses": [
+    {
+      "url": "https://sentry.jiandaoyun.com/api/31/envelope/?sentry_version=7&sentry_key=660607b28c55438cac8fc9a104e308f1&sentry_client=sentry.javascript.browser%2F10.3.0",
+      "status": 200,
+      "length": 2,
+      "body": "{}"
+    },
+    {
+      "url": "https://sophon.howxm.com/api/sdk/v2/2f2ef255-4629-4d86-9da4-5ed9e35be64d/se",
+      "status": 200,
+      "length": 81,
+      "body": "{\"nct\":1776030152201,\"token\":\"ok\",\"campaigns\":[],\"uc\":true,\"cua\":\"1775812306998\"}"
+    },
+    {
+      "url": "https://sophon.howxm.com/api/sdk/v2/2f2ef255-4629-4d86-9da4-5ed9e35be64d/se",
+      "status": 200,
+      "length": 81,
+      "body": "{\"nct\":1776030152201,\"token\":\"ok\",\"campaigns\":[],\"uc\":true,\"cua\":\"1775812306998\"}"
+    },
+    {
+      "url": "https://sentry.jiandaoyun.com/api/31/envelope/?sentry_version=7&sentry_key=660607b28c55438cac8fc9a104e308f1&sentry_client=sentry.javascript.browser%2F10.3.0",
+      "status": 200,
+      "length": 2,
+      "body": "{}"
+    },
+    {
+      "url": "https://sentry.jiandaoyun.com/api/31/envelope/?sentry_version=7&sentry_key=660607b28c55438cac8fc9a104e308f1&sentry_client=sentry.javascript.browser%2F10.3.0",
+      "status": 200,
+      "length": 2,
+      "body": "{}"
+    },
+    {
+      "url": "https://sentry.jiandaoyun.com/api/31/envelope/?sentry_version=7&sentry_key=660607b28c55438cac8fc9a104e308f1&sentry_client=sentry.javascript.browser%2F10.3.0",
+      "status": 200,
+      "length": 2,
+      "body": "{}"
+    },
+    {
+      "url": "https://sentry.jiandaoyun.com/api/31/envelope/?sentry_version=7&sentry_key=660607b28c55438cac8fc9a104e308f1&sentry_client=sentry.javascript.browser%2F10.3.0",
+      "status": 200,
+      "length": 2,
+      "body": "{}"
+    },
+    {
+      "url": "https://sophon.howxm.com/api/sdk/v2/2f2ef255-4629-4d86-9da4-5ed9e35be64d/se",
+      "status": 200,
+      "length": 81,
+      "body": "{\"nct\":1776030152397,\"token\":\"ok\",\"campaigns\":[],\"uc\":true,\"cua\":\"1775812306998\"}"
+    }
+  ]
+}

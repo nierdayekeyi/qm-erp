@@ -1,0 +1,46 @@
+{
+  "name": "调账单",
+  "fields": [
+    {
+      "label": "日期时间",
+      "type": "datetime",
+      "required": true
+    },
+    {
+      "label": "单位类型",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "往来单位",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "事由",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "调账方式",
+      "type": "radiogroup",
+      "required": true
+    },
+    {
+      "label": "调账金额",
+      "type": "number",
+      "required": true
+    },
+    {
+      "label": "实际金额",
+      "type": "number",
+      "required": false
+    },
+    {
+      "label": "备注",
+      "type": "text",
+      "required": true
+    }
+  ],
+  "count": 8
+}

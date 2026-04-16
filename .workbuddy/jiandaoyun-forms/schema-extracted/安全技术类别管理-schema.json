@@ -1,0 +1,11 @@
+{
+  "name": "安全技术类别管理",
+  "fields": [
+    {
+      "label": "安全技术类别名称",
+      "type": "text",
+      "required": true
+    }
+  ],
+  "count": 1
+}

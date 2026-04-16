@@ -1,0 +1,11 @@
+{
+  "name": "退货管理-schema",
+  "fields": [],
+  "raw_key": [
+    "_id",
+    "appId",
+    "entryId",
+    "name",
+    "content"
+  ]
+}

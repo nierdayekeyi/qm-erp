@@ -1,0 +1,1442 @@
+[
+  {
+    "groupIdx": 0,
+    "groupId": "5af3c8197c03da518c20e056",
+    "id": "5af3c821119e46519245094b",
+    "name": "销售订单",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a43201"
+  },
+  {
+    "groupIdx": 0,
+    "groupId": "5af3c8197c03da518c20e056",
+    "id": "5b15398ea59e56633de2eb82",
+    "name": "服装销售",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a43207"
+  },
+  {
+    "groupIdx": 0,
+    "groupId": "5af3c8197c03da518c20e056",
+    "id": "5b15fef8a59e56633de60137",
+    "name": "退货管理",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a43208"
+  },
+  {
+    "groupIdx": 0,
+    "groupId": "5af3c8197c03da518c20e056",
+    "id": "5b220139eed01519e1c14cad",
+    "name": "销售款号",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a43215"
+  },
+  {
+    "groupIdx": 0,
+    "groupId": "5af3c8197c03da518c20e056",
+    "id": "5d609d68e2157f5e975d9892",
+    "name": "服装销售_价格记忆",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a4324f"
+  },
+  {
+    "groupIdx": 0,
+    "groupId": "5af3c8197c03da518c20e056",
+    "id": "5b6ceff98f7df442fef829ff",
+    "name": "品牌管理",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a43229"
+  },
+  {
+    "groupIdx": 0,
+    "groupId": "5af3c8197c03da518c20e056",
+    "id": "64ba369ad765720008e8f976",
+    "name": "最后发货时间",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a432c5"
+  },
+  {
+    "groupIdx": 1,
+    "groupId": "5a7de2a56d167b285872afb5",
+    "id": "5a7dd630759ffb570ce1114b",
+    "name": "发货账本",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a431ea"
+  },
+  {
+    "groupIdx": 1,
+    "groupId": "5a7de2a56d167b285872afb5",
+    "id": "5d21a3746f0b2d591e441bc1",
+    "name": "车间报废账本",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a4323e"
+  },
+  {
+    "groupIdx": 1,
+    "groupId": "5a7de2a56d167b285872afb5",
+    "id": "5f89b326c08fac00065512d4",
+    "name": "车间发货任务报表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43270"
+  },
+  {
+    "groupIdx": 1,
+    "groupId": "5a7de2a56d167b285872afb5",
+    "id": "5f89b326c08fac00065512e3",
+    "name": "裁剪库存",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a4327d"
+  },
+  {
+    "groupIdx": 1,
+    "groupId": "5a7de2a56d167b285872afb5",
+    "id": "5f89b326c08fac00065512f6",
+    "name": "发货报表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a4328d"
+  },
+  {
+    "groupIdx": 1,
+    "groupId": "5a7de2a56d167b285872afb5",
+    "id": "5f89b326c08fac00065512fc",
+    "name": "车间报废报表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43293"
+  },
+  {
+    "groupIdx": 1,
+    "groupId": "5a7de2a56d167b285872afb5",
+    "id": "5f89b326c08fac00065512fd",
+    "name": "车间库存汇总表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43294"
+  },
+  {
+    "groupIdx": 1,
+    "groupId": "5a7de2a56d167b285872afb5",
+    "id": "5f89b326c08fac0006551300",
+    "name": "车间库存明细表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43297"
+  },
+  {
+    "groupIdx": 1,
+    "groupId": "5a7de2a56d167b285872afb5",
+    "id": "67598654cea832c27c30d3af",
+    "name": "每日出勤人数",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a432cd"
+  },
+  {
+    "groupIdx": 2,
+    "groupId": "5d256d144535a856856d85ea",
+    "id": "5b1a216c50c98733c40e32a3",
+    "name": "收货账本",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a4320f"
+  },
+  {
+    "groupIdx": 2,
+    "groupId": "5d256d144535a856856d85ea",
+    "id": "5d24716b3f172558fbca99a1",
+    "name": "后道报废返工账本",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a4323f"
+  },
+  {
+    "groupIdx": 2,
+    "groupId": "5d256d144535a856856d85ea",
+    "id": "5f89b326c08fac00065512d5",
+    "name": "车间收货任务报表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43271"
+  },
+  {
+    "groupIdx": 2,
+    "groupId": "5d256d144535a856856d85ea",
+    "id": "5f89b326c08fac00065512d6",
+    "name": "收货报表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43272"
+  },
+  {
+    "groupIdx": 2,
+    "groupId": "5d256d144535a856856d85ea",
+    "id": "5f89b326c08fac00065512d7",
+    "name": "后道报废报表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43273"
+  },
+  {
+    "groupIdx": 2,
+    "groupId": "5d256d144535a856856d85ea",
+    "id": "5f89b326c08fac00065512d8",
+    "name": "后道返修报表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43274"
+  },
+  {
+    "groupIdx": 2,
+    "groupId": "5d256d144535a856856d85ea",
+    "id": "5f89b326c08fac00065512d9",
+    "name": "后道库存",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43275"
+  },
+  {
+    "groupIdx": 2,
+    "groupId": "5d256d144535a856856d85ea",
+    "id": "604e1d637444b300077a06fa",
+    "name": "收发货趋势图",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a432b9"
+  },
+  {
+    "groupIdx": 3,
+    "groupId": "5d256d303608e6632e6ab95c",
+    "id": "5d248e5c6f0b2d591e64279b",
+    "name": "成品入库",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a43240"
+  },
+  {
+    "groupIdx": 3,
+    "groupId": "5d256d303608e6632e6ab95c",
+    "id": "5d249567229e4f5b11cc95ac",
+    "name": "成品报废/丢失/返工改码账本",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a43241"
+  },
+  {
+    "groupIdx": 3,
+    "groupId": "5d256d303608e6632e6ab95c",
+    "id": "5d2498e890d09d5673c8e621",
+    "name": "成品测试账本",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a43242"
+  },
+  {
+    "groupIdx": 3,
+    "groupId": "5d256d303608e6632e6ab95c",
+    "id": "5f89b326c08fac00065512da",
+    "name": "成品入库汇总表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43276"
+  },
+  {
+    "groupIdx": 3,
+    "groupId": "5d256d303608e6632e6ab95c",
+    "id": "5f89b326c08fac00065512db",
+    "name": "成品报废/丢失/返工/改码汇总表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43277"
+  },
+  {
+    "groupIdx": 3,
+    "groupId": "5d256d303608e6632e6ab95c",
+    "id": "5f89b326c08fac00065512dc",
+    "name": "成品测试汇总表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43278"
+  },
+  {
+    "groupIdx": 3,
+    "groupId": "5d256d303608e6632e6ab95c",
+    "id": "5f89b326c08fac00065512dd",
+    "name": "成品库存（仓库库存）",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43279"
+  },
+  {
+    "groupIdx": 3,
+    "groupId": "5d256d303608e6632e6ab95c",
+    "id": "5f89b326c08fac00065512de",
+    "name": "后道收货任务报表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a4327a"
+  },
+  {
+    "groupIdx": 4,
+    "groupId": "5d3db84a8a2fce3fa7a43071",
+    "id": "5d3db45e938d0137f5e3612f",
+    "name": "重要事项审批申请单",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a43248"
+  },
+  {
+    "groupIdx": 4,
+    "groupId": "5d3db84a8a2fce3fa7a43071",
+    "id": "5d47b12f7566f00ab3febf57",
+    "name": "车间发货任务单",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a4324c"
+  },
+  {
+    "groupIdx": 4,
+    "groupId": "5d3db84a8a2fce3fa7a43071",
+    "id": "5d71faf1083dc813be2e3f48",
+    "name": "车间收货任务单",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a43250"
+  },
+  {
+    "groupIdx": 4,
+    "groupId": "5d3db84a8a2fce3fa7a43071",
+    "id": "5d724d933ab2050b27b3b7ac",
+    "name": "后道收货任务单",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a43251"
+  },
+  {
+    "groupIdx": 4,
+    "groupId": "5d3db84a8a2fce3fa7a43071",
+    "id": "5d396838491b8e3fd63ba38a",
+    "name": "每日工作任务单",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a43247"
+  },
+  {
+    "groupIdx": 5,
+    "groupId": "5a7ebb26b427ef2852c7988e",
+    "id": "5a7ebaec7a0222283c2c5eb6",
+    "name": "往来单位",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a431ee"
+  },
+  {
+    "groupIdx": 5,
+    "groupId": "5a7ebb26b427ef2852c7988e",
+    "id": "5f89b326c08fac00065512e1",
+    "name": "往来单位汇总表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a4327b"
+  },
+  {
+    "groupIdx": 5,
+    "groupId": "5a7ebb26b427ef2852c7988e",
+    "id": "5a7ef5e9b421f56a1f62ee6d",
+    "name": "单位名称",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a431f0"
+  },
+  {
+    "groupIdx": 5,
+    "groupId": "5a7ebb26b427ef2852c7988e",
+    "id": "5a938c3dbacba0795759ccbc",
+    "name": "颜色管理",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a431f2"
+  },
+  {
+    "groupIdx": 5,
+    "groupId": "5a7ebb26b427ef2852c7988e",
+    "id": "5a942cdaecd72c31f1e48b93",
+    "name": "部位管理",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a431f8"
+  },
+  {
+    "groupIdx": 5,
+    "groupId": "5a7ebb26b427ef2852c7988e",
+    "id": "5d490d9a3628824128dca688",
+    "name": "加工厂管理",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a4324d"
+  },
+  {
+    "groupIdx": 5,
+    "groupId": "5a7ebb26b427ef2852c7988e",
+    "id": "5b17411b8798195ea3cd387f",
+    "name": "外发工艺管理",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a4320a"
+  },
+  {
+    "groupIdx": 5,
+    "groupId": "5a7ebb26b427ef2852c7988e",
+    "id": "5b18d8bea1048c4efd8fb460",
+    "name": "成分管理",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a4320c"
+  },
+  {
+    "groupIdx": 5,
+    "groupId": "5a7ebb26b427ef2852c7988e",
+    "id": "5b18d8f99d36f433a8de0392",
+    "name": "执行标准管理",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a4320e"
+  },
+  {
+    "groupIdx": 5,
+    "groupId": "5a7ebb26b427ef2852c7988e",
+    "id": "5b18d8f74aeaaa4837d0df2e",
+    "name": "安全技术类别管理",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a4320d"
+  },
+  {
+    "groupIdx": 6,
+    "groupId": "5a9a99380bb69a14958789d3",
+    "id": "5a99f650e6453d63151e5d39",
+    "name": "版号名称",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a431fb"
+  },
+  {
+    "groupIdx": 6,
+    "groupId": "5a9a99380bb69a14958789d3",
+    "id": "5f89b326c08fac00065512ec",
+    "name": "版号汇总",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43285"
+  },
+  {
+    "groupIdx": 7,
+    "groupId": "5a7de33ba9c1bd5712812734",
+    "id": "5a7daebaa9c1bd571280d1ed",
+    "name": "款式类型",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a431e9"
+  },
+  {
+    "groupIdx": 7,
+    "groupId": "5a7de33ba9c1bd5712812734",
+    "id": "5b1de62a68b6b56f0425878e",
+    "name": "款号颜色",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a43210"
+  },
+  {
+    "groupIdx": 7,
+    "groupId": "5a7de33ba9c1bd5712812734",
+    "id": "5a94202a358e766164e197b2",
+    "name": "款号信息",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a431f7"
+  },
+  {
+    "groupIdx": 7,
+    "groupId": "5a7de33ba9c1bd5712812734",
+    "id": "5f89b326c08fac00065512f5",
+    "name": "款号统计",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a4328c"
+  },
+  {
+    "groupIdx": 7,
+    "groupId": "5a7de33ba9c1bd5712812734",
+    "id": "5f89b326c08fac00065512fa",
+    "name": "类型统计",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43291"
+  },
+  {
+    "groupIdx": 7,
+    "groupId": "5a7de33ba9c1bd5712812734",
+    "id": "5b334e25200ebe7114dd4eb5",
+    "name": "款式使用说明",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a43222"
+  },
+  {
+    "groupIdx": 8,
+    "groupId": "5a994285a760e726a0dae4ff",
+    "id": "5b00e42222a016645ca107d6",
+    "name": "辅料信息",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a43204"
+  },
+  {
+    "groupIdx": 8,
+    "groupId": "5a994285a760e726a0dae4ff",
+    "id": "662b56d2696239e3b28410a3",
+    "name": "辅料订货",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a432cb"
+  },
+  {
+    "groupIdx": 8,
+    "groupId": "5a994285a760e726a0dae4ff",
+    "id": "662b5960940d7830b7ce4122",
+    "name": "辅料到货",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a432cc"
+  },
+  {
+    "groupIdx": 8,
+    "groupId": "5a994285a760e726a0dae4ff",
+    "id": "5f89b326c08fac0006551307",
+    "name": "辅料清单",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a4329e"
+  },
+  {
+    "groupIdx": 8,
+    "groupId": "5a994285a760e726a0dae4ff",
+    "id": "5f89b326c08fac000655130a",
+    "name": "辅料订货报表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a432a1"
+  },
+  {
+    "groupIdx": 8,
+    "groupId": "5a994285a760e726a0dae4ff",
+    "id": "5f89b326c08fac000655130d",
+    "name": "辅料进货汇总",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a432a4"
+  },
+  {
+    "groupIdx": 8,
+    "groupId": "5a994285a760e726a0dae4ff",
+    "id": "5f89b326c08fac0006551309",
+    "name": "辅料库存",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a432a0"
+  },
+  {
+    "groupIdx": 9,
+    "groupId": "5a7e78e48d9d456a0980fb4f",
+    "id": "5a7ef6c56d167b285876a90d",
+    "name": "面料信息",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a431f1"
+  },
+  {
+    "groupIdx": 9,
+    "groupId": "5a7e78e48d9d456a0980fb4f",
+    "id": "5b18ae8468b6b56f040c447c",
+    "name": "面料订货",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a4320b"
+  },
+  {
+    "groupIdx": 9,
+    "groupId": "5a7e78e48d9d456a0980fb4f",
+    "id": "5b1e3643f0d5c36f147b8703",
+    "name": "面料进货",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a43212"
+  },
+  {
+    "groupIdx": 9,
+    "groupId": "5a7e78e48d9d456a0980fb4f",
+    "id": "5ffe90a94a188c0007d69ac3",
+    "name": "面料调拨",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a432b3"
+  },
+  {
+    "groupIdx": 9,
+    "groupId": "5a7e78e48d9d456a0980fb4f",
+    "id": "5b1538007f8a7e66045e1a3e",
+    "name": "面料盘点",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a43206"
+  },
+  {
+    "groupIdx": 10,
+    "groupId": "63b7d899cbb567000aa82246",
+    "id": "63b7d8bc9d413a000a8fd121",
+    "name": "工艺信息",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a432c0"
+  },
+  {
+    "groupIdx": 10,
+    "groupId": "63b7d899cbb567000aa82246",
+    "id": "63b7e118028d9c000a7a9825",
+    "name": "工艺加工",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a432c1"
+  },
+  {
+    "groupIdx": 11,
+    "groupId": "5b6d41d456923108bedf774d",
+    "id": "5b22142b94c3b92dbfd9abb0",
+    "name": "成衣进货",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a43217"
+  },
+  {
+    "groupIdx": 11,
+    "groupId": "5b6d41d456923108bedf774d",
+    "id": "5b6d42431d44e525081f15fe",
+    "name": "成衣退货",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a4322b"
+  },
+  {
+    "groupIdx": 11,
+    "groupId": "5b6d41d456923108bedf774d",
+    "id": "5f89b326c08fac00065512ee",
+    "name": "成衣进货报表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43286"
+  },
+  {
+    "groupIdx": 11,
+    "groupId": "5b6d41d456923108bedf774d",
+    "id": "606aeefb2fb83a0008141eec",
+    "name": "成衣退货报表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a432bb"
+  },
+  {
+    "groupIdx": 11,
+    "groupId": "5b6d41d456923108bedf774d",
+    "id": "5f07eda04019b80006ea6623",
+    "name": "成衣进货报表-财务",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43269"
+  },
+  {
+    "groupIdx": 12,
+    "groupId": "5b4e8b9068304f247f6a8162",
+    "id": "5b4ecff42e83ff2469c25bbf",
+    "name": "生产计划",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a43225"
+  },
+  {
+    "groupIdx": 12,
+    "groupId": "5b4e8b9068304f247f6a8162",
+    "id": "5a950523ecd72c31f1e8dcb6",
+    "name": "裁剪领料分配",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a431f9"
+  },
+  {
+    "groupIdx": 12,
+    "groupId": "5b4e8b9068304f247f6a8162",
+    "id": "5f89b326c08fac00065512ff",
+    "name": "裁剪记录汇总",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43296"
+  },
+  {
+    "groupIdx": 12,
+    "groupId": "5b4e8b9068304f247f6a8162",
+    "id": "6054cb00cde8100008d29ea0",
+    "name": "裁剪记录汇总_拷贝",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a432ba"
+  },
+  {
+    "groupIdx": 13,
+    "groupId": "5bd67eecdc06894168b887f9",
+    "id": "5bdbc67ca453b02755071809",
+    "name": "横机生产计划",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a43230"
+  },
+  {
+    "groupIdx": 13,
+    "groupId": "5bd67eecdc06894168b887f9",
+    "id": "5bdc058bff05a62fd68e9c3a",
+    "name": "横机收货记录",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a43231"
+  },
+  {
+    "groupIdx": 13,
+    "groupId": "5bd67eecdc06894168b887f9",
+    "id": "5be54a9394509167f09766c5",
+    "name": "套口发货记录",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a43232"
+  },
+  {
+    "groupIdx": 13,
+    "groupId": "5bd67eecdc06894168b887f9",
+    "id": "5be54a9d8a76af680a4445ed",
+    "name": "套口收货记录",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a43233"
+  },
+  {
+    "groupIdx": 13,
+    "groupId": "5bd67eecdc06894168b887f9",
+    "id": "5bfcfca120d00c0fda3636a8",
+    "name": "缩绒发货记录",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a43235"
+  },
+  {
+    "groupIdx": 13,
+    "groupId": "5bd67eecdc06894168b887f9",
+    "id": "5bfcfca79b4c723411507ab6",
+    "name": "缩绒收货记录",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a43237"
+  },
+  {
+    "groupIdx": 13,
+    "groupId": "5bd67eecdc06894168b887f9",
+    "id": "5bfcfca4e0c62710006063a5",
+    "name": "整烫发货记录",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a43236"
+  },
+  {
+    "groupIdx": 13,
+    "groupId": "5bd67eecdc06894168b887f9",
+    "id": "5bfcfca992d259343c6dd25a",
+    "name": "整烫收货记录",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a43238"
+  },
+  {
+    "groupIdx": 13,
+    "groupId": "5bd67eecdc06894168b887f9",
+    "id": "5f89b326c08fac000655130c",
+    "name": "横机任务报表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a432a3"
+  },
+  {
+    "groupIdx": 13,
+    "groupId": "5bd67eecdc06894168b887f9",
+    "id": "5f89b326c08fac000655130e",
+    "name": "横机收货报表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a432a5"
+  },
+  {
+    "groupIdx": 13,
+    "groupId": "5bd67eecdc06894168b887f9",
+    "id": "5f89b326c08fac000655130f",
+    "name": "横机库存报表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a432a6"
+  },
+  {
+    "groupIdx": 13,
+    "groupId": "5bd67eecdc06894168b887f9",
+    "id": "5f89b326c08fac0006551312",
+    "name": "套口发货报表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a432a7"
+  },
+  {
+    "groupIdx": 13,
+    "groupId": "5bd67eecdc06894168b887f9",
+    "id": "5f89b326c08fac0006551314",
+    "name": "套口收货报表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a432a8"
+  },
+  {
+    "groupIdx": 13,
+    "groupId": "5bd67eecdc06894168b887f9",
+    "id": "5f89b326c08fac0006551315",
+    "name": "套口库存报表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a432a9"
+  },
+  {
+    "groupIdx": 13,
+    "groupId": "5bd67eecdc06894168b887f9",
+    "id": "5f89b326c08fac0006551316",
+    "name": "缩绒发货报表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a432aa"
+  },
+  {
+    "groupIdx": 13,
+    "groupId": "5bd67eecdc06894168b887f9",
+    "id": "5f89b326c08fac0006551317",
+    "name": "缩绒收货报表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a432ab"
+  },
+  {
+    "groupIdx": 13,
+    "groupId": "5bd67eecdc06894168b887f9",
+    "id": "5f89b326c08fac0006551319",
+    "name": "缩绒库存报表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a432ad"
+  },
+  {
+    "groupIdx": 13,
+    "groupId": "5bd67eecdc06894168b887f9",
+    "id": "5f89b326c08fac000655131a",
+    "name": "整烫发货报表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a432ae"
+  },
+  {
+    "groupIdx": 13,
+    "groupId": "5bd67eecdc06894168b887f9",
+    "id": "5f89b326c08fac000655131b",
+    "name": "整烫收货报表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a432af"
+  },
+  {
+    "groupIdx": 13,
+    "groupId": "5bd67eecdc06894168b887f9",
+    "id": "5f89b326c08fac000655131c",
+    "name": "整烫库存报表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a432b0"
+  },
+  {
+    "groupIdx": 14,
+    "groupId": "5a938cff95a7527951f07ea0",
+    "id": "5a938d059430cb0dc10dea4f",
+    "name": "员工信息",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a431f4"
+  },
+  {
+    "groupIdx": 14,
+    "groupId": "5a938cff95a7527951f07ea0",
+    "id": "5b469b4a869acc08e1a34125",
+    "name": "组别管理",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a43223"
+  },
+  {
+    "groupIdx": 14,
+    "groupId": "5a938cff95a7527951f07ea0",
+    "id": "5a99facf25f67d269a1c0333",
+    "name": "月工资单",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a431fc"
+  },
+  {
+    "groupIdx": 14,
+    "groupId": "5a938cff95a7527951f07ea0",
+    "id": "5a938d1b6a66be4a677a27ab",
+    "name": "员工预支",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a431f5"
+  },
+  {
+    "groupIdx": 14,
+    "groupId": "5a938cff95a7527951f07ea0",
+    "id": "5f89b326c08fac00065512f7",
+    "name": "计件工资表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a4328e"
+  },
+  {
+    "groupIdx": 14,
+    "groupId": "5a938cff95a7527951f07ea0",
+    "id": "641400ad34c9da00074f50a1",
+    "name": "车工计件统计表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a432c4"
+  },
+  {
+    "groupIdx": 14,
+    "groupId": "5a938cff95a7527951f07ea0",
+    "id": "5f89b326c08fac00065512fb",
+    "name": "员工信息",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43292"
+  },
+  {
+    "groupIdx": 14,
+    "groupId": "5a938cff95a7527951f07ea0",
+    "id": "5f89b326c08fac0006551301",
+    "name": "组别汇总表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43298"
+  },
+  {
+    "groupIdx": 15,
+    "groupId": "5aa5f6ad75165e5939b03dc6",
+    "id": "5b25079ae2241f447560896c",
+    "name": "收款账号",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a43219"
+  },
+  {
+    "groupIdx": 15,
+    "groupId": "5aa5f6ad75165e5939b03dc6",
+    "id": "5aa5f6b4864d94594f9e6e81",
+    "name": "费用账本",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a431ff"
+  },
+  {
+    "groupIdx": 15,
+    "groupId": "5aa5f6ad75165e5939b03dc6",
+    "id": "5f828783775f9c000627eed5",
+    "name": "报销单",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a4326e"
+  },
+  {
+    "groupIdx": 15,
+    "groupId": "5aa5f6ad75165e5939b03dc6",
+    "id": "63ea42fb60b2cb0009f4762a",
+    "name": "员工薪资",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a432c3"
+  },
+  {
+    "groupIdx": 15,
+    "groupId": "5aa5f6ad75165e5939b03dc6",
+    "id": "5b29f6c91322156e944c88a8",
+    "name": "付款单",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a4321d"
+  },
+  {
+    "groupIdx": 15,
+    "groupId": "5aa5f6ad75165e5939b03dc6",
+    "id": "5d37d91f504d913d3c387c3b",
+    "name": "付款申请单",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a43245"
+  },
+  {
+    "groupIdx": 15,
+    "groupId": "5aa5f6ad75165e5939b03dc6",
+    "id": "5b29f7d41e7fea30f2b764a7",
+    "name": "收款单",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a4321e"
+  },
+  {
+    "groupIdx": 15,
+    "groupId": "5aa5f6ad75165e5939b03dc6",
+    "id": "5b29f90ae2241f447575b862",
+    "name": "调账单",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a43220"
+  },
+  {
+    "groupIdx": 15,
+    "groupId": "5aa5f6ad75165e5939b03dc6",
+    "id": "5b29f82f1e7fea30f2b7696a",
+    "name": "拨款单",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a4321f"
+  },
+  {
+    "groupIdx": 15,
+    "groupId": "5aa5f6ad75165e5939b03dc6",
+    "id": "5f82810954a92c00079e46f1",
+    "name": "费用二级科目",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a4326d"
+  },
+  {
+    "groupIdx": 16,
+    "groupId": "5af3c886dbeb5e20900b00bb",
+    "id": "5af3c89bdbeb5e20900b0151",
+    "name": "库存盘点",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a43203"
+  },
+  {
+    "groupIdx": 16,
+    "groupId": "5af3c886dbeb5e20900b00bb",
+    "id": "5b16008be5063446b4bc9874",
+    "name": "上下限设置",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a43209"
+  },
+  {
+    "groupIdx": 17,
+    "groupId": "5b2a013f35e4396e9a23fe07",
+    "id": "5bd6ad5245e3b221c3c83bb6",
+    "name": "欠货汇总表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a4322f"
+  },
+  {
+    "groupIdx": 17,
+    "groupId": "5b2a013f35e4396e9a23fe07",
+    "id": "5e8872e8f7a5e300067fb5eb",
+    "name": "缺货报表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43252"
+  },
+  {
+    "groupIdx": 17,
+    "groupId": "5b2a013f35e4396e9a23fe07",
+    "id": "64c3c0b37551c50008f419ce",
+    "name": "库存报表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a432c7"
+  },
+  {
+    "groupIdx": 17,
+    "groupId": "5b2a013f35e4396e9a23fe07",
+    "id": "64d105f148bad90008afac48",
+    "name": "现有库存",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a432c9"
+  },
+  {
+    "groupIdx": 17,
+    "groupId": "5b2a013f35e4396e9a23fe07",
+    "id": "64e568e77a3e3c00080179a6",
+    "name": "车间发货欠货",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a432ca"
+  },
+  {
+    "groupIdx": 17,
+    "groupId": "5b2a013f35e4396e9a23fe07",
+    "id": "5f89b326c08fac00065512e4",
+    "name": "销售款号表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a4327e"
+  },
+  {
+    "groupIdx": 17,
+    "groupId": "5b2a013f35e4396e9a23fe07",
+    "id": "5f89b326c08fac00065512e8",
+    "name": "订货汇总表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43281"
+  },
+  {
+    "groupIdx": 17,
+    "groupId": "5b2a013f35e4396e9a23fe07",
+    "id": "5f89b326c08fac00065512e9",
+    "name": "订货明细表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43282"
+  },
+  {
+    "groupIdx": 17,
+    "groupId": "5b2a013f35e4396e9a23fe07",
+    "id": "5f89b326c08fac00065512f3",
+    "name": "销售汇总表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a4328a"
+  },
+  {
+    "groupIdx": 17,
+    "groupId": "5b2a013f35e4396e9a23fe07",
+    "id": "5f89b326c08fac00065512f4",
+    "name": "销售明细表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a4328b"
+  },
+  {
+    "groupIdx": 17,
+    "groupId": "5b2a013f35e4396e9a23fe07",
+    "id": "64cb73bec45cfc00082ef3ac",
+    "name": "取消汇总表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a432c8"
+  },
+  {
+    "groupIdx": 17,
+    "groupId": "5b2a013f35e4396e9a23fe07",
+    "id": "5f89b326c08fac0006551306",
+    "name": "退货明细表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a4329d"
+  },
+  {
+    "groupIdx": 17,
+    "groupId": "5b2a013f35e4396e9a23fe07",
+    "id": "5f89b326c08fac000655130b",
+    "name": "退货汇总表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a432a2"
+  },
+  {
+    "groupIdx": 18,
+    "groupId": "5f046756b32d7a0006941c6e",
+    "id": "5f04677388dc94000613220d",
+    "name": "订货汇总表-财务",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43255"
+  },
+  {
+    "groupIdx": 18,
+    "groupId": "5f046756b32d7a0006941c6e",
+    "id": "5f0467aa7802ac0006843c66",
+    "name": "订货明细表-财务",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43256"
+  },
+  {
+    "groupIdx": 18,
+    "groupId": "5f046756b32d7a0006941c6e",
+    "id": "5f0467c117b91700068c37e9",
+    "name": "销售汇总表-财务",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43257"
+  },
+  {
+    "groupIdx": 18,
+    "groupId": "5f046756b32d7a0006941c6e",
+    "id": "5f0467c96dcd230006253a77",
+    "name": "销售明细表-财务",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43258"
+  },
+  {
+    "groupIdx": 18,
+    "groupId": "5f046756b32d7a0006941c6e",
+    "id": "5f0467d3d86a520006bc79c6",
+    "name": "退货明细表-财务",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43259"
+  },
+  {
+    "groupIdx": 18,
+    "groupId": "5f046756b32d7a0006941c6e",
+    "id": "5f0467db5ef53100063e8377",
+    "name": "退货汇总表-财务",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a4325a"
+  },
+  {
+    "groupIdx": 18,
+    "groupId": "5f046756b32d7a0006941c6e",
+    "id": "62a6f9a2f92ea00007f0b1e2",
+    "name": "服装销售-对账单",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a432be"
+  },
+  {
+    "groupIdx": 19,
+    "groupId": "5b4ff76bba4f62256658e30b",
+    "id": "5f89b326c08fac00065512e2",
+    "name": "客户应收款报表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a4327c"
+  },
+  {
+    "groupIdx": 19,
+    "groupId": "5b4ff76bba4f62256658e30b",
+    "id": "5d38124a3f5c973a2cce9551",
+    "name": "付款申请单报表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43246"
+  },
+  {
+    "groupIdx": 19,
+    "groupId": "5b4ff76bba4f62256658e30b",
+    "id": "5f89b326c08fac00065512eb",
+    "name": "供应商应付报表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43284"
+  },
+  {
+    "groupIdx": 19,
+    "groupId": "5b4ff76bba4f62256658e30b",
+    "id": "5f89b326c08fac00065512f1",
+    "name": "成衣进货应付报表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43289"
+  },
+  {
+    "groupIdx": 19,
+    "groupId": "5b4ff76bba4f62256658e30b",
+    "id": "5f89b326c08fac00065512f9",
+    "name": "报销单统计",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43290"
+  },
+  {
+    "groupIdx": 19,
+    "groupId": "5b4ff76bba4f62256658e30b",
+    "id": "5f89b326c08fac00065512fe",
+    "name": "付款单统计",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43295"
+  },
+  {
+    "groupIdx": 19,
+    "groupId": "5b4ff76bba4f62256658e30b",
+    "id": "5f89b326c08fac0006551303",
+    "name": "收款单统计",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a4329a"
+  },
+  {
+    "groupIdx": 19,
+    "groupId": "5b4ff76bba4f62256658e30b",
+    "id": "5f89b326c08fac0006551305",
+    "name": "调账单统计",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a4329c"
+  },
+  {
+    "groupIdx": 19,
+    "groupId": "5b4ff76bba4f62256658e30b",
+    "id": "5f89b326c08fac0006551308",
+    "name": "拨款单统计",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a4329f"
+  },
+  {
+    "groupIdx": 19,
+    "groupId": "5b4ff76bba4f62256658e30b",
+    "id": "5f046e8bf864f700064f3fe9",
+    "name": "裁剪记录汇总-财务",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43268"
+  },
+  {
+    "groupIdx": 20,
+    "groupId": "5b0148af33e25017a7505565",
+    "id": "5f89b326c08fac00065512e6",
+    "name": "供应商列表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43280"
+  },
+  {
+    "groupIdx": 20,
+    "groupId": "5b0148af33e25017a7505565",
+    "id": "5f89b326c08fac00065512ea",
+    "name": "面料清单",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43283"
+  },
+  {
+    "groupIdx": 20,
+    "groupId": "5b0148af33e25017a7505565",
+    "id": "5f89b326c08fac00065512ef",
+    "name": "面料库存",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43287"
+  },
+  {
+    "groupIdx": 20,
+    "groupId": "5b0148af33e25017a7505565",
+    "id": "5f89b326c08fac00065512f0",
+    "name": "面料订货报表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43288"
+  },
+  {
+    "groupIdx": 20,
+    "groupId": "5b0148af33e25017a7505565",
+    "id": "5f89b326c08fac00065512f8",
+    "name": "面料进货汇总",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a4328f"
+  },
+  {
+    "groupIdx": 20,
+    "groupId": "5b0148af33e25017a7505565",
+    "id": "600260ec51dddd0006fbf4ce",
+    "name": "面料出库",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a432b4"
+  },
+  {
+    "groupIdx": 20,
+    "groupId": "5b0148af33e25017a7505565",
+    "id": "600faa5af9860d0007235266",
+    "name": "面料入库",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a432b8"
+  },
+  {
+    "groupIdx": 20,
+    "groupId": "5b0148af33e25017a7505565",
+    "id": "5f89b326c08fac0006551302",
+    "name": "面料盘点汇总",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43299"
+  },
+  {
+    "groupIdx": 20,
+    "groupId": "5b0148af33e25017a7505565",
+    "id": "5f89b326c08fac0006551304",
+    "name": "面料使用汇总",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a4329b"
+  },
+  {
+    "groupIdx": 21,
+    "groupId": "5f046b12f532dc0006f78279",
+    "id": "5f046b53e7d0d100063a89fa",
+    "name": "面料清单-财务",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43260"
+  },
+  {
+    "groupIdx": 21,
+    "groupId": "5f046b12f532dc0006f78279",
+    "id": "5f046b5b57c7870006b41901",
+    "name": "面料库存-财务",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43261"
+  },
+  {
+    "groupIdx": 21,
+    "groupId": "5f046b12f532dc0006f78279",
+    "id": "5f046b217802ac0006843e92",
+    "name": "面料订货报表-财务",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a4325c"
+  },
+  {
+    "groupIdx": 21,
+    "groupId": "5f046b12f532dc0006f78279",
+    "id": "5f046b2a287eae0006beae9e",
+    "name": "面料进货汇总-财务",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a4325d"
+  },
+  {
+    "groupIdx": 21,
+    "groupId": "5f046b12f532dc0006f78279",
+    "id": "5f046b370d808c00066bd25f",
+    "name": "面料盘点汇总-财务",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a4325e"
+  },
+  {
+    "groupIdx": 21,
+    "groupId": "5f046b12f532dc0006f78279",
+    "id": "5f046b440d808c00066bd273",
+    "name": "面料使用汇总-财务",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a4325f"
+  },
+  {
+    "groupIdx": 21,
+    "groupId": "5f046b12f532dc0006f78279",
+    "id": "5f046b6932946a00068d612f",
+    "name": "辅料清单-财务",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43262"
+  },
+  {
+    "groupIdx": 21,
+    "groupId": "5f046b12f532dc0006f78279",
+    "id": "5f046b73b58de20007475a11",
+    "name": "辅料库存-财务",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43263"
+  },
+  {
+    "groupIdx": 21,
+    "groupId": "5f046b12f532dc0006f78279",
+    "id": "5f046b7df532dc0006f782cf",
+    "name": "辅料订货报表-财务",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43264"
+  },
+  {
+    "groupIdx": 21,
+    "groupId": "5f046b12f532dc0006f78279",
+    "id": "5f046b8733a6230006e744af",
+    "name": "辅料进货汇总-财务",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43265"
+  },
+  {
+    "groupIdx": 21,
+    "groupId": "5f046b12f532dc0006f78279",
+    "id": "5f046b910d808c00066bd2b8",
+    "name": "辅料盘点汇总-财务",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43266"
+  },
+  {
+    "groupIdx": 21,
+    "groupId": "5f046b12f532dc0006f78279",
+    "id": "5f046b9a8de32f000658bcde",
+    "name": "辅料使用汇总-财务",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43267"
+  },
+  {
+    "groupIdx": 22,
+    "groupId": "5c8f4e99784b1242445733c4",
+    "id": "5d46e5e03376810ad1ef6bb3",
+    "name": "生产分析",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a4324b"
+  },
+  {
+    "groupIdx": 22,
+    "groupId": "5c8f4e99784b1242445733c4",
+    "id": "5e99d38c2bf0d7000601fdbb",
+    "name": "定销趋势图",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a43253"
+  },
+  {
+    "groupIdx": 22,
+    "groupId": "5c8f4e99784b1242445733c4",
+    "id": "5d4392a54f85f60ec338bea1",
+    "name": "业绩分析",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a4324a"
+  },
+  {
+    "groupIdx": 22,
+    "groupId": "5c8f4e99784b1242445733c4",
+    "id": "63e04eb42545f900078fd0d4",
+    "name": "营收分析",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a432c2"
+  },
+  {
+    "groupIdx": 23,
+    "groupId": "5a938d51f27ac74a6191a70a",
+    "id": "5f89b326c08fac00065512e5",
+    "name": "进货总库存",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a4327f"
+  },
+  {
+    "groupIdx": 23,
+    "groupId": "5a938d51f27ac74a6191a70a",
+    "id": "5f89b326c08fac0006551318",
+    "name": "裁剪总库存",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a432ac"
+  },
+  {
+    "groupIdx": 25,
+    "groupId": "5f27920fb21f0f00068ef94b",
+    "id": "5f2783e7552c5b0006ba2f84",
+    "name": "面料订货",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a4326a"
+  },
+  {
+    "groupIdx": 25,
+    "groupId": "5f27920fb21f0f00068ef94b",
+    "id": "600cd5a8c578c300060d1e1e",
+    "name": "面料到货",
+    "type": "form",
+    "_id": "69b9093270ed57cfc8a432b5"
+  },
+  {
+    "groupIdx": 25,
+    "groupId": "5f27920fb21f0f00068ef94b",
+    "id": "5f278d27b98b8c0006b27fc0",
+    "name": "面料订货汇总",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a4326b"
+  },
+  {
+    "groupIdx": 25,
+    "groupId": "5f27920fb21f0f00068ef94b",
+    "id": "600cd71f7fb9d70006522cea",
+    "name": "面料到货汇总",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a432b6"
+  },
+  {
+    "groupIdx": 25,
+    "groupId": "5f27920fb21f0f00068ef94b",
+    "id": "600cd8406c17e000060e5099",
+    "name": "面料欠货汇总表",
+    "type": "dash",
+    "_id": "69b9093270ed57cfc8a432b7"
+  }
+]

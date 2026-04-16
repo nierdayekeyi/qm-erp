@@ -1,0 +1,11 @@
+{
+  "name": "横机生产计划-schema",
+  "fields": [],
+  "raw_key": [
+    "_id",
+    "appId",
+    "entryId",
+    "name",
+    "content"
+  ]
+}

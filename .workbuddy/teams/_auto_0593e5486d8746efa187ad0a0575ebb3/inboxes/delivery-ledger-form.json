@@ -1,0 +1,20 @@
+[
+  {
+    "id": "msg-1776030402079-j8hok8",
+    "from": "team-lead",
+    "to": "delivery-ledger-form",
+    "type": "message",
+    "content": "进度汇报",
+    "timestamp": "2026-04-12T21:46:42.079Z",
+    "read": true
+  },
+  {
+    "id": "msg-1776030418254-jkv5o3",
+    "from": "team-lead",
+    "to": "delivery-ledger-form",
+    "type": "message",
+    "content": "请汇报当前进度，完成了哪些文件？",
+    "timestamp": "2026-04-12T21:46:58.254Z",
+    "read": true
+  }
+]

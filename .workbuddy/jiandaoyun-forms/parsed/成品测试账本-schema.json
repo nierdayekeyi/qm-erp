@@ -1,0 +1,11 @@
+{
+  "name": "成品测试账本-schema",
+  "fields": [],
+  "raw_key": [
+    "_id",
+    "appId",
+    "entryId",
+    "name",
+    "content"
+  ]
+}

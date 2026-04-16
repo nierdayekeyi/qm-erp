@@ -1,0 +1,1 @@
+ALTER TABLE styles ADD COLUMN IF NOT EXISTS description text DEFAULT '';

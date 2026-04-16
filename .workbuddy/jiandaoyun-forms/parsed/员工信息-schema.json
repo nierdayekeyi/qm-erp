@@ -1,0 +1,11 @@
+{
+  "name": "员工信息-schema",
+  "fields": [],
+  "raw_key": [
+    "_id",
+    "appId",
+    "entryId",
+    "name",
+    "content"
+  ]
+}

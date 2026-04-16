@@ -1,0 +1,16 @@
+{
+  "name": "加工厂管理",
+  "fields": [
+    {
+      "label": "加工厂",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "加工厂编号",
+      "type": "text",
+      "required": true
+    }
+  ],
+  "count": 2
+}

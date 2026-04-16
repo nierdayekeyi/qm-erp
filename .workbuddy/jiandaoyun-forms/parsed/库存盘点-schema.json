@@ -1,0 +1,11 @@
+{
+  "name": "库存盘点-schema",
+  "fields": [],
+  "raw_key": [
+    "_id",
+    "appId",
+    "entryId",
+    "name",
+    "content"
+  ]
+}

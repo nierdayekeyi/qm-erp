@@ -1,0 +1,11 @@
+{
+  "name": "外发工艺管理-schema",
+  "fields": [],
+  "raw_key": [
+    "_id",
+    "appId",
+    "entryId",
+    "name",
+    "content"
+  ]
+}

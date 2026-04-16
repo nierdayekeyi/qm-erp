@@ -1,0 +1,16 @@
+{
+  "name": "单位名称",
+  "fields": [
+    {
+      "label": "产品类型",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "单位",
+      "type": "combo",
+      "required": true
+    }
+  ],
+  "count": 2
+}

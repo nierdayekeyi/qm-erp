@@ -1,0 +1,11 @@
+{
+  "name": "往来单位-schema",
+  "fields": [],
+  "raw_key": [
+    "_id",
+    "appId",
+    "entryId",
+    "name",
+    "content"
+  ]
+}

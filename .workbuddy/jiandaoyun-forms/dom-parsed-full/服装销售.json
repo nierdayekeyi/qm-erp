@@ -1,0 +1,13 @@
+{
+  "name": "服装销售",
+  "fields": [
+    {
+      "label": "完成判断",
+      "required": false
+    },
+    {
+      "label": "订单编号",
+      "required": true
+    }
+  ]
+}

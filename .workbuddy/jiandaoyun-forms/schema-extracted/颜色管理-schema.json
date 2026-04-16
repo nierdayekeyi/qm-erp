@@ -1,0 +1,16 @@
+{
+  "name": "颜色管理",
+  "fields": [
+    {
+      "label": "颜色",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "色号",
+      "type": "text",
+      "required": true
+    }
+  ],
+  "count": 2
+}

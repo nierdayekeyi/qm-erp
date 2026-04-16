@@ -1,0 +1,13 @@
+{
+  "name": "服装销售_价格记忆",
+  "fields": [
+    {
+      "label": "单位名称",
+      "required": false
+    },
+    {
+      "label": "款号",
+      "required": false
+    }
+  ]
+}

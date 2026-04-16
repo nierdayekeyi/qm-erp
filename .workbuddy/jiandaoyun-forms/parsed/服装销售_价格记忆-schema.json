@@ -1,0 +1,11 @@
+{
+  "name": "服装销售_价格记忆-schema",
+  "fields": [],
+  "raw_key": [
+    "_id",
+    "appId",
+    "entryId",
+    "name",
+    "content"
+  ]
+}

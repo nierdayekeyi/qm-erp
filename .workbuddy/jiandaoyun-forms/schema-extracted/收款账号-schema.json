@@ -1,0 +1,26 @@
+{
+  "name": "收款账号",
+  "fields": [
+    {
+      "label": "收/付款人",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "银行或微信",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "卡号",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "账号",
+      "type": "text",
+      "required": false
+    }
+  ],
+  "count": 4
+}

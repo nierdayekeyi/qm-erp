@@ -1,0 +1,58 @@
+{
+  "name": "_auto_0593e5486d8746efa187ad0a0575ebb3",
+  "leadAgentId": "0593e5486d8746efa187ad0a0575ebb3",
+  "workspacePath": "c:\\Users\\Administrator\\Desktop\\ERP-CRM",
+  "createdAt": "2026-04-12T21:45:52.408Z",
+  "options": {
+    "workspacePath": "c:\\Users\\Administrator\\Desktop\\ERP-CRM",
+    "isAutoTeam": true
+  },
+  "members": [
+    {
+      "memberId": "team-lead@_auto_0593e5486d8746efa187ad0a0575ebb3",
+      "name": "team-lead",
+      "role": "Team Lead - coordinates the team and interacts with the user"
+    },
+    {
+      "memberId": "batch-basic-forms@_auto_0593e5486d8746efa187ad0a0575ebb3",
+      "name": "batch-basic-forms",
+      "role": "批量重写基础信息组表单"
+    },
+    {
+      "memberId": "batch-more-forms-1@_auto_0593e5486d8746efa187ad0a0575ebb3",
+      "name": "batch-more-forms-1",
+      "role": "批量重写收款账号/单位名称/组别/员工表单"
+    },
+    {
+      "memberId": "batch-material-forms@_auto_0593e5486d8746efa187ad0a0575ebb3",
+      "name": "batch-material-forms",
+      "role": "批量重写面料信息/辅料信息表单"
+    },
+    {
+      "memberId": "delivery-ledger-form@_auto_0593e5486d8746efa187ad0a0575ebb3",
+      "name": "delivery-ledger-form",
+      "role": "重写发货账本DeliveryLedgerForm"
+    },
+    {
+      "memberId": "batch-finished-forms@_auto_0593e5486d8746efa187ad0a0575ebb3",
+      "name": "batch-finished-forms",
+      "role": "重写成品仓库3个表单"
+    },
+    {
+      "memberId": "batch-workshop-forms@_auto_0593e5486d8746efa187ad0a0575ebb3",
+      "name": "batch-workshop-forms",
+      "role": "重写车间账本3个表单"
+    },
+    {
+      "memberId": "batch-finance-forms@_auto_0593e5486d8746efa187ad0a0575ebb3",
+      "name": "batch-finance-forms",
+      "role": "重写成衣进货退货+财务6表单"
+    },
+    {
+      "memberId": "batch-employee-finance@_auto_0593e5486d8746efa187ad0a0575ebb3",
+      "name": "batch-employee-finance",
+      "role": "重写员工预支/月工资/重要审批"
+    }
+  ],
+  "isAutoTeam": true
+}

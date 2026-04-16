@@ -1,0 +1,41 @@
+{
+  "name": "每日工作任务单",
+  "fields": [
+    {
+      "label": "任务标题",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "任务类型",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "任务说明",
+      "type": "textarea",
+      "required": true
+    },
+    {
+      "label": "上传附件",
+      "type": "upload",
+      "required": false
+    },
+    {
+      "label": "完成任务",
+      "type": "separator",
+      "required": false
+    },
+    {
+      "label": "完成结果",
+      "type": "textarea",
+      "required": true
+    },
+    {
+      "label": "上传附件",
+      "type": "upload",
+      "required": false
+    }
+  ],
+  "count": 7
+}

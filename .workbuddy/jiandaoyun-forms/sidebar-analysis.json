@@ -1,0 +1,2223 @@
+{
+  "appUrl": "https://www.jiandaoyun.com/dashboard#/app/69b9093170ed57cfc8a431cf/flow/todo",
+  "menuItems": [
+    {
+      "text": "我的待办",
+      "tag": "DIV",
+      "class": "tree-node app-flow-menu-item tree-node-key-todo node-selected",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-indent",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-switcher",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "group-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc item-icon icon-flow-todo",
+      "href": ""
+    },
+    {
+      "text": "我的待办",
+      "tag": "SPAN",
+      "class": "node-content-wrapper",
+      "href": ""
+    },
+    {
+      "text": "我的待办",
+      "tag": "SPAN",
+      "class": "node-title",
+      "href": ""
+    },
+    {
+      "text": "我的待办",
+      "tag": "SPAN",
+      "class": "node-text-wrapper",
+      "href": ""
+    },
+    {
+      "text": "我的待办",
+      "tag": "SPAN",
+      "class": "node-text",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-suffix",
+      "href": ""
+    },
+    {
+      "text": "我发起的",
+      "tag": "DIV",
+      "class": "tree-node app-flow-menu-item tree-node-key-create",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-indent",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-switcher",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "group-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc item-icon icon-flow-create",
+      "href": ""
+    },
+    {
+      "text": "我发起的",
+      "tag": "SPAN",
+      "class": "node-content-wrapper",
+      "href": ""
+    },
+    {
+      "text": "我发起的",
+      "tag": "SPAN",
+      "class": "node-title",
+      "href": ""
+    },
+    {
+      "text": "我发起的",
+      "tag": "SPAN",
+      "class": "node-text-wrapper",
+      "href": ""
+    },
+    {
+      "text": "我发起的",
+      "tag": "SPAN",
+      "class": "node-text",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-suffix",
+      "href": ""
+    },
+    {
+      "text": "我处理的",
+      "tag": "DIV",
+      "class": "tree-node app-flow-menu-item tree-node-key-transactors",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-indent",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-switcher",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "group-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc item-icon icon-flow-transactors",
+      "href": ""
+    },
+    {
+      "text": "我处理的",
+      "tag": "SPAN",
+      "class": "node-content-wrapper",
+      "href": ""
+    },
+    {
+      "text": "我处理的",
+      "tag": "SPAN",
+      "class": "node-title",
+      "href": ""
+    },
+    {
+      "text": "我处理的",
+      "tag": "SPAN",
+      "class": "node-text-wrapper",
+      "href": ""
+    },
+    {
+      "text": "我处理的",
+      "tag": "SPAN",
+      "class": "node-text",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-suffix",
+      "href": ""
+    },
+    {
+      "text": "抄送我的",
+      "tag": "DIV",
+      "class": "tree-node app-flow-menu-item tree-node-key-ccUsers",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-indent",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-switcher",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "group-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc item-icon icon-flow-ccusers",
+      "href": ""
+    },
+    {
+      "text": "抄送我的",
+      "tag": "SPAN",
+      "class": "node-content-wrapper",
+      "href": ""
+    },
+    {
+      "text": "抄送我的",
+      "tag": "SPAN",
+      "class": "node-title",
+      "href": ""
+    },
+    {
+      "text": "抄送我的",
+      "tag": "SPAN",
+      "class": "node-text-wrapper",
+      "href": ""
+    },
+    {
+      "text": "抄送我的",
+      "tag": "SPAN",
+      "class": "node-text",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-suffix",
+      "href": ""
+    },
+    {
+      "text": "​",
+      "tag": "DIV",
+      "class": "fx-entry-create",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "DIV",
+      "class": "entry-create-tip",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-indent",
+      "href": ""
+    },
+    {
+      "text": "销售管理",
+      "tag": "SPAN",
+      "class": "node-content-wrapper",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "group-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "DIV",
+      "class": "fx-menu-entry-icon group",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "svg",
+      "class": "",
+      "href": ""
+    },
+    {
+      "text": "销售管理",
+      "tag": "SPAN",
+      "class": "node-title",
+      "href": ""
+    },
+    {
+      "text": "销售管理",
+      "tag": "A",
+      "class": "x-biz-hyperlink compact fx-entry-node",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-plus",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-ellipsis",
+      "href": ""
+    },
+    {
+      "text": "销售管理",
+      "tag": "DIV",
+      "class": "entry-name",
+      "href": ""
+    },
+    {
+      "text": "销售管理",
+      "tag": "SPAN",
+      "class": "name-text",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-indent",
+      "href": ""
+    },
+    {
+      "text": "平车生产-车间",
+      "tag": "SPAN",
+      "class": "node-content-wrapper",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "group-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "DIV",
+      "class": "fx-menu-entry-icon group",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "svg",
+      "class": "",
+      "href": ""
+    },
+    {
+      "text": "平车生产-车间",
+      "tag": "SPAN",
+      "class": "node-title",
+      "href": ""
+    },
+    {
+      "text": "平车生产-车间",
+      "tag": "A",
+      "class": "x-biz-hyperlink compact fx-entry-node",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-plus",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-ellipsis",
+      "href": ""
+    },
+    {
+      "text": "平车生产-车间",
+      "tag": "DIV",
+      "class": "entry-name",
+      "href": ""
+    },
+    {
+      "text": "平车生产-车间",
+      "tag": "SPAN",
+      "class": "name-text",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-indent",
+      "href": ""
+    },
+    {
+      "text": "平车生产-后道",
+      "tag": "SPAN",
+      "class": "node-content-wrapper",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "group-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "DIV",
+      "class": "fx-menu-entry-icon group",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "svg",
+      "class": "",
+      "href": ""
+    },
+    {
+      "text": "平车生产-后道",
+      "tag": "SPAN",
+      "class": "node-title",
+      "href": ""
+    },
+    {
+      "text": "平车生产-后道",
+      "tag": "A",
+      "class": "x-biz-hyperlink compact fx-entry-node",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-plus",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-ellipsis",
+      "href": ""
+    },
+    {
+      "text": "平车生产-后道",
+      "tag": "DIV",
+      "class": "entry-name",
+      "href": ""
+    },
+    {
+      "text": "平车生产-后道",
+      "tag": "SPAN",
+      "class": "name-text",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-indent",
+      "href": ""
+    },
+    {
+      "text": "平车生产-仓库",
+      "tag": "SPAN",
+      "class": "node-content-wrapper",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "group-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "DIV",
+      "class": "fx-menu-entry-icon group",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "svg",
+      "class": "",
+      "href": ""
+    },
+    {
+      "text": "平车生产-仓库",
+      "tag": "SPAN",
+      "class": "node-title",
+      "href": ""
+    },
+    {
+      "text": "平车生产-仓库",
+      "tag": "A",
+      "class": "x-biz-hyperlink compact fx-entry-node",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-plus",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-ellipsis",
+      "href": ""
+    },
+    {
+      "text": "平车生产-仓库",
+      "tag": "DIV",
+      "class": "entry-name",
+      "href": ""
+    },
+    {
+      "text": "平车生产-仓库",
+      "tag": "SPAN",
+      "class": "name-text",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-indent",
+      "href": ""
+    },
+    {
+      "text": "任务中心",
+      "tag": "SPAN",
+      "class": "node-content-wrapper",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "group-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "DIV",
+      "class": "fx-menu-entry-icon group",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "svg",
+      "class": "",
+      "href": ""
+    },
+    {
+      "text": "任务中心",
+      "tag": "SPAN",
+      "class": "node-title",
+      "href": ""
+    },
+    {
+      "text": "任务中心",
+      "tag": "A",
+      "class": "x-biz-hyperlink compact fx-entry-node",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-plus",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-ellipsis",
+      "href": ""
+    },
+    {
+      "text": "任务中心",
+      "tag": "DIV",
+      "class": "entry-name",
+      "href": ""
+    },
+    {
+      "text": "任务中心",
+      "tag": "SPAN",
+      "class": "name-text",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-indent",
+      "href": ""
+    },
+    {
+      "text": "基础信息",
+      "tag": "SPAN",
+      "class": "node-content-wrapper",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "group-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "DIV",
+      "class": "fx-menu-entry-icon group",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "svg",
+      "class": "",
+      "href": ""
+    },
+    {
+      "text": "基础信息",
+      "tag": "SPAN",
+      "class": "node-title",
+      "href": ""
+    },
+    {
+      "text": "基础信息",
+      "tag": "A",
+      "class": "x-biz-hyperlink compact fx-entry-node",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-plus",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-ellipsis",
+      "href": ""
+    },
+    {
+      "text": "基础信息",
+      "tag": "DIV",
+      "class": "entry-name",
+      "href": ""
+    },
+    {
+      "text": "基础信息",
+      "tag": "SPAN",
+      "class": "name-text",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-indent",
+      "href": ""
+    },
+    {
+      "text": "样板管理",
+      "tag": "SPAN",
+      "class": "node-content-wrapper",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "group-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "DIV",
+      "class": "fx-menu-entry-icon group",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "svg",
+      "class": "",
+      "href": ""
+    },
+    {
+      "text": "样板管理",
+      "tag": "SPAN",
+      "class": "node-title",
+      "href": ""
+    },
+    {
+      "text": "样板管理",
+      "tag": "A",
+      "class": "x-biz-hyperlink compact fx-entry-node",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-plus",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-ellipsis",
+      "href": ""
+    },
+    {
+      "text": "样板管理",
+      "tag": "DIV",
+      "class": "entry-name",
+      "href": ""
+    },
+    {
+      "text": "样板管理",
+      "tag": "SPAN",
+      "class": "name-text",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-indent",
+      "href": ""
+    },
+    {
+      "text": "款式信息",
+      "tag": "SPAN",
+      "class": "node-content-wrapper",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "group-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "DIV",
+      "class": "fx-menu-entry-icon group",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "svg",
+      "class": "",
+      "href": ""
+    },
+    {
+      "text": "款式信息",
+      "tag": "SPAN",
+      "class": "node-title",
+      "href": ""
+    },
+    {
+      "text": "款式信息",
+      "tag": "A",
+      "class": "x-biz-hyperlink compact fx-entry-node",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-plus",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-ellipsis",
+      "href": ""
+    },
+    {
+      "text": "款式信息",
+      "tag": "DIV",
+      "class": "entry-name",
+      "href": ""
+    },
+    {
+      "text": "款式信息",
+      "tag": "SPAN",
+      "class": "name-text",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-indent",
+      "href": ""
+    },
+    {
+      "text": "辅料仓库",
+      "tag": "SPAN",
+      "class": "node-content-wrapper",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "group-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "DIV",
+      "class": "fx-menu-entry-icon group",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "svg",
+      "class": "",
+      "href": ""
+    },
+    {
+      "text": "辅料仓库",
+      "tag": "SPAN",
+      "class": "node-title",
+      "href": ""
+    },
+    {
+      "text": "辅料仓库",
+      "tag": "A",
+      "class": "x-biz-hyperlink compact fx-entry-node",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-plus",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-ellipsis",
+      "href": ""
+    },
+    {
+      "text": "辅料仓库",
+      "tag": "DIV",
+      "class": "entry-name",
+      "href": ""
+    },
+    {
+      "text": "辅料仓库",
+      "tag": "SPAN",
+      "class": "name-text",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-indent",
+      "href": ""
+    },
+    {
+      "text": "面料仓库",
+      "tag": "SPAN",
+      "class": "node-content-wrapper",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "group-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "DIV",
+      "class": "fx-menu-entry-icon group",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "svg",
+      "class": "",
+      "href": ""
+    },
+    {
+      "text": "面料仓库",
+      "tag": "SPAN",
+      "class": "node-title",
+      "href": ""
+    },
+    {
+      "text": "面料仓库",
+      "tag": "A",
+      "class": "x-biz-hyperlink compact fx-entry-node",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-plus",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-ellipsis",
+      "href": ""
+    },
+    {
+      "text": "面料仓库",
+      "tag": "DIV",
+      "class": "entry-name",
+      "href": ""
+    },
+    {
+      "text": "面料仓库",
+      "tag": "SPAN",
+      "class": "name-text",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-indent",
+      "href": ""
+    },
+    {
+      "text": "工艺管理",
+      "tag": "SPAN",
+      "class": "node-content-wrapper",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "group-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "DIV",
+      "class": "fx-menu-entry-icon group",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "svg",
+      "class": "",
+      "href": ""
+    },
+    {
+      "text": "工艺管理",
+      "tag": "SPAN",
+      "class": "node-title",
+      "href": ""
+    },
+    {
+      "text": "工艺管理",
+      "tag": "A",
+      "class": "x-biz-hyperlink compact fx-entry-node",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-plus",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-ellipsis",
+      "href": ""
+    },
+    {
+      "text": "工艺管理",
+      "tag": "DIV",
+      "class": "entry-name",
+      "href": ""
+    },
+    {
+      "text": "工艺管理",
+      "tag": "SPAN",
+      "class": "name-text",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-indent",
+      "href": ""
+    },
+    {
+      "text": "成衣管理",
+      "tag": "SPAN",
+      "class": "node-content-wrapper",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "group-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "DIV",
+      "class": "fx-menu-entry-icon group",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "svg",
+      "class": "",
+      "href": ""
+    },
+    {
+      "text": "成衣管理",
+      "tag": "SPAN",
+      "class": "node-title",
+      "href": ""
+    },
+    {
+      "text": "成衣管理",
+      "tag": "A",
+      "class": "x-biz-hyperlink compact fx-entry-node",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-plus",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-ellipsis",
+      "href": ""
+    },
+    {
+      "text": "成衣管理",
+      "tag": "DIV",
+      "class": "entry-name",
+      "href": ""
+    },
+    {
+      "text": "成衣管理",
+      "tag": "SPAN",
+      "class": "name-text",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-indent",
+      "href": ""
+    },
+    {
+      "text": "裁剪管理",
+      "tag": "SPAN",
+      "class": "node-content-wrapper",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "group-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "DIV",
+      "class": "fx-menu-entry-icon group",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "svg",
+      "class": "",
+      "href": ""
+    },
+    {
+      "text": "裁剪管理",
+      "tag": "SPAN",
+      "class": "node-title",
+      "href": ""
+    },
+    {
+      "text": "裁剪管理",
+      "tag": "A",
+      "class": "x-biz-hyperlink compact fx-entry-node",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-plus",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-ellipsis",
+      "href": ""
+    },
+    {
+      "text": "裁剪管理",
+      "tag": "DIV",
+      "class": "entry-name",
+      "href": ""
+    },
+    {
+      "text": "裁剪管理",
+      "tag": "SPAN",
+      "class": "name-text",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-indent",
+      "href": ""
+    },
+    {
+      "text": "毛衣生产",
+      "tag": "SPAN",
+      "class": "node-content-wrapper",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "group-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "DIV",
+      "class": "fx-menu-entry-icon group",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "svg",
+      "class": "",
+      "href": ""
+    },
+    {
+      "text": "毛衣生产",
+      "tag": "SPAN",
+      "class": "node-title",
+      "href": ""
+    },
+    {
+      "text": "毛衣生产",
+      "tag": "A",
+      "class": "x-biz-hyperlink compact fx-entry-node",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-plus",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-ellipsis",
+      "href": ""
+    },
+    {
+      "text": "毛衣生产",
+      "tag": "DIV",
+      "class": "entry-name",
+      "href": ""
+    },
+    {
+      "text": "毛衣生产",
+      "tag": "SPAN",
+      "class": "name-text",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-indent",
+      "href": ""
+    },
+    {
+      "text": "员工管理",
+      "tag": "SPAN",
+      "class": "node-content-wrapper",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "group-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "DIV",
+      "class": "fx-menu-entry-icon group",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "svg",
+      "class": "",
+      "href": ""
+    },
+    {
+      "text": "员工管理",
+      "tag": "SPAN",
+      "class": "node-title",
+      "href": ""
+    },
+    {
+      "text": "员工管理",
+      "tag": "A",
+      "class": "x-biz-hyperlink compact fx-entry-node",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-plus",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-ellipsis",
+      "href": ""
+    },
+    {
+      "text": "员工管理",
+      "tag": "DIV",
+      "class": "entry-name",
+      "href": ""
+    },
+    {
+      "text": "员工管理",
+      "tag": "SPAN",
+      "class": "name-text",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-indent",
+      "href": ""
+    },
+    {
+      "text": "财务管理",
+      "tag": "SPAN",
+      "class": "node-content-wrapper",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "group-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "DIV",
+      "class": "fx-menu-entry-icon group",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "svg",
+      "class": "",
+      "href": ""
+    },
+    {
+      "text": "财务管理",
+      "tag": "SPAN",
+      "class": "node-title",
+      "href": ""
+    },
+    {
+      "text": "财务管理",
+      "tag": "A",
+      "class": "x-biz-hyperlink compact fx-entry-node",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-plus",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-ellipsis",
+      "href": ""
+    },
+    {
+      "text": "财务管理",
+      "tag": "DIV",
+      "class": "entry-name",
+      "href": ""
+    },
+    {
+      "text": "财务管理",
+      "tag": "SPAN",
+      "class": "name-text",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-indent",
+      "href": ""
+    },
+    {
+      "text": "仓库管理",
+      "tag": "SPAN",
+      "class": "node-content-wrapper",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "group-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "DIV",
+      "class": "fx-menu-entry-icon group",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "svg",
+      "class": "",
+      "href": ""
+    },
+    {
+      "text": "仓库管理",
+      "tag": "SPAN",
+      "class": "node-title",
+      "href": ""
+    },
+    {
+      "text": "仓库管理",
+      "tag": "A",
+      "class": "x-biz-hyperlink compact fx-entry-node",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-plus",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-ellipsis",
+      "href": ""
+    },
+    {
+      "text": "仓库管理",
+      "tag": "DIV",
+      "class": "entry-name",
+      "href": ""
+    },
+    {
+      "text": "仓库管理",
+      "tag": "SPAN",
+      "class": "name-text",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-indent",
+      "href": ""
+    },
+    {
+      "text": "销售统计",
+      "tag": "SPAN",
+      "class": "node-content-wrapper",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "group-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "DIV",
+      "class": "fx-menu-entry-icon group",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "svg",
+      "class": "",
+      "href": ""
+    },
+    {
+      "text": "销售统计",
+      "tag": "SPAN",
+      "class": "node-title",
+      "href": ""
+    },
+    {
+      "text": "销售统计",
+      "tag": "A",
+      "class": "x-biz-hyperlink compact fx-entry-node",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-plus",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-ellipsis",
+      "href": ""
+    },
+    {
+      "text": "销售统计",
+      "tag": "DIV",
+      "class": "entry-name",
+      "href": ""
+    },
+    {
+      "text": "销售统计",
+      "tag": "SPAN",
+      "class": "name-text",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-indent",
+      "href": ""
+    },
+    {
+      "text": "销售统计-财务",
+      "tag": "SPAN",
+      "class": "node-content-wrapper",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "group-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "DIV",
+      "class": "fx-menu-entry-icon group",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "svg",
+      "class": "",
+      "href": ""
+    },
+    {
+      "text": "销售统计-财务",
+      "tag": "SPAN",
+      "class": "node-title",
+      "href": ""
+    },
+    {
+      "text": "销售统计-财务",
+      "tag": "A",
+      "class": "x-biz-hyperlink compact fx-entry-node",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-plus",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-ellipsis",
+      "href": ""
+    },
+    {
+      "text": "销售统计-财务",
+      "tag": "DIV",
+      "class": "entry-name",
+      "href": ""
+    },
+    {
+      "text": "销售统计-财务",
+      "tag": "SPAN",
+      "class": "name-text",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-indent",
+      "href": ""
+    },
+    {
+      "text": "财务统计",
+      "tag": "SPAN",
+      "class": "node-content-wrapper",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "group-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "DIV",
+      "class": "fx-menu-entry-icon group",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "svg",
+      "class": "",
+      "href": ""
+    },
+    {
+      "text": "财务统计",
+      "tag": "SPAN",
+      "class": "node-title",
+      "href": ""
+    },
+    {
+      "text": "财务统计",
+      "tag": "A",
+      "class": "x-biz-hyperlink compact fx-entry-node",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-plus",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-ellipsis",
+      "href": ""
+    },
+    {
+      "text": "财务统计",
+      "tag": "DIV",
+      "class": "entry-name",
+      "href": ""
+    },
+    {
+      "text": "财务统计",
+      "tag": "SPAN",
+      "class": "name-text",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-indent",
+      "href": ""
+    },
+    {
+      "text": "原料统计",
+      "tag": "SPAN",
+      "class": "node-content-wrapper",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "group-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "DIV",
+      "class": "fx-menu-entry-icon group",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "svg",
+      "class": "",
+      "href": ""
+    },
+    {
+      "text": "原料统计",
+      "tag": "SPAN",
+      "class": "node-title",
+      "href": ""
+    },
+    {
+      "text": "原料统计",
+      "tag": "A",
+      "class": "x-biz-hyperlink compact fx-entry-node",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-plus",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-ellipsis",
+      "href": ""
+    },
+    {
+      "text": "原料统计",
+      "tag": "DIV",
+      "class": "entry-name",
+      "href": ""
+    },
+    {
+      "text": "原料统计",
+      "tag": "SPAN",
+      "class": "name-text",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-indent",
+      "href": ""
+    },
+    {
+      "text": "原料统计-财务",
+      "tag": "SPAN",
+      "class": "node-content-wrapper",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "group-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "DIV",
+      "class": "fx-menu-entry-icon group",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "svg",
+      "class": "",
+      "href": ""
+    },
+    {
+      "text": "原料统计-财务",
+      "tag": "SPAN",
+      "class": "node-title",
+      "href": ""
+    },
+    {
+      "text": "原料统计-财务",
+      "tag": "A",
+      "class": "x-biz-hyperlink compact fx-entry-node",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-plus",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-ellipsis",
+      "href": ""
+    },
+    {
+      "text": "原料统计-财务",
+      "tag": "DIV",
+      "class": "entry-name",
+      "href": ""
+    },
+    {
+      "text": "原料统计-财务",
+      "tag": "SPAN",
+      "class": "name-text",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-indent",
+      "href": ""
+    },
+    {
+      "text": "经营报表",
+      "tag": "SPAN",
+      "class": "node-content-wrapper",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "group-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "DIV",
+      "class": "fx-menu-entry-icon group",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "svg",
+      "class": "",
+      "href": ""
+    },
+    {
+      "text": "经营报表",
+      "tag": "SPAN",
+      "class": "node-title",
+      "href": ""
+    },
+    {
+      "text": "经营报表",
+      "tag": "A",
+      "class": "x-biz-hyperlink compact fx-entry-node",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-plus",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-ellipsis",
+      "href": ""
+    },
+    {
+      "text": "经营报表",
+      "tag": "DIV",
+      "class": "entry-name",
+      "href": ""
+    },
+    {
+      "text": "经营报表",
+      "tag": "SPAN",
+      "class": "name-text",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-indent",
+      "href": ""
+    },
+    {
+      "text": "统计汇总",
+      "tag": "SPAN",
+      "class": "node-content-wrapper",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "group-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "DIV",
+      "class": "fx-menu-entry-icon group",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "svg",
+      "class": "",
+      "href": ""
+    },
+    {
+      "text": "统计汇总",
+      "tag": "SPAN",
+      "class": "node-title",
+      "href": ""
+    },
+    {
+      "text": "统计汇总",
+      "tag": "A",
+      "class": "x-biz-hyperlink compact fx-entry-node",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-plus",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-ellipsis",
+      "href": ""
+    },
+    {
+      "text": "统计汇总",
+      "tag": "DIV",
+      "class": "entry-name",
+      "href": ""
+    },
+    {
+      "text": "统计汇总",
+      "tag": "SPAN",
+      "class": "name-text",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-indent",
+      "href": ""
+    },
+    {
+      "text": "系统使用说明",
+      "tag": "SPAN",
+      "class": "node-content-wrapper",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "DIV",
+      "class": "fx-menu-entry-icon form",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "svg",
+      "class": "",
+      "href": ""
+    },
+    {
+      "text": "系统使用说明",
+      "tag": "SPAN",
+      "class": "node-title",
+      "href": ""
+    },
+    {
+      "text": "系统使用说明",
+      "tag": "A",
+      "class": "x-biz-hyperlink compact fx-entry-node",
+      "href": "/dashboard/app/69b9093170ed57cfc8a431cf/form/5b6d500a24208742e24c4350/edit"
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-ellipsis",
+      "href": ""
+    },
+    {
+      "text": "系统使用说明",
+      "tag": "DIV",
+      "class": "entry-name",
+      "href": ""
+    },
+    {
+      "text": "系统使用说明",
+      "tag": "SPAN",
+      "class": "name-text",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-indent",
+      "href": ""
+    },
+    {
+      "text": "供应商面料管理",
+      "tag": "SPAN",
+      "class": "node-content-wrapper",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "group-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "DIV",
+      "class": "fx-menu-entry-icon group",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "svg",
+      "class": "",
+      "href": ""
+    },
+    {
+      "text": "供应商面料管理",
+      "tag": "SPAN",
+      "class": "node-title",
+      "href": ""
+    },
+    {
+      "text": "供应商面料管理",
+      "tag": "A",
+      "class": "x-biz-hyperlink compact fx-entry-node",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-plus",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-ellipsis",
+      "href": ""
+    },
+    {
+      "text": "供应商面料管理",
+      "tag": "DIV",
+      "class": "entry-name",
+      "href": ""
+    },
+    {
+      "text": "供应商面料管理",
+      "tag": "SPAN",
+      "class": "name-text",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-indent",
+      "href": ""
+    },
+    {
+      "text": "盘点统计表",
+      "tag": "SPAN",
+      "class": "node-content-wrapper",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "SPAN",
+      "class": "node-icon",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "DIV",
+      "class": "fx-menu-entry-icon dash",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "svg",
+      "class": "",
+      "href": ""
+    },
+    {
+      "text": "盘点统计表",
+      "tag": "SPAN",
+      "class": "node-title",
+      "href": ""
+    },
+    {
+      "text": "盘点统计表",
+      "tag": "A",
+      "class": "x-biz-hyperlink compact fx-entry-node",
+      "href": "/dashboard/app/69b9093170ed57cfc8a431cf/dash/6829aa4789543ced15c309c3/edit"
+    },
+    {
+      "text": "",
+      "tag": "I",
+      "class": "x-icon iconfont-fx-pc entry-set-icon icon-ellipsis",
+      "href": ""
+    },
+    {
+      "text": "盘点统计表",
+      "tag": "DIV",
+      "class": "entry-name",
+      "href": ""
+    },
+    {
+      "text": "盘点统计表",
+      "tag": "SPAN",
+      "class": "name-text",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "DIV",
+      "class": "comp-item contacts",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "DIV",
+      "class": "comp-item message",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "DIV",
+      "class": "comp-item guideVideo",
+      "href": ""
+    },
+    {
+      "text": "",
+      "tag": "DIV",
+      "class": "comp-item help",
+      "href": ""
+    },
+    {
+      "text": "林",
+      "tag": "DIV",
+      "class": "comp-item profile",
+      "href": ""
+    },
+    {
+      "text": "我的待办（全部）",
+      "tag": "LI",
+      "class": "tab-header-item tab-header-active",
+      "href": ""
+    }
+  ],
+  "formLinks": [
+    {
+      "text": "系统使用说明",
+      "href": "https://www.jiandaoyun.com/dashboard/app/69b9093170ed57cfc8a431cf/form/5b6d500a24208742e24c4350/edit"
+    },
+    {
+      "text": "盘点统计表",
+      "href": "https://www.jiandaoyun.com/dashboard/app/69b9093170ed57cfc8a431cf/dash/6829aa4789543ced15c309c3/edit"
+    }
+  ]
+}

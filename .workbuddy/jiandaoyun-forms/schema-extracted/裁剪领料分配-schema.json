@@ -1,0 +1,76 @@
+{
+  "name": "裁剪领料分配",
+  "fields": [
+    {
+      "label": "日期时间",
+      "type": "datetime",
+      "required": false
+    },
+    {
+      "label": "生产工厂",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "生产计划编号",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "裁剪任务编号",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "款号",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "等级",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "裁剪分配",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "执行裁剪",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "款式类型",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "裁剪版号",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "备注",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "裁剪总计",
+      "type": "number",
+      "required": false
+    },
+    {
+      "label": "面料耗用总计",
+      "type": "number",
+      "required": false
+    },
+    {
+      "label": "是否裁剪完成",
+      "type": "radiogroup",
+      "required": true
+    }
+  ],
+  "count": 14
+}

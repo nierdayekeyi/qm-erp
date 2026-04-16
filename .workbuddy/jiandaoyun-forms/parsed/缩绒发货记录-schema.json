@@ -1,0 +1,11 @@
+{
+  "name": "缩绒发货记录-schema",
+  "fields": [],
+  "raw_key": [
+    "_id",
+    "appId",
+    "entryId",
+    "name",
+    "content"
+  ]
+}

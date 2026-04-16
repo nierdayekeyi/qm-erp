@@ -1,0 +1,256 @@
+{
+  "_id": "69b9093270ed57cfc8a431fb",
+  "appId": "69b9093170ed57cfc8a431cf",
+  "entryId": "5a99f650e6453d63151e5d39",
+  "name": "版号名称",
+  "content": {
+    "items": [
+      {
+        "description": null,
+        "label": "版号类型",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "combo",
+          "widgetName": "_widget_1518269931721",
+          "colorEnable": false,
+          "items": [
+            {
+              "text": "羊毛衫",
+              "value": "羊毛衫"
+            },
+            {
+              "text": "短袖圆领",
+              "value": "短袖圆领"
+            },
+            {
+              "text": "短袖方领",
+              "value": "短袖方领"
+            },
+            {
+              "text": "短袖V领",
+              "value": "短袖V领"
+            },
+            {
+              "text": "夹克",
+              "value": "夹克"
+            },
+            {
+              "text": "短款羽绒服",
+              "value": "短款羽绒服"
+            },
+            {
+              "text": "短款带帽羽绒服",
+              "value": "短款带帽羽绒服"
+            },
+            {
+              "text": "长款羽绒服",
+              "value": "长款羽绒服"
+            },
+            {
+              "text": "长款带帽羽绒服",
+              "value": "长款带帽羽绒服"
+            },
+            {
+              "text": "卫衣",
+              "value": "卫衣"
+            },
+            {
+              "text": "长袖衬衣",
+              "value": "长袖衬衣"
+            },
+            {
+              "text": "长袖T恤",
+              "value": "长袖T恤"
+            },
+            {
+              "value": "羽绒",
+              "text": "羽绒",
+              "color": "#2F7DEB"
+            }
+          ]
+        }
+      },
+      {
+        "description": null,
+        "label": "版号",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "text",
+          "widgetName": "_widget_1518269931737",
+          "repeatRemind": "此项内容已存在，不允许重复提交",
+          "noRepeat": true
+        }
+      },
+      {
+        "description": null,
+        "label": "款式说明",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": true,
+          "type": "text",
+          "widgetName": "_widget_1520081179369",
+          "noRepeat": false
+        }
+      },
+      {
+        "description": null,
+        "label": "在钉盘内，根据版号类型不同，放置到对应的文件夹中。",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": true,
+          "type": "separator",
+          "widgetName": "_widget_1520080835224",
+          "lineStyle": "none",
+          "value": "<p>共享文件/短袖</p><p>共享文件/长袖</p><p>共享文件/夹克</p><p>共享文件/羽绒<br></p>"
+        }
+      }
+    ],
+    "type": "form",
+    "validators": [],
+    "submitRule": 1,
+    "widget_submit_rules": {},
+    "fieldShowRules": [],
+    "subformFieldShowRules": {},
+    "layout": "normal",
+    "field_layout": [
+      "_widget_1518269931721",
+      "_widget_1518269931737",
+      "_widget_1520081179369",
+      "_widget_1520080835224"
+    ],
+    "layout_fields": []
+  },
+  "attr": {
+    "isPublic": false,
+    "hasExtParams": false,
+    "extParams": [],
+    "hasCoop": true,
+    "hasFlow": false,
+    "hasCache": false,
+    "parent": "5a9a99380bb69a14958789d3",
+    "comment": {
+      "enable": true,
+      "channels": [
+        "site"
+      ]
+    },
+    "mobileLayout": {
+      "label": {
+        "layout": "vertical"
+      },
+      "description": {
+        "visible": true
+      }
+    },
+    "pcLayout": {
+      "label": {
+        "layout": "vertical"
+      },
+      "description": {
+        "visible": true
+      },
+      "input": {
+        "width": "normal"
+      }
+    },
+    "formEvents": [],
+    "submit_btn": {},
+    "draft_btn": {},
+    "maxWidgetCount": 500,
+    "flow": {
+      "verId": 0,
+      "designVer": [],
+      "versions": []
+    },
+    "isPublicData": false,
+    "publicOptAuth": {
+      "_widget_1518269931721": 3,
+      "_widget_1518269931737": 3,
+      "_widget_1520081179369": 3,
+      "_widget_1520080835224": 1,
+      "creator": 1,
+      "createTime": 1,
+      "updateTime": 1
+    }
+  },
+  "is_system_form": false,
+  "dataPermOperations": [
+    {
+      "value": "read",
+      "text": "查看"
+    },
+    {
+      "value": "create",
+      "text": "添加"
+    },
+    {
+      "value": "copy",
+      "text": "复制"
+    },
+    {
+      "value": "update",
+      "text": "编辑"
+    },
+    {
+      "value": "delete",
+      "text": "删除"
+    },
+    {
+      "value": "batch_print",
+      "text": "批量打印"
+    },
+    {
+      "value": "batch_update",
+      "text": "批量修改"
+    },
+    {
+      "value": "import",
+      "text": "导入"
+    },
+    {
+      "value": "export",
+      "text": "导出"
+    }
+  ],
+  "optAuthConfigPerm": {
+    "_widget_1518269931721": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1518269931737": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1520081179369": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1520080835224": {
+      "visible": true,
+      "editable": false
+    }
+  },
+  "printList": [
+    {
+      "id": "system",
+      "name": "系统打印"
+    }
+  ],
+  "canSearchAllFields": true,
+  "relationshipList": [],
+  "syncFields": {}
+}

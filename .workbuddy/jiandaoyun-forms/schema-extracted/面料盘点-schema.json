@@ -1,0 +1,31 @@
+{
+  "name": "面料盘点",
+  "fields": [
+    {
+      "label": "日期时间",
+      "type": "datetime",
+      "required": true
+    },
+    {
+      "label": "选择仓库",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "盘点编号",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "盘点总计",
+      "type": "number",
+      "required": false
+    },
+    {
+      "label": "盘点总金额",
+      "type": "number",
+      "required": false
+    }
+  ],
+  "count": 5
+}

@@ -1,0 +1,13 @@
+{
+  "name": "退货管理",
+  "fields": [
+    {
+      "label": "退货单位",
+      "required": true
+    },
+    {
+      "label": "单位类型",
+      "required": false
+    }
+  ]
+}

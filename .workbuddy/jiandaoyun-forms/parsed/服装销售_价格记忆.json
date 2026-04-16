@@ -1,0 +1,69 @@
+{
+  "form": "服装销售_价格记忆",
+  "formId": "5d609d68e2157f5e975d9892",
+  "fields": [
+    {
+      "label": "单位名称",
+      "type": "text",
+      "name": "_widget_1566612748249",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "款号",
+      "type": "text",
+      "name": "_widget_1566612748331",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "颜色",
+      "type": "text",
+      "name": "_widget_1566612748359",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "价格",
+      "type": "number",
+      "name": "_widget_1566612748374",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "_单位名称+款号+颜色",
+      "type": "text",
+      "name": "_widget_1566612748389",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "_聚合指标",
+      "type": "number",
+      "name": "_widget_1566612748414",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 6
+    }
+  ],
+  "hiddenFields": [],
+  "subforms": [],
+  "totalFields": 6
+}

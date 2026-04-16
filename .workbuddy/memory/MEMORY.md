@@ -1,0 +1,35 @@
+**工作背景**
+用户是 WorkBuddy 微信自动化系统的开发者，系统昵称"大爷"。该系统管理约 2000 个联系人（其中 300 个活跃），集成了 OCR 识别、UI 自动控制及自动回复功能。后台维护一套自动回复知识库系统，包含 `knowledge-sync`（拉取文档）与 `knowledge-build`（生成快照）的工作流。系统采用静默执行策略，成功时无通知，仅在任务失败时触发报警。
+
+**个人背景**
+用户偏好简洁的中文指令和直接的技术说明，要求逻辑分层清晰。在技术决策上极为严谨，习惯质疑假设，要求提供精确的技术论证及可行性挑战分析。用户善于发现逻辑漏洞并能提出精确的修正方案。在交互中，接受 AI 称呼其为"大爷"，并习惯使用直接数字坐标（如"350 改成 190"）来指导定位，偏好简短的确认式反馈，无需详细解释。
+
+**ERP 系统关键修复记录**
+- API 路径双斜杠：`VITE_API_URL=` 置空，request path 写 `/api/crud/xxx`
+- CrudPage props 格式：157 个页面需用 `<CrudPage config={config} />`，不能用 `title/storeName/fields` props
+- ContactNames.tsx 废弃字段已移除（groupChat 保留）
+- Prisma 中文字段不兼容：字段名用英文，`@@map("中文表名")`，前端通过 fieldMap 映射
+- genericRecord 双重嵌套：旧数据曾被错误保存为 `data: { data: {...} }`，normalizeItem 需自动解套
+- fieldMap 版本 normalizeItem：从 `item.data` 取字段（不是 `item[backKey]`），且编辑弹窗不重复 normalize
+- 下拉数据源配置：`selectOptions: { fieldKey: { apiTable: '表名', fieldKey: '字段' } }`，CrudPage 自动处理
+- 款号颜色/款号信息合并（2026-04-16）：基于 Colors.tsx 合并所有字段，Info.tsx 和 Stats.tsx 已删除
+
+**ERP 数据库新增表（2026-04-15）**
+- `basic_composition` (成分管理)：字段 `name` -> 前端映射 `成分名称`
+- `basic_safety_category` (安全技术类别管理)：字段 `name` -> 前端映射 `安全技术类别名称`
+- `部位管理`：字段 `name` -> 前端映射 `部位`（表名本身就是中文）
+- `exec_stds` (执行标准管理)：字段 `styleType`(款式类型) + `name`(执行标准名称)
+- 部署脚本：`_deploy_schema.py`（Prisma迁移）、`_deploy_frontend.py`（前端部署）
+
+**简道云表单复制进度（2026-04-13）**
+- 简道云「乔麦_26年夏」共63个表单 schema，全部完成字段对齐
+- 62个表单对应 TSX 页面已完成（1个是纯展示分隔线表单）
+- 关键：服装销售/销售订单/退货管理/面料订货/面料进货 等含子表（多行明细），现有 CrudPage 无法完整渲染子表数据
+- 简道云 API schema 存放目录：`.workbuddy/jiandaoyun-forms/api-schema/`
+- 已解析字段存放目录：`.workbuddy/jiandaoyun-forms/schema-extracted/`
+
+**简道云账号**
+- 登录地址：https://www.jiandaoyun.com/signin
+- 账号：15558918886
+- 密码：liwr1045
+- 应用：乔麦_26年夏

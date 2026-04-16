@@ -1,0 +1,21 @@
+{
+  "name": "系统使用说明",
+  "fields": [
+    {
+      "label": "",
+      "type": "separator",
+      "required": false
+    },
+    {
+      "label": "",
+      "type": "separator",
+      "required": false
+    },
+    {
+      "label": "",
+      "type": "separator",
+      "required": false
+    }
+  ],
+  "count": 3
+}

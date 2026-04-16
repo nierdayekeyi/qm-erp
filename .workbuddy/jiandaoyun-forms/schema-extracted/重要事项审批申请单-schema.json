@@ -1,0 +1,36 @@
+{
+  "name": "重要事项审批申请单",
+  "fields": [
+    {
+      "label": "标题",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "内容说明",
+      "type": "textarea",
+      "required": true
+    },
+    {
+      "label": "附件",
+      "type": "upload",
+      "required": false
+    },
+    {
+      "label": "审批结果",
+      "type": "separator",
+      "required": false
+    },
+    {
+      "label": "审批说明",
+      "type": "textarea",
+      "required": true
+    },
+    {
+      "label": "附件",
+      "type": "upload",
+      "required": false
+    }
+  ],
+  "count": 6
+}

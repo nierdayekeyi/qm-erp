@@ -1,0 +1,363 @@
+{
+  "_id": "69b9093270ed57cfc8a431fc",
+  "appId": "69b9093170ed57cfc8a431cf",
+  "entryId": "5a99facf25f67d269a1c0333",
+  "name": "月工资单",
+  "content": {
+    "items": [
+      {
+        "description": null,
+        "label": "姓名",
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "combo",
+          "widgetName": "_widget_1529560527993",
+          "async": {
+            "data": {
+              "field": "_widget_1520040029766",
+              "formId": "5a938d059430cb0dc10dea4f"
+            },
+            "url": "/_/admin/data/distinct"
+          },
+          "rely": null
+        }
+      },
+      {
+        "description": null,
+        "label": "工号",
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": true,
+          "type": "text",
+          "widgetName": "_widget_1529560527910",
+          "noRepeat": false,
+          "value": null,
+          "rely": {
+            "widgets": [
+              "_widget_1529560527993"
+            ],
+            "ref": {
+              "formId": "5a938d059430cb0dc10dea4f",
+              "field": "_widget_1520040029766"
+            },
+            "data": {
+              "formId": "5a938d059430cb0dc10dea4f",
+              "field": "_widget_1529560816491"
+            },
+            "filter": {
+              "cond": [
+                {
+                  "mode": "depend",
+                  "field": "_widget_1520040029766",
+                  "type": "text",
+                  "method": "eq",
+                  "depend": {
+                    "field": "_widget_1529560527993"
+                  },
+                  "entryId": "5a938d059430cb0dc10dea4f"
+                }
+              ],
+              "rel": "and"
+            }
+          }
+        }
+      },
+      {
+        "description": null,
+        "label": "辅助（组别）",
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": true,
+          "type": "text",
+          "widgetName": "_widget_1531964168242",
+          "noRepeat": false,
+          "value": null,
+          "rely": {
+            "data": {
+              "field": "_widget_1529030862936",
+              "formId": "5a938d059430cb0dc10dea4f"
+            },
+            "ref": {
+              "field": "_widget_1520040029766",
+              "formId": "5a938d059430cb0dc10dea4f"
+            },
+            "widgets": [
+              "_widget_1529560527993"
+            ],
+            "filter": {
+              "cond": [
+                {
+                  "mode": "depend",
+                  "field": "_widget_1520040029766",
+                  "type": "text",
+                  "method": "eq",
+                  "depend": {
+                    "field": "_widget_1529560527993"
+                  },
+                  "entryId": "5a938d059430cb0dc10dea4f"
+                }
+              ],
+              "rel": "and"
+            }
+          }
+        }
+      },
+      {
+        "description": null,
+        "label": "人数",
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": true,
+          "type": "text",
+          "widgetName": "_widget_1520040029851",
+          "noRepeat": false,
+          "rely": null
+        }
+      },
+      {
+        "description": null,
+        "label": "手机",
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": true,
+          "type": "text",
+          "widgetName": "_widget_1529560426512",
+          "regexType": "mobile",
+          "regex": "^((\\(\\d{2,3}\\))|(\\d{3}\\-))?1\\d{10}$",
+          "noRepeat": false,
+          "value": null,
+          "rely": {
+            "data": {
+              "field": "_widget_1531964300634",
+              "formId": "5a938d059430cb0dc10dea4f"
+            },
+            "ref": {
+              "field": "_widget_1520040029766",
+              "formId": "5a938d059430cb0dc10dea4f"
+            },
+            "widgets": [
+              "_widget_1529560527993"
+            ],
+            "filter": {
+              "cond": [
+                {
+                  "mode": "depend",
+                  "field": "_widget_1520040029766",
+                  "type": "text",
+                  "method": "eq",
+                  "depend": {
+                    "field": "_widget_1529560527993"
+                  },
+                  "entryId": "5a938d059430cb0dc10dea4f"
+                }
+              ],
+              "rel": "and"
+            }
+          }
+        }
+      },
+      {
+        "description": null,
+        "label": "宿舍编号",
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": true,
+          "type": "text",
+          "widgetName": "_widget_1529560426389",
+          "noRepeat": false,
+          "value": null,
+          "rely": {
+            "widgets": [
+              "_widget_1529560527993"
+            ],
+            "ref": {
+              "formId": "5a938d059430cb0dc10dea4f",
+              "field": "_widget_1520040029766"
+            },
+            "data": {
+              "formId": "5a938d059430cb0dc10dea4f",
+              "field": "_widget_1531964300494"
+            },
+            "filter": {
+              "cond": [
+                {
+                  "mode": "depend",
+                  "field": "_widget_1520040029766",
+                  "type": "text",
+                  "method": "eq",
+                  "depend": {
+                    "field": "_widget_1529560527993"
+                  },
+                  "entryId": "5a938d059430cb0dc10dea4f"
+                }
+              ],
+              "rel": "and"
+            }
+          }
+        }
+      },
+      {
+        "description": null,
+        "label": "本月工资",
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": true,
+          "type": "number",
+          "widgetName": "_widget_1520040656233"
+        }
+      }
+    ],
+    "type": "form",
+    "validators": [],
+    "submitRule": 1,
+    "layout": "normal",
+    "fieldShowRules": [],
+    "widget_submit_rules": {},
+    "field_layout": [
+      "_widget_1529560527993",
+      "_widget_1529560527910",
+      "_widget_1531964168242",
+      "_widget_1520040029851",
+      "_widget_1529560426512",
+      "_widget_1529560426389",
+      "_widget_1520040656233"
+    ],
+    "layout_fields": []
+  },
+  "attr": {
+    "isPublic": false,
+    "hasExtParams": false,
+    "extParams": [],
+    "hasCoop": true,
+    "hasFlow": false,
+    "hasCache": false,
+    "parent": "5a938cff95a7527951f07ea0",
+    "comment": {
+      "enable": true,
+      "channels": [
+        "site"
+      ]
+    },
+    "mobileLayout": {
+      "label": {
+        "layout": "vertical"
+      },
+      "description": {
+        "visible": true
+      }
+    },
+    "pcLayout": {
+      "label": {
+        "layout": "vertical"
+      },
+      "description": {
+        "visible": true
+      },
+      "input": {
+        "width": "normal"
+      }
+    },
+    "maxWidgetCount": 500,
+    "formEvents": [],
+    "flow": {
+      "verId": 0,
+      "designVer": [],
+      "versions": []
+    },
+    "isPublicData": false,
+    "publicOptAuth": {}
+  },
+  "is_system_form": false,
+  "dataPermOperations": [
+    {
+      "value": "read",
+      "text": "查看"
+    },
+    {
+      "value": "create",
+      "text": "添加"
+    },
+    {
+      "value": "copy",
+      "text": "复制"
+    },
+    {
+      "value": "update",
+      "text": "编辑"
+    },
+    {
+      "value": "delete",
+      "text": "删除"
+    },
+    {
+      "value": "batch_print",
+      "text": "批量打印"
+    },
+    {
+      "value": "batch_update",
+      "text": "批量修改"
+    },
+    {
+      "value": "import",
+      "text": "导入"
+    },
+    {
+      "value": "export",
+      "text": "导出"
+    }
+  ],
+  "optAuthConfigPerm": {
+    "_widget_1529560527993": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1529560527910": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1531964168242": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1520040029851": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1529560426512": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1529560426389": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1520040656233": {
+      "visible": true,
+      "editable": true
+    }
+  },
+  "printList": [
+    {
+      "id": "system",
+      "name": "系统打印"
+    }
+  ],
+  "canSearchAllFields": true,
+  "relationshipList": [],
+  "syncFields": {}
+}

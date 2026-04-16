@@ -1,0 +1,17 @@
+{
+  "name": "车间报废账本",
+  "fields": [
+    {
+      "label": "收货经手人当前用户",
+      "required": true
+    },
+    {
+      "label": "收货经手人",
+      "required": false
+    },
+    {
+      "label": "日期时间",
+      "required": true
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "msg-1776030490842-v31a0v",
+    "from": "batch-basic-forms",
+    "to": "team-lead",
+    "type": "message",
+    "content": "10个基础信息表单全部完成重写。所有文件位于 `C:\\Users\\Administrator\\Desktop\\erp\\app\\src\\pages\\forms\\`。\n\n| # | 文件 | 路由 | DB | 字段 | 特殊逻辑 |\n|---|------|------|----|------|----------|\n| 1 | ColorForm.tsx | /basic/color | colorDB | 颜色、色号 | 允许重复（无唯一约束） |\n| 2 | PartForm.tsx | /basic/part | partDB | 部位 | 唯一约束 |\n| 3 | CompositionForm.tsx | /basic/composition | compositionDB | 成分名称 | 唯一约束 |\n| 4 | StandardForm.tsx | /basic/standard | standardDB | 执行标准名称 | 唯一约束 |\n| 5 | SafetyCategoryForm.tsx | /basic/safety-category | safetyCategoryDB | 安全技术类别名称 | 唯一约束 |\n| 6 | StyleCategoryForm.tsx | /basic/style-category | styleCategoryDB | 款式类型 | 唯一约束 |\n| 7 | VersionNameForm.tsx | /pattern/version-name | patternDB | 版号类型(Select)、版号(唯一)、款式说明 | 13个combo选项，底部灰色分隔线文本 |\n| 8 | StyleUsageForm.tsx | /style/style-usage | 无DB | 纯展示 | 红色说明文字，无提交按钮 |\n| 9 | OutsourceProcessForm.tsx | /basic/outsource-process | outsourceProcessDB | 工艺名称(唯一)、供应商(text)、单价(number) | supplier用text input替代combo联动 |\n| 10 | FactoryForm.tsx | /basic/factory | factoryDB | 加工厂、加工厂编号 | 编号自动生成(JG+3位序号)，编辑时禁用 |\n\n全部采用 BrandMgmtForm 代码风格：shadcn/ui组件、简洁布局、唯一约束检查、正确的新建/编辑逻辑。",
+    "timestamp": "2026-04-12T21:48:10.842Z",
+    "read": true
+  },
+  {
+    "id": "msg-1776030504804-yb38jl",
+    "from": "batch-material-forms",
+    "to": "team-lead",
+    "type": "message",
+    "content": "已完成2个表单文件的重写：\n\n## 1. FabricForm.tsx (面料信息)\n- 路径: `C:\\Users\\Administrator\\Desktop\\erp\\app\\src\\pages\\forms\\FabricForm.tsx`\n- 路由: /material/fabric\n- 字段:\n  - 面料名称 (required)\n  - 面料供应商 (required)\n  - 门幅、单价、单位(米/公斤)\n  - 成分、克重\n  - 用途(多选checkbox)\n  - **颜色子表**: 颜色下拉 + 色号（可自动/手动）\n  - 唯一约束: 面料名称+供应商组合\n\n## 2. AuxiliaryForm.tsx (辅料信息)\n- 路径: `C:\\Users\\Administrator\\Desktop\\erp\\app\\src\\pages\\forms\\AuxiliaryForm.tsx`\n- 路由: /material/auxiliary\n- 字段:\n  - 辅料名称 (required)\n  - 辅料供应商 (required)\n  - 辅料样图(URL文本)\n  - 备注说明\n  - **辅料明细子表**: 颜色、尺码(10种固定值)、规格、单位、备注\n  - 唯一约束: 辅料名称+供应商组合\n\n两个表单均按简道云schema实现，使用shadcn/ui组件和可编辑表格实现子表单。",
+    "timestamp": "2026-04-12T21:48:24.804Z",
+    "read": true
+  },
+  {
+    "id": "msg-1776030540789-7vr2i6",
+    "from": "batch-more-forms-1",
+    "to": "team-lead",
+    "type": "message",
+    "content": "已完成以下4个表单文件的重写：\n\n## 1. ReceiverAccountForm.tsx（收款账号）\n路径：`C:\\Users\\Administrator\\Desktop\\erp\\app\\src\\pages\\forms\\ReceiverAccountForm.tsx`\n路由：`/finance/bank-account`\n字段：\n- 收/付款人（Select，7个选项：林其民/吴瑞瑞/吴其横/店刷卡/苟育航/郑万盖/金献盛）\n- 经手人（text input）\n- 银行或微信（Select，12个选项）\n- 卡号（text input）\n- 账号（自动计算 = 收付款人-银行-卡号，readonly）\n- 状态（Select）\n使用 bankAccountDB\n\n## 2. UnitForm.tsx（单位名称）\n路径：`C:\\Users\\Administrator\\Desktop\\erp\\app\\src\\pages\\forms\\UnitForm.tsx`\n路由：`/basic/unit`\n字段：\n- 产品类型（Select：面料/辅料/工艺）\n- 单位（Select：公斤/米/个/件/条/套/箱）\n- 唯一性检查：产品类型+单位组合不允许重复\n使用 unitDB\n\n## 3. GroupForm.tsx（组别管理）\n路径：`C:\\Users\\Administrator\\Desktop\\erp\\app\\src\\pages\\forms\\GroupForm.tsx`\n路由：`/employee/group`\n字段：\n- 工厂（text input，required）\n- 组别（text input，required，noRepeat）\n- 类别（Select：员工/其他）\n- 状态（Select：在职/离职）\n- 组长（text input，required）\n- 部门（Select：车间/后道/仓库/横机）\n- 工厂+类别（自动计算，readonly）\n- 工厂+部门+类别+状态（自动计算，readonly）\n使用 groupDB\n\n## 4. EmployeeForm.tsx（员工信息）\n路径：`C:\\Users\\Administrator\\Desktop\\erp\\app\\src\\pages\\forms\\EmployeeForm.tsx`\n路由：`/employee/info`\n字段：\n- 选择工厂（text input，required）\n- 员工编号（auto公式 YG+4位序号，readonly，新建时可点击刷新按钮重新生成）\n- 姓名（text，required）\n- 部门（Select：车间/后道/裁剪/仓库/综合办公室，required）\n- 类别（Select：员工/管理，required）\n- 身份证号码（text，required）\n- 照片（图片上传区域）\n- 状态（Select：在岗/离职，required）\n- 手机（text，required）\n- 宿舍类型（Select：厂内宿舍/厂外自租，required）\n- 宿舍编号（text）\n- 入职日期（datetime-local，required）\n- 仓库（text）\n使用 employeeDB\n\n## 类型更新\n同步更新了 types/index.ts 中的 Unit 和 Group 接口定义以匹配新字段。",
+    "timestamp": "2026-04-12T21:49:00.789Z",
+    "read": true
+  },
+  {
+    "id": "msg-1776030616880-hi4dhj",
+    "from": "delivery-ledger-form",
+    "to": "team-lead",
+    "type": "message",
+    "content": "发货账本 DeliveryLedgerForm 重写完成。\n\n**完成的文件：**\n\n1. **C:\\Users\\Administrator\\Desktop\\erp\\app\\src\\pages\\forms\\DeliveryLedgerForm.tsx** - 完全重写\n2. **C:\\Users\\Administrator\\Desktop\\erp\\app\\src\\App.tsx** - 添加新路由 `/workshop/delivery-ledger`\n\n**主要改动：**\n\n1. **主表字段**：\n   - 发货经手人 (text)\n   - 日期时间 (datetime-local, 默认当天)\n   - 发货编号 (readonly, 格式 FH00001, 自动生成)\n   - 发货编号重复时点击 (radiogroup)\n   - 发货工厂 (Select, 从加工厂管理)\n   - 床号 (默认\"第   床\")\n   - 是否启用多尺码发货 (是/否)\n   - 订单编号 (Select, 从销售订单)\n   - 客户名称/客户缩写/备注 (readonly, 从订单联动)\n\n2. **每日发货记录子表**：\n   - 组名 (Select, 从组别管理)\n   - 组长 (auto, 从组别联动)\n   - 款号 (Select, 从销售款号)\n   - 衣服颜色 (Select)\n   - 6个尺码列: 170/48, 175/50, 180/52, 185/54, 190/56, 195/58\n   - 工价 (auto, 从款号联动)\n   - 发货数量 (auto = SUM 6尺码)\n   - 总价 (auto = 发货数量 × 工价)\n\n3. **水洗标成分子表**：\n   - 部位 + 成分\n\n4. **底部汇总**：\n   - 数量合计 (auto = SUM子表发货数量)\n   - 金额合计 (auto = SUM子表总价)\n\n5. **路由**：\n   - 列表页: `/workshop/delivery-ledger`\n   - 表单页: `/workshop/delivery-ledger/form/:id`\n\n6. **其他**：\n   - 所有auto字段用 useMemo 计算\n   - 发货编号自动生成: 读取已有数据最大编号+1\n   - 联动字段旁加灰色提示 \"从XX联动\"\n\n代码已通过 lint 检查，无错误。",
+    "timestamp": "2026-04-12T21:50:16.880Z",
+    "read": true
+  }
+]

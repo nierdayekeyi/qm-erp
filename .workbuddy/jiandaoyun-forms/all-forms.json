@@ -1,0 +1,956 @@
+[
+  {
+    "group": "销售管理",
+    "name": "销售订单",
+    "id": "5af3c821119e46519245094b",
+    "type": "form"
+  },
+  {
+    "group": "销售管理",
+    "name": "服装销售",
+    "id": "5b15398ea59e56633de2eb82",
+    "type": "form"
+  },
+  {
+    "group": "销售管理",
+    "name": "退货管理",
+    "id": "5b15fef8a59e56633de60137",
+    "type": "form"
+  },
+  {
+    "group": "销售管理",
+    "name": "销售款号",
+    "id": "5b220139eed01519e1c14cad",
+    "type": "form"
+  },
+  {
+    "group": "销售管理",
+    "name": "服装销售_价格记忆",
+    "id": "5d609d68e2157f5e975d9892",
+    "type": "form"
+  },
+  {
+    "group": "销售管理",
+    "name": "品牌管理",
+    "id": "5b6ceff98f7df442fef829ff",
+    "type": "form"
+  },
+  {
+    "group": "销售管理",
+    "name": "最后发货时间",
+    "id": "64ba369ad765720008e8f976",
+    "type": "form"
+  },
+  {
+    "group": "平车生产-车间",
+    "name": "发货账本",
+    "id": "5a7dd630759ffb570ce1114b",
+    "type": "form"
+  },
+  {
+    "group": "平车生产-车间",
+    "name": "车间报废账本",
+    "id": "5d21a3746f0b2d591e441bc1",
+    "type": "form"
+  },
+  {
+    "group": "平车生产-车间",
+    "name": "车间发货任务报表",
+    "id": "5f89b326c08fac00065512d4",
+    "type": "dash"
+  },
+  {
+    "group": "平车生产-车间",
+    "name": "裁剪库存",
+    "id": "5f89b326c08fac00065512e3",
+    "type": "dash"
+  },
+  {
+    "group": "平车生产-车间",
+    "name": "发货报表",
+    "id": "5f89b326c08fac00065512f6",
+    "type": "dash"
+  },
+  {
+    "group": "平车生产-车间",
+    "name": "车间报废报表",
+    "id": "5f89b326c08fac00065512d5",
+    "type": "dash"
+  },
+  {
+    "group": "平车生产-车间",
+    "name": "车间库存汇总表",
+    "id": "5f89b326c08fac0006551307",
+    "type": "dash"
+  },
+  {
+    "group": "平车生产-车间",
+    "name": "车间库存明细表",
+    "id": "5f89b326c08fac0006551308",
+    "type": "dash"
+  },
+  {
+    "group": "平车生产-车间",
+    "name": "每日出勤人数",
+    "id": "5f89b326c08fac0006551310",
+    "type": "dash"
+  },
+  {
+    "group": "平车生产-后道",
+    "name": "收货账本",
+    "id": "5a833764759ffb570ce112d0",
+    "type": "form"
+  },
+  {
+    "group": "平车生产-后道",
+    "name": "后道报废返工账本",
+    "id": "5d21a8a66f0b2d591e441bc2",
+    "type": "form"
+  },
+  {
+    "group": "平车生产-后道",
+    "name": "车间收货任务报表",
+    "id": "5f89b326c08fac0006551328",
+    "type": "dash"
+  },
+  {
+    "group": "平车生产-后道",
+    "name": "收货报表",
+    "id": "5f89b326c08fac0006551329",
+    "type": "dash"
+  },
+  {
+    "group": "平车生产-后道",
+    "name": "后道报废报表",
+    "id": "5f89b326c08fac000655132a",
+    "type": "dash"
+  },
+  {
+    "group": "平车生产-后道",
+    "name": "后道返修报表",
+    "id": "5f89b326c08fac000655132b",
+    "type": "dash"
+  },
+  {
+    "group": "平车生产-后道",
+    "name": "后道库存",
+    "id": "5f89b326c08fac000655132c",
+    "type": "dash"
+  },
+  {
+    "group": "平车生产-后道",
+    "name": "收发货趋势图",
+    "id": "5f89b326c08fac000655132d",
+    "type": "dash"
+  },
+  {
+    "group": "平车生产-仓库",
+    "name": "成品入库",
+    "id": "5a7d5e18759ffb570ce1113f",
+    "type": "form"
+  },
+  {
+    "group": "平车生产-仓库",
+    "name": "成品报废/丢失/返工改码账本",
+    "id": "5d21af3d6f0b2d591e441bc3",
+    "type": "form"
+  },
+  {
+    "group": "平车生产-仓库",
+    "name": "成品测试账本",
+    "id": "5d21b26d6f0b2d591e441bc4",
+    "type": "form"
+  },
+  {
+    "group": "平车生产-仓库",
+    "name": "成品入库汇总表",
+    "id": "5f89b326c08fac000655133e",
+    "type": "dash"
+  },
+  {
+    "group": "平车生产-仓库",
+    "name": "成品报废/丢失/返工/改码汇总表",
+    "id": "5f89b326c08fac000655133f",
+    "type": "dash"
+  },
+  {
+    "group": "平车生产-仓库",
+    "name": "成品测试汇总表",
+    "id": "5f89b326c08fac0006551340",
+    "type": "dash"
+  },
+  {
+    "group": "平车生产-仓库",
+    "name": "成品库存（仓库库存）",
+    "id": "5f89b326c08fac0006551341",
+    "type": "dash"
+  },
+  {
+    "group": "平车生产-仓库",
+    "name": "后道收货任务报表",
+    "id": "5f89b326c08fac0006551342",
+    "type": "dash"
+  },
+  {
+    "group": "任务中心",
+    "name": "重要事项审批申请单",
+    "id": "5e1f6f15a7e4e3e9e82a8d7e",
+    "type": "form"
+  },
+  {
+    "group": "任务中心",
+    "name": "车间发货任务单",
+    "id": "5e1f7bb8a7e4e3e9e82a8d7f",
+    "type": "form"
+  },
+  {
+    "group": "任务中心",
+    "name": "车间收货任务单",
+    "id": "5e1f85f6a7e4e3e9e82a8d80",
+    "type": "form"
+  },
+  {
+    "group": "任务中心",
+    "name": "后道收货任务单",
+    "id": "5e1f8d48a7e4e3e9e82a8d81",
+    "type": "form"
+  },
+  {
+    "group": "任务中心",
+    "name": "每日工作任务单",
+    "id": "5e1f9346a7e4e3e9e82a8d82",
+    "type": "form"
+  },
+  {
+    "group": "基础信息",
+    "name": "往来单位",
+    "id": "5a72b5ab759ffb570ce1111e",
+    "type": "form"
+  },
+  {
+    "group": "基础信息",
+    "name": "往来单位汇总表",
+    "id": "5f89b326c08fac0006551344",
+    "type": "dash"
+  },
+  {
+    "group": "基础信息",
+    "name": "单位名称",
+    "id": "5bbf5f1e5f4e50a4c6d5e43f",
+    "type": "form"
+  },
+  {
+    "group": "基础信息",
+    "name": "颜色管理",
+    "id": "5a723e86759ffb570ce1111b",
+    "type": "form"
+  },
+  {
+    "group": "基础信息",
+    "name": "部位管理",
+    "id": "5a723f6c759ffb570ce1111c",
+    "type": "form"
+  },
+  {
+    "group": "基础信息",
+    "name": "加工厂管理",
+    "id": "5a7272ab759ffb570ce1111d",
+    "type": "form"
+  },
+  {
+    "group": "基础信息",
+    "name": "外发工艺管理",
+    "id": "5d34da116f0b2d591e441be2",
+    "type": "form"
+  },
+  {
+    "group": "基础信息",
+    "name": "成分管理",
+    "id": "5b10c70e00a58e9b2e47fba7",
+    "type": "form"
+  },
+  {
+    "group": "基础信息",
+    "name": "执行标准管理",
+    "id": "5b10c7a200a58e9b2e47fba8",
+    "type": "form"
+  },
+  {
+    "group": "基础信息",
+    "name": "安全技术类别管理",
+    "id": "5b10c82600a58e9b2e47fba9",
+    "type": "form"
+  },
+  {
+    "group": "样板管理",
+    "name": "版号名称",
+    "id": "5bb8e5375f4e50a4c6d5e43a",
+    "type": "form"
+  },
+  {
+    "group": "样板管理",
+    "name": "版号汇总",
+    "id": "5f89b326c08fac0006551356",
+    "type": "dash"
+  },
+  {
+    "group": "款式信息",
+    "name": "款式类型",
+    "id": "5a7259c6759ffb570ce11117",
+    "type": "form"
+  },
+  {
+    "group": "款式信息",
+    "name": "款号颜色",
+    "id": "5a725b11759ffb570ce11118",
+    "type": "form"
+  },
+  {
+    "group": "款式信息",
+    "name": "款号信息",
+    "id": "5a725c4c759ffb570ce11119",
+    "type": "form"
+  },
+  {
+    "group": "款式信息",
+    "name": "款号统计",
+    "id": "5f89b326c08fac0006551358",
+    "type": "dash"
+  },
+  {
+    "group": "款式信息",
+    "name": "类型统计",
+    "id": "5f89b326c08fac0006551359",
+    "type": "dash"
+  },
+  {
+    "group": "款式信息",
+    "name": "款式使用说明",
+    "id": "5f89b326c08fac000655135a",
+    "type": "dash"
+  },
+  {
+    "group": "辅料仓库",
+    "name": "辅料信息",
+    "id": "5a7273e4759ffb570ce11120",
+    "type": "form"
+  },
+  {
+    "group": "辅料仓库",
+    "name": "辅料订货",
+    "id": "5a7274da759ffb570ce11121",
+    "type": "form"
+  },
+  {
+    "group": "辅料仓库",
+    "name": "辅料到货",
+    "id": "5a7275bf759ffb570ce11122",
+    "type": "form"
+  },
+  {
+    "group": "辅料仓库",
+    "name": "辅料清单",
+    "id": "5a72768d759ffb570ce11123",
+    "type": "form"
+  },
+  {
+    "group": "辅料仓库",
+    "name": "辅料订货报表",
+    "id": "5f89b326c08fac000655135d",
+    "type": "dash"
+  },
+  {
+    "group": "辅料仓库",
+    "name": "辅料进货汇总",
+    "id": "5f89b326c08fac000655135e",
+    "type": "dash"
+  },
+  {
+    "group": "辅料仓库",
+    "name": "辅料库存",
+    "id": "5f89b326c08fac000655135f",
+    "type": "dash"
+  },
+  {
+    "group": "面料仓库",
+    "name": "面料信息",
+    "id": "5a722a6e759ffb570ce11113",
+    "type": "form"
+  },
+  {
+    "group": "面料仓库",
+    "name": "面料订货",
+    "id": "5a722ba6759ffb570ce11114",
+    "type": "form"
+  },
+  {
+    "group": "面料仓库",
+    "name": "面料进货",
+    "id": "5a722c9a759ffb570ce11115",
+    "type": "form"
+  },
+  {
+    "group": "面料仓库",
+    "name": "面料调拨",
+    "id": "5a722d87759ffb570ce11116",
+    "type": "form"
+  },
+  {
+    "group": "面料仓库",
+    "name": "面料盘点",
+    "id": "5e695f1a5b6e338efb60e6a4",
+    "type": "form"
+  },
+  {
+    "group": "工艺管理",
+    "name": "工艺信息",
+    "id": "5a723174759ffb570ce11114",
+    "type": "form"
+  },
+  {
+    "group": "工艺管理",
+    "name": "工艺加工",
+    "id": "5a723278759ffb570ce11115",
+    "type": "form"
+  },
+  {
+    "group": "成衣管理",
+    "name": "成衣进货",
+    "id": "5a727846759ffb570ce11125",
+    "type": "form"
+  },
+  {
+    "group": "成衣管理",
+    "name": "成衣退货",
+    "id": "5a72793e759ffb570ce11126",
+    "type": "form"
+  },
+  {
+    "group": "成衣管理",
+    "name": "成衣进货报表",
+    "id": "5f89b326c08fac0006551362",
+    "type": "dash"
+  },
+  {
+    "group": "成衣管理",
+    "name": "成衣退货报表",
+    "id": "5f89b326c08fac0006551363",
+    "type": "dash"
+  },
+  {
+    "group": "成衣管理",
+    "name": "成衣进货报表-财务",
+    "id": "5f89b326c08fac0006551364",
+    "type": "dash"
+  },
+  {
+    "group": "裁剪管理",
+    "name": "生产计划",
+    "id": "5a724729759ffb570ce1111a",
+    "type": "form"
+  },
+  {
+    "group": "裁剪管理",
+    "name": "裁剪领料分配",
+    "id": "5b6cf66a8f7df442fef82a00",
+    "type": "form"
+  },
+  {
+    "group": "裁剪管理",
+    "name": "裁剪记录汇总",
+    "id": "5f89b326c08fac0006551366",
+    "type": "dash"
+  },
+  {
+    "group": "裁剪管理",
+    "name": "裁剪记录汇总_拷贝",
+    "id": "5f89b326c08fac0006551367",
+    "type": "dash"
+  },
+  {
+    "group": "员工管理",
+    "name": "员工信息",
+    "id": "5a723d1e759ffb570ce1111e",
+    "type": "form"
+  },
+  {
+    "group": "员工管理",
+    "name": "组别管理",
+    "id": "5a723e15759ffb570ce1111f",
+    "type": "form"
+  },
+  {
+    "group": "员工管理",
+    "name": "月工资单",
+    "id": "5a72408d759ffb570ce1111b",
+    "type": "form"
+  },
+  {
+    "group": "员工管理",
+    "name": "员工预支",
+    "id": "5b6ce82a8f7df442fef829fe",
+    "type": "form"
+  },
+  {
+    "group": "员工管理",
+    "name": "计件工资表",
+    "id": "5b6ce9168f7df442fef829ff",
+    "type": "form"
+  },
+  {
+    "group": "员工管理",
+    "name": "车工计件统计表",
+    "id": "5f89b326c08fac000655136c",
+    "type": "dash"
+  },
+  {
+    "group": "员工管理",
+    "name": "组别汇总表",
+    "id": "5f89b326c08fac000655136d",
+    "type": "dash"
+  },
+  {
+    "group": "财务管理",
+    "name": "收款账号",
+    "id": "5a7260b6759ffb570ce11122",
+    "type": "form"
+  },
+  {
+    "group": "财务管理",
+    "name": "费用账本",
+    "id": "5a7261a7759ffb570ce11123",
+    "type": "form"
+  },
+  {
+    "group": "财务管理",
+    "name": "报销单",
+    "id": "5a72627e759ffb570ce11124",
+    "type": "form"
+  },
+  {
+    "group": "财务管理",
+    "name": "员工薪资",
+    "id": "5a726356759ffb570ce11125",
+    "type": "form"
+  },
+  {
+    "group": "财务管理",
+    "name": "付款单",
+    "id": "5a726432759ffb570ce11126",
+    "type": "form"
+  },
+  {
+    "group": "财务管理",
+    "name": "付款申请单",
+    "id": "5a7264ff759ffb570ce11127",
+    "type": "form"
+  },
+  {
+    "group": "财务管理",
+    "name": "收款单",
+    "id": "5a7265c4759ffb570ce11128",
+    "type": "form"
+  },
+  {
+    "group": "财务管理",
+    "name": "调账单",
+    "id": "5a72668a759ffb570ce11129",
+    "type": "form"
+  },
+  {
+    "group": "财务管理",
+    "name": "拨款单",
+    "id": "5b10c63f00a58e9b2e47fba6",
+    "type": "form"
+  },
+  {
+    "group": "财务管理",
+    "name": "费用二级科目",
+    "id": "5d34d9fe6f0b2d591e441be1",
+    "type": "form"
+  },
+  {
+    "group": "仓库管理",
+    "name": "库存盘点",
+    "id": "5a726743759ffb570ce1112a",
+    "type": "form"
+  },
+  {
+    "group": "仓库管理",
+    "name": "上下限设置",
+    "id": "5a72680f759ffb570ce1112b",
+    "type": "form"
+  },
+  {
+    "group": "销售统计",
+    "name": "欠货汇总表",
+    "id": "5f89b326c08fac0006551376",
+    "type": "dash"
+  },
+  {
+    "group": "销售统计",
+    "name": "缺货报表",
+    "id": "5f89b326c08fac0006551377",
+    "type": "dash"
+  },
+  {
+    "group": "销售统计",
+    "name": "库存报表",
+    "id": "5f89b326c08fac0006551378",
+    "type": "dash"
+  },
+  {
+    "group": "销售统计",
+    "name": "现有库存",
+    "id": "5f89b326c08fac0006551379",
+    "type": "dash"
+  },
+  {
+    "group": "销售统计",
+    "name": "车间发货欠货",
+    "id": "5f89b326c08fac000655137a",
+    "type": "dash"
+  },
+  {
+    "group": "销售统计",
+    "name": "销售款号表",
+    "id": "5f89b326c08fac000655137b",
+    "type": "dash"
+  },
+  {
+    "group": "销售统计",
+    "name": "订货汇总表",
+    "id": "5f89b326c08fac000655137c",
+    "type": "dash"
+  },
+  {
+    "group": "销售统计",
+    "name": "订货明细表",
+    "id": "5f89b326c08fac000655137d",
+    "type": "dash"
+  },
+  {
+    "group": "销售统计",
+    "name": "销售汇总表",
+    "id": "5f89b326c08fac000655137e",
+    "type": "dash"
+  },
+  {
+    "group": "销售统计",
+    "name": "销售明细表",
+    "id": "5f89b326c08fac000655137f",
+    "type": "dash"
+  },
+  {
+    "group": "销售统计",
+    "name": "取消汇总表",
+    "id": "5f89b326c08fac0006551380",
+    "type": "dash"
+  },
+  {
+    "group": "销售统计",
+    "name": "退货明细表",
+    "id": "5f89b326c08fac0006551381",
+    "type": "dash"
+  },
+  {
+    "group": "销售统计",
+    "name": "退货汇总表",
+    "id": "5f89b326c08fac0006551382",
+    "type": "dash"
+  },
+  {
+    "group": "销售统计-财务",
+    "name": "订货汇总表-财务",
+    "id": "5f89b326c08fac0006551384",
+    "type": "dash"
+  },
+  {
+    "group": "销售统计-财务",
+    "name": "订货明细表-财务",
+    "id": "5f89b326c08fac0006551385",
+    "type": "dash"
+  },
+  {
+    "group": "销售统计-财务",
+    "name": "销售汇总表-财务",
+    "id": "5f89b326c08fac0006551386",
+    "type": "dash"
+  },
+  {
+    "group": "销售统计-财务",
+    "name": "销售明细表-财务",
+    "id": "5f89b326c08fac0006551387",
+    "type": "dash"
+  },
+  {
+    "group": "销售统计-财务",
+    "name": "退货明细表-财务",
+    "id": "5f89b326c08fac0006551388",
+    "type": "dash"
+  },
+  {
+    "group": "销售统计-财务",
+    "name": "退货汇总表-财务",
+    "id": "5f89b326c08fac0006551389",
+    "type": "dash"
+  },
+  {
+    "group": "销售统计-财务",
+    "name": "服装销售-对账单",
+    "id": "5f89b326c08fac000655138a",
+    "type": "dash"
+  },
+  {
+    "group": "财务统计",
+    "name": "客户应收款报表",
+    "id": "5f89b326c08fac000655138c",
+    "type": "dash"
+  },
+  {
+    "group": "财务统计",
+    "name": "付款申请单报表",
+    "id": "5f89b326c08fac000655138d",
+    "type": "dash"
+  },
+  {
+    "group": "财务统计",
+    "name": "供应商应付报表",
+    "id": "5f89b326c08fac000655138e",
+    "type": "dash"
+  },
+  {
+    "group": "财务统计",
+    "name": "成衣进货应付报表",
+    "id": "5f89b326c08fac000655138f",
+    "type": "dash"
+  },
+  {
+    "group": "财务统计",
+    "name": "报销单统计",
+    "id": "5f89b326c08fac0006551390",
+    "type": "dash"
+  },
+  {
+    "group": "财务统计",
+    "name": "付款单统计",
+    "id": "5f89b326c08fac0006551391",
+    "type": "dash"
+  },
+  {
+    "group": "财务统计",
+    "name": "收款单统计",
+    "id": "5f89b326c08fac0006551392",
+    "type": "dash"
+  },
+  {
+    "group": "财务统计",
+    "name": "调账单统计",
+    "id": "5f89b326c08fac0006551393",
+    "type": "dash"
+  },
+  {
+    "group": "财务统计",
+    "name": "拨款单统计",
+    "id": "5f89b326c08fac0006551394",
+    "type": "dash"
+  },
+  {
+    "group": "财务统计",
+    "name": "裁剪记录汇总-财务",
+    "id": "5f89b326c08fac0006551395",
+    "type": "dash"
+  },
+  {
+    "group": "原料统计",
+    "name": "供应商列表",
+    "id": "5f89b326c08fac0006551397",
+    "type": "dash"
+  },
+  {
+    "group": "原料统计",
+    "name": "面料清单",
+    "id": "5f89b326c08fac0006551398",
+    "type": "dash"
+  },
+  {
+    "group": "原料统计",
+    "name": "面料库存",
+    "id": "5f89b326c08fac0006551399",
+    "type": "dash"
+  },
+  {
+    "group": "原料统计",
+    "name": "面料订货报表",
+    "id": "5f89b326c08fac000655139a",
+    "type": "dash"
+  },
+  {
+    "group": "原料统计",
+    "name": "面料进货汇总",
+    "id": "5f89b326c08fac000655139b",
+    "type": "dash"
+  },
+  {
+    "group": "原料统计",
+    "name": "面料出库",
+    "id": "5f89b326c08fac000655139c",
+    "type": "dash"
+  },
+  {
+    "group": "原料统计",
+    "name": "面料入库",
+    "id": "5f89b326c08fac000655139d",
+    "type": "dash"
+  },
+  {
+    "group": "原料统计",
+    "name": "面料盘点汇总",
+    "id": "5f89b326c08fac000655139e",
+    "type": "dash"
+  },
+  {
+    "group": "原料统计",
+    "name": "面料使用汇总",
+    "id": "5f89b326c08fac000655139f",
+    "type": "dash"
+  },
+  {
+    "group": "原料统计-财务",
+    "name": "面料清单-财务",
+    "id": "5f89b326c08fac00065513a1",
+    "type": "dash"
+  },
+  {
+    "group": "原料统计-财务",
+    "name": "面料库存-财务",
+    "id": "5f89b326c08fac00065513a2",
+    "type": "dash"
+  },
+  {
+    "group": "原料统计-财务",
+    "name": "面料订货报表-财务",
+    "id": "5f89b326c08fac00065513a3",
+    "type": "dash"
+  },
+  {
+    "group": "原料统计-财务",
+    "name": "面料进货汇总-财务",
+    "id": "5f89b326c08fac00065513a4",
+    "type": "dash"
+  },
+  {
+    "group": "原料统计-财务",
+    "name": "面料盘点汇总-财务",
+    "id": "5f89b326c08fac00065513a5",
+    "type": "dash"
+  },
+  {
+    "group": "原料统计-财务",
+    "name": "面料使用汇总-财务",
+    "id": "5f89b326c08fac00065513a6",
+    "type": "dash"
+  },
+  {
+    "group": "原料统计-财务",
+    "name": "辅料清单-财务",
+    "id": "5f89b326c08fac00065513a7",
+    "type": "dash"
+  },
+  {
+    "group": "原料统计-财务",
+    "name": "辅料库存-财务",
+    "id": "5f89b326c08fac00065513a8",
+    "type": "dash"
+  },
+  {
+    "group": "原料统计-财务",
+    "name": "辅料订货报表-财务",
+    "id": "5f89b326c08fac00065513a9",
+    "type": "dash"
+  },
+  {
+    "group": "原料统计-财务",
+    "name": "辅料进货汇总-财务",
+    "id": "5f89b326c08fac00065513aa",
+    "type": "dash"
+  },
+  {
+    "group": "原料统计-财务",
+    "name": "辅料盘点汇总-财务",
+    "id": "5f89b326c08fac00065513ab",
+    "type": "dash"
+  },
+  {
+    "group": "原料统计-财务",
+    "name": "辅料使用汇总-财务",
+    "id": "5f89b326c08fac00065513ac",
+    "type": "dash"
+  },
+  {
+    "group": "经营报表",
+    "name": "生产分析",
+    "id": "5f89b326c08fac00065513ae",
+    "type": "dash"
+  },
+  {
+    "group": "经营报表",
+    "name": "定销趋势图",
+    "id": "5f89b326c08fac00065513af",
+    "type": "dash"
+  },
+  {
+    "group": "经营报表",
+    "name": "业绩分析",
+    "id": "5f89b326c08fac00065513b0",
+    "type": "dash"
+  },
+  {
+    "group": "经营报表",
+    "name": "营收分析",
+    "id": "5f89b326c08fac00065513b1",
+    "type": "dash"
+  },
+  {
+    "group": "统计汇总",
+    "name": "进货总库存",
+    "id": "5f89b326c08fac00065513b3",
+    "type": "dash"
+  },
+  {
+    "group": "统计汇总",
+    "name": "裁剪总库存",
+    "id": "5f89b326c08fac00065513b4",
+    "type": "dash"
+  },
+  {
+    "group": "供应商面料管理",
+    "name": "面料订货",
+    "id": "5b15cb39a59e56633de2f2c1",
+    "type": "form"
+  },
+  {
+    "group": "供应商面料管理",
+    "name": "面料到货",
+    "id": "5b15d0afa59e56633de30b05",
+    "type": "form"
+  },
+  {
+    "group": "供应商面料管理",
+    "name": "面料订货汇总",
+    "id": "5f89b326c08fac00065513b6",
+    "type": "dash"
+  },
+  {
+    "group": "供应商面料管理",
+    "name": "面料到货汇总",
+    "id": "5f89b326c08fac00065513b7",
+    "type": "dash"
+  },
+  {
+    "group": "供应商面料管理",
+    "name": "面料欠货汇总表",
+    "id": "5f89b326c08fac00065513b8",
+    "type": "dash"
+  }
+]

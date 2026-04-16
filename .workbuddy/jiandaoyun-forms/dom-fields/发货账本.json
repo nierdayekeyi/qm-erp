@@ -1,0 +1,50 @@
+[
+  {
+    "text": "​推荐字段",
+    "class": "x-button x-button-css-var size-small style-negative has-icon fx-ai-field-suggest"
+  },
+  {
+    "text": "​字段回收站",
+    "class": "fx-field-recycle"
+  },
+  {
+    "text": "发货经手人当前用户",
+    "class": "fx-field-layout x-grid-col-12 fx-design-field field"
+  },
+  {
+    "text": "发货经手人当前用户",
+    "class": "field-layout-content"
+  },
+  {
+    "text": "发货经手人",
+    "class": "field-label"
+  },
+  {
+    "text": "发货经手人",
+    "class": "field-name"
+  },
+  {
+    "text": "当前用户",
+    "class": "field-component"
+  },
+  {
+    "text": "*日期时间",
+    "class": "fx-field-layout x-grid-col-12 fx-design-field field"
+  },
+  {
+    "text": "*日期时间",
+    "class": "field-layout-content"
+  },
+  {
+    "text": "*日期时间",
+    "class": "field-label"
+  },
+  {
+    "text": "*",
+    "class": "field-required"
+  },
+  {
+    "text": "日期时间",
+    "class": "field-name"
+  }
+]

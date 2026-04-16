@@ -1,0 +1,42 @@
+[
+  {
+    "text": "​推荐字段",
+    "class": "x-button x-button-css-var size-small style-negative has-icon fx-ai-field-suggest"
+  },
+  {
+    "text": "​字段回收站",
+    "class": "fx-field-recycle"
+  },
+  {
+    "text": "_成衣供应商",
+    "class": "fx-field-layout x-grid-col-12 fx-design-field field"
+  },
+  {
+    "text": "_成衣供应商",
+    "class": "field-layout-content"
+  },
+  {
+    "text": "_成衣供应商",
+    "class": "field-label"
+  },
+  {
+    "text": "_成衣供应商",
+    "class": "field-name"
+  },
+  {
+    "text": "_款号状态",
+    "class": "fx-field-layout x-grid-col-12 fx-design-field field"
+  },
+  {
+    "text": "_款号状态",
+    "class": "field-layout-content"
+  },
+  {
+    "text": "_款号状态",
+    "class": "field-label"
+  },
+  {
+    "text": "_款号状态",
+    "class": "field-name"
+  }
+]

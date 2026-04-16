@@ -1,0 +1,36 @@
+{
+  "name": "车间发货任务单",
+  "fields": [
+    {
+      "label": "选择工厂",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "任务编号",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "任务开始时间",
+      "type": "datetime",
+      "required": true
+    },
+    {
+      "label": "要求完成时间",
+      "type": "datetime",
+      "required": true
+    },
+    {
+      "label": "任务要求",
+      "type": "textarea",
+      "required": true
+    },
+    {
+      "label": "任务单是否完成",
+      "type": "radiogroup",
+      "required": true
+    }
+  ],
+  "count": 6
+}

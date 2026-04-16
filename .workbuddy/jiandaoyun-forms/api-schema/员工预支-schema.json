@@ -1,0 +1,242 @@
+{
+  "_id": "69b9093270ed57cfc8a431f5",
+  "appId": "69b9093170ed57cfc8a431cf",
+  "entryId": "5a938d1b6a66be4a677a27ab",
+  "name": "员工预支",
+  "content": {
+    "items": [
+      {
+        "description": null,
+        "label": "员工预支",
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": true,
+          "type": "subform",
+          "widgetName": "_widget_1520040156373",
+          "subform_create": true,
+          "subform_edit": true,
+          "subform_delete": true,
+          "items": [
+            {
+              "label": "姓名",
+              "widget": {
+                "visible": true,
+                "enable": true,
+                "allowBlank": true,
+                "type": "combo",
+                "widgetName": "_widget_1520040156403",
+                "async": {
+                  "url": "/_/data/distinct",
+                  "data": {
+                    "field": "_widget_1520040029766",
+                    "formId": "5a938d059430cb0dc10dea4f"
+                  }
+                },
+                "rely": null
+              }
+            },
+            {
+              "label": "工号",
+              "widget": {
+                "visible": true,
+                "enable": true,
+                "allowBlank": true,
+                "type": "text",
+                "widgetName": "_widget_1520040156384",
+                "regex": null,
+                "scan": false,
+                "value": null,
+                "rely": {
+                  "data": {
+                    "field": "_widget_1529560816491",
+                    "formId": "5a938d059430cb0dc10dea4f"
+                  },
+                  "ref": {
+                    "field": "_widget_1520040029766",
+                    "formId": "5a938d059430cb0dc10dea4f"
+                  },
+                  "widgets": [
+                    "_widget_1520040156373._widget_1520040156403"
+                  ],
+                  "filter": {
+                    "cond": [
+                      {
+                        "mode": "depend",
+                        "field": "_widget_1520040029766",
+                        "type": "text",
+                        "method": "eq",
+                        "depend": {
+                          "subform": "_widget_1520040156373",
+                          "subField": "_widget_1520040156403"
+                        },
+                        "entryId": "5a938d059430cb0dc10dea4f"
+                      }
+                    ],
+                    "rel": "and"
+                  }
+                }
+              }
+            },
+            {
+              "label": "应付金额",
+              "widget": {
+                "visible": true,
+                "enable": true,
+                "allowBlank": true,
+                "type": "text",
+                "widgetName": "_widget_1520040156497",
+                "regex": null,
+                "scan": false
+              }
+            },
+            {
+              "label": "累计金额",
+              "widget": {
+                "visible": true,
+                "enable": true,
+                "allowBlank": true,
+                "type": "text",
+                "widgetName": "_widget_1520040156422",
+                "regex": null,
+                "scan": false
+              }
+            },
+            {
+              "label": "剩余金额",
+              "widget": {
+                "visible": true,
+                "enable": true,
+                "allowBlank": true,
+                "type": "text",
+                "widgetName": "_widget_1520040156460",
+                "regex": null,
+                "scan": false
+              }
+            },
+            {
+              "label": "本次金额",
+              "widget": {
+                "visible": true,
+                "enable": true,
+                "allowBlank": true,
+                "type": "text",
+                "widgetName": "_widget_1520040156441",
+                "regex": null,
+                "scan": false
+              }
+            }
+          ],
+          "subform_insert": false
+        }
+      }
+    ],
+    "type": "form",
+    "validators": [],
+    "submitRule": 1,
+    "layout": "normal",
+    "widget_submit_rules": {},
+    "field_layout": [
+      "_widget_1520040156373"
+    ],
+    "layout_fields": []
+  },
+  "attr": {
+    "isPublic": false,
+    "hasExtParams": false,
+    "extParams": [],
+    "hasCoop": true,
+    "hasFlow": false,
+    "hasCache": false,
+    "parent": "5a938cff95a7527951f07ea0",
+    "comment": {
+      "enable": true,
+      "channels": [
+        "site"
+      ]
+    },
+    "mobileLayout": {
+      "label": {
+        "layout": "vertical"
+      },
+      "description": {
+        "visible": true
+      }
+    },
+    "pcLayout": {
+      "label": {
+        "layout": "vertical"
+      },
+      "description": {
+        "visible": true
+      },
+      "input": {
+        "width": "normal"
+      }
+    },
+    "maxWidgetCount": 500,
+    "formEvents": [],
+    "flow": {
+      "verId": 0,
+      "designVer": [],
+      "versions": []
+    },
+    "isPublicData": false,
+    "publicOptAuth": {}
+  },
+  "is_system_form": false,
+  "dataPermOperations": [
+    {
+      "value": "read",
+      "text": "查看"
+    },
+    {
+      "value": "create",
+      "text": "添加"
+    },
+    {
+      "value": "copy",
+      "text": "复制"
+    },
+    {
+      "value": "update",
+      "text": "编辑"
+    },
+    {
+      "value": "delete",
+      "text": "删除"
+    },
+    {
+      "value": "batch_print",
+      "text": "批量打印"
+    },
+    {
+      "value": "batch_update",
+      "text": "批量修改"
+    },
+    {
+      "value": "import",
+      "text": "导入"
+    },
+    {
+      "value": "export",
+      "text": "导出"
+    }
+  ],
+  "optAuthConfigPerm": {
+    "_widget_1520040156373": {
+      "visible": true,
+      "editable": true
+    }
+  },
+  "printList": [
+    {
+      "id": "system",
+      "name": "系统打印"
+    }
+  ],
+  "canSearchAllFields": true,
+  "relationshipList": [],
+  "syncFields": {}
+}

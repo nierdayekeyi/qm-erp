@@ -1,0 +1,11 @@
+{
+  "name": "拨款单-schema",
+  "fields": [],
+  "raw_key": [
+    "_id",
+    "appId",
+    "entryId",
+    "name",
+    "content"
+  ]
+}

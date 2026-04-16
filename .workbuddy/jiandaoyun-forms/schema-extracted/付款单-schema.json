@@ -1,0 +1,56 @@
+{
+  "name": "付款单",
+  "fields": [
+    {
+      "label": "日期时间",
+      "type": "datetime",
+      "required": true
+    },
+    {
+      "label": "生产工厂",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "单位类型",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "收款单位",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "事由",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "我方付款账号",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "对方收款账号",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "待付款总额（元）",
+      "type": "number",
+      "required": false
+    },
+    {
+      "label": "付款金额（元）",
+      "type": "number",
+      "required": true
+    },
+    {
+      "label": "备注",
+      "type": "text",
+      "required": false
+    }
+  ],
+  "count": 10
+}

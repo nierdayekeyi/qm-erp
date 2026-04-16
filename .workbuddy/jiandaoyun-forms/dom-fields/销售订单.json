@@ -1,0 +1,42 @@
+[
+  {
+    "text": "​推荐字段",
+    "class": "x-button x-button-css-var size-small style-negative has-icon fx-ai-field-suggest"
+  },
+  {
+    "text": "​字段回收站",
+    "class": "fx-field-recycle"
+  },
+  {
+    "text": "_单位类型",
+    "class": "fx-field-layout x-grid-col-6 fx-design-field field"
+  },
+  {
+    "text": "_单位类型",
+    "class": "field-layout-content"
+  },
+  {
+    "text": "_单位类型",
+    "class": "field-label"
+  },
+  {
+    "text": "_单位类型",
+    "class": "field-name"
+  },
+  {
+    "text": "_聚合指标",
+    "class": "fx-field-layout x-grid-col-6 fx-design-field field"
+  },
+  {
+    "text": "_聚合指标",
+    "class": "field-layout-content"
+  },
+  {
+    "text": "_聚合指标",
+    "class": "field-label"
+  },
+  {
+    "text": "_聚合指标",
+    "class": "field-name"
+  }
+]

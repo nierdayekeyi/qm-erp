@@ -1,0 +1,11 @@
+{
+  "name": "销售款号-schema",
+  "fields": [],
+  "raw_key": [
+    "_id",
+    "appId",
+    "entryId",
+    "name",
+    "content"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "款号颜色-schema",
+  "fields": [],
+  "raw_key": [
+    "_id",
+    "appId",
+    "entryId",
+    "name",
+    "content"
+  ]
+}

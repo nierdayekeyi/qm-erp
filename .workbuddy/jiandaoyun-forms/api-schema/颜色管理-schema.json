@@ -1,0 +1,153 @@
+{
+  "_id": "69b9093270ed57cfc8a431f2",
+  "appId": "69b9093170ed57cfc8a431cf",
+  "entryId": "5a938c3dbacba0795759ccbc",
+  "name": "颜色管理",
+  "content": {
+    "items": [
+      {
+        "description": null,
+        "label": "颜色",
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "text",
+          "widgetName": "_widget_1519655074658",
+          "noRepeat": false
+        }
+      },
+      {
+        "description": null,
+        "label": "色号",
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "text",
+          "widgetName": "_widget_1541749258465",
+          "noRepeat": false,
+          "value": null,
+          "rely": null
+        }
+      }
+    ],
+    "type": "form",
+    "validators": [],
+    "submitRule": 3,
+    "layout": "normal",
+    "widget_submit_rules": {},
+    "field_layout": [
+      "_widget_1519655074658",
+      "_widget_1541749258465"
+    ],
+    "layout_fields": []
+  },
+  "attr": {
+    "showFields": [
+      "_widget_1519655074658",
+      "_widget_1541749258465"
+    ],
+    "isPublic": false,
+    "hasExtParams": false,
+    "extParams": [],
+    "hasCoop": true,
+    "hasFlow": false,
+    "hasCache": false,
+    "parent": "5a7ebb26b427ef2852c7988e",
+    "comment": {
+      "enable": true,
+      "channels": [
+        "site"
+      ]
+    },
+    "mobileLayout": {
+      "label": {
+        "layout": "vertical"
+      },
+      "description": {
+        "visible": true
+      }
+    },
+    "pcLayout": {
+      "label": {
+        "layout": "vertical"
+      },
+      "description": {
+        "visible": true
+      },
+      "input": {
+        "width": "normal"
+      }
+    },
+    "formEvents": [],
+    "maxWidgetCount": 500,
+    "flow": {
+      "verId": 0,
+      "designVer": [],
+      "versions": []
+    },
+    "isPublicData": false,
+    "publicOptAuth": {}
+  },
+  "is_system_form": false,
+  "dataPermOperations": [
+    {
+      "value": "read",
+      "text": "查看"
+    },
+    {
+      "value": "create",
+      "text": "添加"
+    },
+    {
+      "value": "copy",
+      "text": "复制"
+    },
+    {
+      "value": "update",
+      "text": "编辑"
+    },
+    {
+      "value": "delete",
+      "text": "删除"
+    },
+    {
+      "value": "batch_print",
+      "text": "批量打印"
+    },
+    {
+      "value": "batch_update",
+      "text": "批量修改"
+    },
+    {
+      "value": "import",
+      "text": "导入"
+    },
+    {
+      "value": "export",
+      "text": "导出"
+    }
+  ],
+  "optAuthConfigPerm": {
+    "_widget_1519655074658": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1541749258465": {
+      "visible": true,
+      "editable": true
+    }
+  },
+  "printList": [
+    {
+      "id": "system",
+      "name": "系统打印"
+    }
+  ],
+  "canSearchAllFields": true,
+  "relationshipList": [],
+  "syncFields": {}
+}

@@ -1,0 +1,214 @@
+{
+  "_id": "69b9093270ed57cfc8a431f0",
+  "appId": "69b9093170ed57cfc8a431cf",
+  "entryId": "5a7ef5e9b421f56a1f62ee6d",
+  "name": "单位名称",
+  "content": {
+    "items": [
+      {
+        "description": null,
+        "label": "产品类型",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "combo",
+          "widgetName": "_widget_1518269931721",
+          "colorEnable": false,
+          "items": [
+            {
+              "text": "面料",
+              "value": "面料"
+            },
+            {
+              "text": "辅料",
+              "value": "辅料"
+            },
+            {
+              "text": "工艺",
+              "value": "工艺"
+            }
+          ]
+        }
+      },
+      {
+        "description": null,
+        "label": "单位",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "combo",
+          "widgetName": "_widget_1518269931737",
+          "colorEnable": false,
+          "noRepeat": false,
+          "items": [
+            {
+              "value": "公斤",
+              "text": "公斤"
+            },
+            {
+              "value": "米",
+              "text": "米"
+            },
+            {
+              "value": "个",
+              "text": "个"
+            },
+            {
+              "value": "件",
+              "text": "件"
+            },
+            {
+              "value": "条",
+              "text": "条"
+            },
+            {
+              "value": "套",
+              "text": "套"
+            },
+            {
+              "value": "箱",
+              "text": "箱",
+              "color": "#C643E0"
+            }
+          ],
+          "rely": null
+        }
+      }
+    ],
+    "type": "form",
+    "validators": [],
+    "submitRule": 1,
+    "widget_submit_rules": {},
+    "fieldShowRules": [],
+    "subformFieldShowRules": {},
+    "layout": "normal",
+    "field_layout": [
+      "_widget_1518269931721",
+      "_widget_1518269931737"
+    ],
+    "layout_fields": []
+  },
+  "attr": {
+    "isPublic": false,
+    "queryFields": [
+      "_widget_1518269931721",
+      "_widget_1518269931737"
+    ],
+    "filterFields": [
+      "_widget_1518269931721",
+      "_widget_1518269931737"
+    ],
+    "hasExtParams": false,
+    "extParams": [],
+    "hasCoop": true,
+    "hasFlow": false,
+    "hasCache": false,
+    "parent": "5a7ebb26b427ef2852c7988e",
+    "comment": {
+      "enable": true,
+      "channels": [
+        "site"
+      ]
+    },
+    "mobileLayout": {
+      "label": {
+        "layout": "vertical"
+      },
+      "description": {
+        "visible": true
+      }
+    },
+    "pcLayout": {
+      "label": {
+        "layout": "vertical"
+      },
+      "description": {
+        "visible": true
+      },
+      "input": {
+        "width": "normal"
+      }
+    },
+    "formEvents": [],
+    "submit_btn": {},
+    "draft_btn": {},
+    "maxWidgetCount": 500,
+    "flow": {
+      "verId": 0,
+      "designVer": [],
+      "versions": []
+    },
+    "isPublicData": false,
+    "publicOptAuth": {
+      "_widget_1518269931721": 3,
+      "_widget_1518269931737": 3,
+      "creator": 1,
+      "createTime": 1,
+      "updateTime": 1
+    }
+  },
+  "is_system_form": false,
+  "dataPermOperations": [
+    {
+      "value": "read",
+      "text": "查看"
+    },
+    {
+      "value": "create",
+      "text": "添加"
+    },
+    {
+      "value": "copy",
+      "text": "复制"
+    },
+    {
+      "value": "update",
+      "text": "编辑"
+    },
+    {
+      "value": "delete",
+      "text": "删除"
+    },
+    {
+      "value": "batch_print",
+      "text": "批量打印"
+    },
+    {
+      "value": "batch_update",
+      "text": "批量修改"
+    },
+    {
+      "value": "import",
+      "text": "导入"
+    },
+    {
+      "value": "export",
+      "text": "导出"
+    }
+  ],
+  "optAuthConfigPerm": {
+    "_widget_1518269931721": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1518269931737": {
+      "visible": true,
+      "editable": true
+    }
+  },
+  "printList": [
+    {
+      "id": "system",
+      "name": "系统打印"
+    }
+  ],
+  "canSearchAllFields": true,
+  "relationshipList": [],
+  "syncFields": {}
+}

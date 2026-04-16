@@ -1,0 +1,71 @@
+{
+  "name": "员工信息",
+  "fields": [
+    {
+      "label": "选择工厂",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "员工编号",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "员工编号重复点击",
+      "type": "radiogroup",
+      "required": false
+    },
+    {
+      "label": "姓名",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "部门",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "类别",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "身份证号码",
+      "type": "number",
+      "required": true
+    },
+    {
+      "label": "状态",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "手机",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "宿舍类型",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "宿舍编号",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "入职日期",
+      "type": "datetime",
+      "required": true
+    },
+    {
+      "label": "仓库",
+      "type": "text",
+      "required": false
+    }
+  ],
+  "count": 13
+}

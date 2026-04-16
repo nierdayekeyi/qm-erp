@@ -1,0 +1,11 @@
+{
+  "name": "后道报废返工账本-schema",
+  "fields": [],
+  "raw_key": [
+    "_id",
+    "appId",
+    "entryId",
+    "name",
+    "content"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "name": "退货管理",
+  "fields": [
+    {
+      "label": "退货单位",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "退单编号",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "品牌",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "按钮",
+      "type": "radiogroup",
+      "required": false
+    },
+    {
+      "label": "城市",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "门店",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "联系方式",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "退货日期",
+      "type": "datetime",
+      "required": true
+    },
+    {
+      "label": "收货工厂",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "退货原因",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "附加说明",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "内部说明",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "跟单组",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "数量合计",
+      "type": "number",
+      "required": false
+    },
+    {
+      "label": "金额合计",
+      "type": "number",
+      "required": false
+    },
+    {
+      "label": "制单人",
+      "type": "text",
+      "required": false
+    }
+  ],
+  "count": 16
+}

@@ -1,0 +1,36 @@
+{
+  "name": "后道报废返工账本",
+  "fields": [
+    {
+      "label": "日期时间",
+      "type": "datetime",
+      "required": true
+    },
+    {
+      "label": "选择处理方式",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "报废工厂",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "说明原因",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "数量合计",
+      "type": "number",
+      "required": false
+    },
+    {
+      "label": "金额合计",
+      "type": "number",
+      "required": false
+    }
+  ],
+  "count": 6
+}

@@ -1,0 +1,130 @@
+{
+  "form": "车间报废账本",
+  "formId": "5d21a3746f0b2d591e441bc1",
+  "fields": [
+    {
+      "label": "收货经手人",
+      "type": "user",
+      "name": "_widget_1528119552295",
+      "visible": true,
+      "required": true,
+      "alias": "",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "日期时间",
+      "type": "datetime",
+      "name": "_widget_1520244584780",
+      "visible": true,
+      "required": true,
+      "alias": "insertdate",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "发货编号",
+      "type": "combo",
+      "name": "_widget_1545899800030",
+      "visible": true,
+      "required": true,
+      "alias": "fahuobianhao",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "报废工厂",
+      "type": "text",
+      "name": "_widget_1565091715916",
+      "visible": true,
+      "required": true,
+      "alias": "warehouse",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "车间报废记录",
+      "type": "subform",
+      "name": "_widget_1519988620106",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "报废原因",
+      "type": "text",
+      "name": "_widget_1562669224002",
+      "visible": true,
+      "required": true,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "是否收货完成",
+      "type": "radiogroup",
+      "name": "_widget_1545964762534",
+      "visible": true,
+      "required": true,
+      "alias": "",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "数量合计",
+      "type": "number",
+      "name": "_widget_1534917076438",
+      "visible": true,
+      "required": false,
+      "alias": "shuliangheji_sum",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "金额合计",
+      "type": "number",
+      "name": "_widget_1530664512515",
+      "visible": true,
+      "required": false,
+      "alias": "jinerheji_sum",
+      "description": "",
+      "lineWidth": 6
+    }
+  ],
+  "hiddenFields": [
+    {
+      "label": "_未完成",
+      "type": "number",
+      "name": "_widget_1550632508481",
+      "visible": false,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "_订单状态",
+      "type": "number",
+      "name": "_widget_1550632187660",
+      "visible": false,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "_编号",
+      "type": "number",
+      "name": "_widget_1564903575230",
+      "visible": false,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 6
+    }
+  ],
+  "subforms": [],
+  "totalFields": 12
+}

@@ -1,0 +1,168 @@
+{
+  "_id": "69b9093270ed57cfc8a4322c",
+  "appId": "69b9093170ed57cfc8a431cf",
+  "entryId": "5b6d500a24208742e24c4350",
+  "name": "系统使用说明",
+  "content": {
+    "items": [
+      {
+        "description": null,
+        "label": "",
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": true,
+          "type": "separator",
+          "widgetName": "_widget_1533876305936",
+          "lineStyle": "none",
+          "value": "<p style=\"text-align:left;\"><span style=\"font-size:20px; color:rgb(217, 83, 79);\"><b>模块功能说明：</b></span><br></p><p style=\"text-align:left;\"><span style=\"font-size:16px;\">1、&nbsp; 基础信息</span><span style=\"font-size:16px;\"><span style=\"font-size:16px;\">（行政办公室）</span><span style=\"font-size:16px;\">：负责系统的基本信息建立。</span></span><br><span style=\"font-size:16px;\">2、&nbsp; 样板管理（技术科）：负责版号的建立和对应。</span><br><span style=\"font-size:16px;\">3、&nbsp; 款式信息（技术科）：负责款式款式信息的建立和对应。</span><br><span style=\"font-size:16px;\">4、&nbsp; 面料仓库（行政办公室、裁剪房）</span><span style=\"font-size:16px;\">：负责面料相关的所有信息输入。</span><br><span style=\"font-size:16px;\">5、&nbsp; </span><span style=\"font-size:16px;\"><span style=\"font-size:16px;\">辅料</span><span style=\"font-size:16px;\">仓库（行政办公室、裁剪房）</span></span><span style=\"font-size:16px;\">：</span><span style=\"font-size:16px;\"><span style=\"font-size:16px;\">辅料</span></span><span style=\"font-size:16px;\">负责相关的所有信息输入。</span></p><p style=\"text-align:left;\"><span style=\"font-size:16px;\">6、&nbsp; 裁剪管理（裁剪房）</span><span style=\"font-size:16px;\"><span style=\"font-size:16px;\"></span><span style=\"font-size:16px;\">：</span><span style=\"font-size:16px;\">负责</span></span><span style=\"font-size:16px;\"><span style=\"font-size:16px;\">裁剪</span><span style=\"font-size:16px;\">相关的所有信息输入。</span></span><br><span style=\"font-size:16px;\">7、&nbsp; 生产管理（车间收发货）</span><span style=\"font-size:16px;\">：</span><span style=\"font-size:16px;\">负责</span><span style=\"font-size:16px;\">生产</span><span style=\"font-size:16px;\">相关的所有信息输入。</span></p><p style=\"text-align:left;\"><span style=\"font-size:16px;\">8、&nbsp; 品控管理（品管部）</span><span style=\"font-size:16px;\">：</span><span style=\"font-size:16px;\">负责</span><span style=\"font-size:16px;\">品控</span><span style=\"font-size:16px;\">相关的所有信息输入。</span></p><p style=\"text-align:left;\"><span style=\"font-size:16px;\">9、&nbsp; 销售管理（销售部）</span><span style=\"font-size:16px;\">：</span><span style=\"font-size:16px;\">负责</span><span style=\"font-size:16px;\">销售</span><span style=\"font-size:16px;\">相关的所有信息输入。</span></p><p style=\"text-align:left;\"><span style=\"font-size:16px;\">10、成衣管理（采购部）</span><span style=\"font-size:16px;\">：</span><span style=\"font-size:16px;\">负责</span><span style=\"font-size:16px;\">成衣采购退货</span><span style=\"font-size:16px;\">相关的所有信息输入。</span></p><p style=\"text-align:left;\"><span style=\"font-size:16px;\">11、员工管理（行政办公室）</span><span style=\"font-size:16px;\">：</span><span style=\"font-size:16px;\">负责</span><span style=\"font-size:16px;\">员工</span><span style=\"font-size:16px;\">相关的所有信息输入。</span></p><p style=\"text-align:left;\"><span style=\"font-size:16px;\">12、仓库管理（仓库）</span><span style=\"font-size:16px;\">：</span><span style=\"font-size:16px;\">负责衣物</span><span style=\"font-size:16px;\">仓库</span><span style=\"font-size:16px;\">相关的所有信息输入。</span></p><p style=\"text-align:left;\"><span style=\"font-size:16px;\">13、财务管理（</span><span style=\"font-size:16px;\">行政办公室）</span><span style=\"font-size:16px;\">：</span><span style=\"font-size:16px;\">负责财务相关的所有信息输入。</span></p><p style=\"text-align:left;\"><span style=\"font-size:16px;\"><br></span></p><p style=\"text-align:left;\"><span style=\"font-size:16px;\"></span></p><p><span style=\"font-size:16px;\">毛衣生产计划编号&nbsp; 厂家编号+批次+款号+颜色编号</span></p><div><br></div><div>库存计入：套口收回就记录到库存</div><p><br></p>"
+        }
+      },
+      {
+        "description": null,
+        "label": "",
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": true,
+          "type": "separator",
+          "widgetName": "_widget_1563092526146",
+          "lineStyle": "thin",
+          "value": "<p><span style=\"font-size:16px;\">﻿</span><span style=\"font-size:16px;\">﻿</span><span style=\"color:rgb(217, 83, 79); font-size:18px; font-weight:700;\">平车生产-车间</span><span style=\"color:rgb(217, 83, 79); font-size:18px; font-weight:bold;\">使用说明</span></p><div><span style=\"color:rgb(217, 83, 79); font-size:18px; font-weight:700;\">一.发货账本<br></span><div><span style=\"font-size:14px;\">﻿1.发货账本每次发货时，一个组只能发一包货（一个尺码）</span></div><div>2.发货账本中<span style=\"color:rgb(23, 140, 223); font-size:16px;\">订单编号</span>是指当有客户定做时，跟单员输入顾客订单，负责发货人选择客户订单的订单编号，以及交货时间。</div></div><div><span style=\"font-weight:bold; color:rgb(217, 83, 79); font-size:16px;\">二.车间报废账本</span></div><div><span style=\"font-size:14px;\">1.当车间车工手上有货缺少片子等不能做出来，发货人、综合办公室确认此款不再补片，则车工手上的货由综合办公室进行报废处<span style=\"font-size:14px;\">理</span></span><span style=\"font-weight:bold; font-size:14px;\">。</span></div><div><span style=\"font-size:14px;\">2.提交报废处理的货参考报废数量，当报废数量与参考数量一致时，是否完成收货按钮选择</span><span style=\"color:rgb(23, 140, 223); font-size:16px;\">是</span>，不一样时，此按钮选择<span style=\"font-size:16px; color:rgb(23, 140, 223);\">否。</span></div><p></p>"
+        }
+      },
+      {
+        "description": null,
+        "label": "",
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": true,
+          "type": "separator",
+          "widgetName": "_widget_1563092526239",
+          "lineStyle": "thin",
+          "value": "<p><span style=\"font-size:16px;\">﻿</span><span style=\"font-size:16px;\">﻿</span><span style=\"color:rgb(217, 83, 79); font-size:18px; font-weight:700;\">平车生产-后道</span><span style=\"color:rgb(217, 83, 79); font-size:18px; font-weight:bold;\">使用说明</span></p><div><span style=\"color:rgb(217, 83, 79); font-size:18px; font-weight:700;\">一.收货账本<br></span><div><span style=\"font-size:14px;\">依照发货编号进行收货，当收货数量与参考数量一致时，</span>是否完成收货按钮选择<span style=\"color:rgb(23, 140, 223); font-size:16px;\">是</span>，不一样<span style=\"font-size:14px;\">时</span>，此按钮选择<span style=\"font-size:16px; color:rgb(23, 140, 223);\">否。</span></div></div><div><span style=\"font-weight:bold; color:rgb(217, 83, 79); font-size:16px;\">二.后道报废返工账本</span></div><div><span style=\"font-size:14px;\">1.后道加工中发现衣服有问题，由管理鉴定衣服是什么问题，</span></div><p></p>"
+        }
+      }
+    ],
+    "type": "form",
+    "validators": [],
+    "submitRule": 1,
+    "layout": "normal",
+    "widget_submit_rules": {},
+    "field_layout": [
+      "_widget_1533876305936",
+      "_widget_1563092526146",
+      "_widget_1563092526239"
+    ],
+    "layout_fields": []
+  },
+  "attr": {
+    "isPublic": false,
+    "hasExtParams": false,
+    "extParams": [],
+    "hasCoop": true,
+    "hasFlow": false,
+    "hasCache": false,
+    "parent": "1",
+    "comment": {
+      "enable": true,
+      "channels": [
+        "site"
+      ]
+    },
+    "mobileLayout": {
+      "label": {
+        "layout": "vertical"
+      },
+      "description": {
+        "visible": true
+      }
+    },
+    "pcLayout": {
+      "label": {
+        "layout": "vertical"
+      },
+      "description": {
+        "visible": true
+      },
+      "input": {
+        "width": "normal"
+      }
+    },
+    "maxWidgetCount": 500,
+    "formEvents": [],
+    "flow": {
+      "verId": 0,
+      "designVer": [],
+      "versions": []
+    },
+    "isPublicData": false,
+    "publicOptAuth": {}
+  },
+  "is_system_form": false,
+  "dataPermOperations": [
+    {
+      "value": "read",
+      "text": "查看"
+    },
+    {
+      "value": "create",
+      "text": "添加"
+    },
+    {
+      "value": "copy",
+      "text": "复制"
+    },
+    {
+      "value": "update",
+      "text": "编辑"
+    },
+    {
+      "value": "delete",
+      "text": "删除"
+    },
+    {
+      "value": "batch_print",
+      "text": "批量打印"
+    },
+    {
+      "value": "batch_update",
+      "text": "批量修改"
+    },
+    {
+      "value": "import",
+      "text": "导入"
+    },
+    {
+      "value": "export",
+      "text": "导出"
+    }
+  ],
+  "optAuthConfigPerm": {
+    "_widget_1533876305936": {
+      "visible": true,
+      "editable": false
+    },
+    "_widget_1563092526146": {
+      "visible": true,
+      "editable": false
+    },
+    "_widget_1563092526239": {
+      "visible": true,
+      "editable": false
+    }
+  },
+  "printList": [
+    {
+      "id": "system",
+      "name": "系统打印"
+    }
+  ],
+  "canSearchAllFields": true,
+  "relationshipList": [],
+  "syncFields": {}
+}

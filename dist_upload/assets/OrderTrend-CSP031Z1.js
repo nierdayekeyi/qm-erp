@@ -1,0 +1,1 @@
+import{j as t}from"./index-B7OPMV8B.js";import{C as r}from"./ChartPage-BPP5AZJ6.js";import"./vendor-react-CZYYmKVy.js";import"./vendor-libs-CVjcNBCY.js";import"./db-BpcRXjUt.js";function p(){return t.jsx(r,{title:"定销趋势图"})}export{p as default};

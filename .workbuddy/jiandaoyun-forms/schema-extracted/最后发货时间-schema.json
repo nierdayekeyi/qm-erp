@@ -1,0 +1,36 @@
+{
+  "name": "最后发货时间",
+  "fields": [
+    {
+      "label": "客户名称",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "补单时间",
+      "type": "datetime",
+      "required": false
+    },
+    {
+      "label": "城市",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "结账时间",
+      "type": "datetime",
+      "required": false
+    },
+    {
+      "label": "已结账",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "未结账",
+      "type": "text",
+      "required": false
+    }
+  ],
+  "count": 6
+}

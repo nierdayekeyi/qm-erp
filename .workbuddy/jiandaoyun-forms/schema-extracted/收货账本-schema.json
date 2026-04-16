@@ -1,0 +1,46 @@
+{
+  "name": "收货账本",
+  "fields": [
+    {
+      "label": "日期时间",
+      "type": "datetime",
+      "required": true
+    },
+    {
+      "label": "发货编号（扫码）",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "发货编号（手动）",
+      "type": "combo",
+      "required": false
+    },
+    {
+      "label": "收货工厂",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "发货编号",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "是否收货完成",
+      "type": "radiogroup",
+      "required": true
+    },
+    {
+      "label": "数量合计",
+      "type": "number",
+      "required": false
+    },
+    {
+      "label": "金额合计",
+      "type": "number",
+      "required": false
+    }
+  ],
+  "count": 8
+}

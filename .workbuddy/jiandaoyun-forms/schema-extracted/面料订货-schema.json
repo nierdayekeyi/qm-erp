@@ -1,0 +1,41 @@
+{
+  "name": "面料订货",
+  "fields": [
+    {
+      "label": "日期时间",
+      "type": "datetime",
+      "required": true
+    },
+    {
+      "label": "供应商名称",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "选择仓库",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "定料编号",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "备注",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "数量合计",
+      "type": "number",
+      "required": false
+    },
+    {
+      "label": "金额合计",
+      "type": "number",
+      "required": false
+    }
+  ],
+  "count": 7
+}

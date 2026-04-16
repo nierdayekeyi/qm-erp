@@ -1,0 +1,57 @@
+import CrudPage, { CrudConfig } from '@/components/CrudPage';
+
+const config: CrudConfig = {
+  title: '报销单',
+  tableName: 'fin_reimburse',
+  columns: [
+    { key: 'reimburseNo', label: '报销单号', sortable: false },
+    { key: 'applyDate', label: '申请日期', sortable: false },
+    { key: 'applicant', label: '申请人', sortable: false },
+    { key: 'category', label: '报销类别', sortable: false },
+    { key: 'amount', label: '报销金额', sortable: false },
+    { key: 'description', label: '报销说明', sortable: false },
+    { key: 'status', label: '状态', sortable: false },
+    { key: 'approver', label: '审批人', sortable: false },
+    { key: 'approveDate', label: '审批日期', sortable: false },
+    { key: 'payDate', label: '付款日期', sortable: false },
+    { key: 'remark', label: '备注', sortable: false },
+  ],
+  formFields: [
+    { key: 'reimburseNo', label: '报销单号',
+    required: true,
+    },
+    { key: 'applyDate', label: '申请日期',
+    type: 'date',
+    },
+    { key: 'applicant', label: '申请人',
+    required: true,
+    },
+    { key: 'category', label: '报销类别',
+    },
+    { key: 'amount', label: '报销金额',
+    type: 'money',
+    },
+    { key: 'description', label: '报销说明',
+    type: 'textarea',
+    },
+    { key: 'status', label: '状态',
+    type: 'select',
+    },
+    { key: 'approver', label: '审批人',
+    },
+    { key: 'approveDate', label: '审批日期',
+    type: 'date',
+    },
+    { key: 'payDate', label: '付款日期',
+    type: 'date',
+    },
+    { key: 'remark', label: '备注',
+    type: 'textarea',
+    },
+  ],
+  defaultSortKey: "applyDate",
+};
+
+export default function Page() {
+  return <CrudPage config={config} />;
+}

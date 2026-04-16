@@ -1,0 +1,1 @@
+import{j as r}from"./index-B7OPMV8B.js";import{A as t,S as o}from"./AggregatePage-DTPYcK14.js";import"./vendor-react-CZYYmKVy.js";import"./vendor-libs-CVjcNBCY.js";import"./db-BpcRXjUt.js";function s(){return r.jsx(t,{config:o.缺货报表})}export{s as default};

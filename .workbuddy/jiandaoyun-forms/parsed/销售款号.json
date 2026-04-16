@@ -1,0 +1,140 @@
+{
+  "form": "销售款号",
+  "formId": "5b220139eed01519e1c14cad",
+  "fields": [
+    {
+      "label": "成衣供应商",
+      "type": "combo",
+      "name": "_widget_1545376465607",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "对应款号",
+      "type": "combo",
+      "name": "_widget_1545376696605",
+      "visible": true,
+      "required": true,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "生产款号",
+      "type": "combo",
+      "name": "_widget_1528955193804",
+      "visible": true,
+      "required": true,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "价格",
+      "type": "number",
+      "name": "_widget_1691116947788",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "产品分类",
+      "type": "radiogroup",
+      "name": "_widget_1702455377365",
+      "visible": true,
+      "required": true,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "销售信息",
+      "type": "subform",
+      "name": "_widget_1528955193849",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "款式类型",
+      "type": "text",
+      "name": "_widget_1567136721965",
+      "visible": true,
+      "required": true,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "季节",
+      "type": "text",
+      "name": "_widget_1600667203713",
+      "visible": true,
+      "required": true,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    }
+  ],
+  "hiddenFields": [
+    {
+      "label": "_成衣供应商",
+      "type": "text",
+      "name": "_widget_1545376465591",
+      "visible": false,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "_款号状态",
+      "type": "number",
+      "name": "_widget_1532055720575",
+      "visible": false,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "_款号去重",
+      "type": "number",
+      "name": "_widget_1532055720561",
+      "visible": false,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "_款号+通用检测",
+      "type": "text",
+      "name": "_widget_1531985004615",
+      "visible": false,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "_平均价",
+      "type": "number",
+      "name": "_widget_1564969757368",
+      "visible": false,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    }
+  ],
+  "subforms": [],
+  "totalFields": 13
+}

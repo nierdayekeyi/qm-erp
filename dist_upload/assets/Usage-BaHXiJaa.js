@@ -1,0 +1,1 @@
+import{j as t}from"./index-B7OPMV8B.js";import{C as o}from"./CrudPage-spw4ssXH.js";import"./vendor-react-CZYYmKVy.js";import"./vendor-libs-CVjcNBCY.js";import"./dialog-J3B7MZGs.js";const r={title:"系统使用说明",tableName:"系统使用说明",columns:[],formFields:[]};function n(){return t.jsx(o,{config:r})}export{n as default};

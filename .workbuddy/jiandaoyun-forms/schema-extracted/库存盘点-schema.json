@@ -1,0 +1,21 @@
+{
+  "name": "库存盘点",
+  "fields": [
+    {
+      "label": "款号",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "备注",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "合计",
+      "type": "number",
+      "required": false
+    }
+  ],
+  "count": 3
+}

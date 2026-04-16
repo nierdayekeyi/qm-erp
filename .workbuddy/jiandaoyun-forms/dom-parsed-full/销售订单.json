@@ -1,0 +1,13 @@
+{
+  "name": "销售订单",
+  "fields": [
+    {
+      "label": "单位类型",
+      "required": false
+    },
+    {
+      "label": "聚合指标",
+      "required": false
+    }
+  ]
+}

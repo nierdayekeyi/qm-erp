@@ -1,0 +1,106 @@
+{
+  "name": "套口收货记录",
+  "fields": [
+    {
+      "label": "横机生产计划编号",
+      "type": "combo",
+      "required": false
+    },
+    {
+      "label": "套口发货编号",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "套口收货编号",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "105/48",
+      "type": "number",
+      "required": false
+    },
+    {
+      "label": "发货日期",
+      "type": "datetime",
+      "required": false
+    },
+    {
+      "label": "110/50",
+      "type": "number",
+      "required": false
+    },
+    {
+      "label": "交货日期",
+      "type": "datetime",
+      "required": true
+    },
+    {
+      "label": "115/52",
+      "type": "number",
+      "required": false
+    },
+    {
+      "label": "加工厂家",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "120/54",
+      "type": "number",
+      "required": false
+    },
+    {
+      "label": "货号（款号）",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "125/56",
+      "type": "number",
+      "required": false
+    },
+    {
+      "label": "衣服颜色",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "130/58",
+      "type": "number",
+      "required": false
+    },
+    {
+      "label": "135/60",
+      "type": "number",
+      "required": false
+    },
+    {
+      "label": "数量合计",
+      "type": "number",
+      "required": false
+    },
+    {
+      "label": "工价",
+      "type": "number",
+      "required": true
+    },
+    {
+      "label": "金额合计",
+      "type": "number",
+      "required": false
+    },
+    {
+      "label": "其他约定",
+      "type": "textarea",
+      "required": false
+    },
+    {
+      "label": "是否完成",
+      "type": "radiogroup",
+      "required": true
+    }
+  ],
+  "count": 20
+}

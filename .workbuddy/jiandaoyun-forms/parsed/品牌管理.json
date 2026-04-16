@@ -1,0 +1,29 @@
+{
+  "form": "品牌管理",
+  "formId": "5b6ceff98f7df442fef829ff",
+  "fields": [
+    {
+      "label": "品牌代码",
+      "type": "text",
+      "name": "_widget_1702454914687",
+      "visible": true,
+      "required": true,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "品牌",
+      "type": "text",
+      "name": "_widget_1519655074658",
+      "visible": true,
+      "required": true,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    }
+  ],
+  "hiddenFields": [],
+  "subforms": [],
+  "totalFields": 2
+}

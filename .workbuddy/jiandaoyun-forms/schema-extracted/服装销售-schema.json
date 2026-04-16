@@ -1,0 +1,111 @@
+{
+  "name": "服装销售",
+  "fields": [
+    {
+      "label": "完成判断",
+      "type": "number",
+      "required": false
+    },
+    {
+      "label": "订单编号",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "销售单编号",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "购买单位",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "销售编号",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "联系方式",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "销售日期",
+      "type": "datetime",
+      "required": true
+    },
+    {
+      "label": "品牌",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "销售工厂",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "物流方式",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "附加说明",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "门店",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "内部说明",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "跟单组",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "城市",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "收款金额",
+      "type": "number",
+      "required": false
+    },
+    {
+      "label": "累计金额",
+      "type": "number",
+      "required": false
+    },
+    {
+      "label": "数量合计",
+      "type": "number",
+      "required": false
+    },
+    {
+      "label": "金额合计",
+      "type": "number",
+      "required": false
+    },
+    {
+      "label": "利润合计",
+      "type": "number",
+      "required": false
+    },
+    {
+      "label": "制单人",
+      "type": "text",
+      "required": false
+    }
+  ],
+  "count": 21
+}

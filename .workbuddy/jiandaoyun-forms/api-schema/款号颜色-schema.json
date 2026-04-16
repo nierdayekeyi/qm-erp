@@ -1,0 +1,501 @@
+{
+  "_id": "69b9093270ed57cfc8a43210",
+  "appId": "69b9093170ed57cfc8a431cf",
+  "entryId": "5b1de62a68b6b56f0425878e",
+  "name": "款号颜色",
+  "content": {
+    "items": [
+      {
+        "description": null,
+        "label": "_成衣供应商",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": false,
+          "enable": true,
+          "allowBlank": true,
+          "type": "text",
+          "widgetName": "_widget_1545376186323",
+          "value": "成衣供应商"
+        }
+      },
+      {
+        "description": null,
+        "label": "_款号状态",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": false,
+          "enable": true,
+          "allowBlank": true,
+          "type": "number",
+          "widgetName": "_widget_1528791105649",
+          "displayMode": "number",
+          "value": 1
+        }
+      },
+      {
+        "description": null,
+        "label": "成衣供应商",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "combo",
+          "widgetName": "_widget_1545376186272",
+          "colorEnable": false,
+          "async": {
+            "data": {
+              "field": "_widget_1518269700114",
+              "formId": "5a7ebaec7a0222283c2c5eb6"
+            }
+          },
+          "rely": {
+            "widgets": [
+              "_widget_1545376186323"
+            ],
+            "ref": {
+              "formId": "5a7ebaec7a0222283c2c5eb6",
+              "field": "_widget_1528117185067"
+            },
+            "data": {
+              "formId": "5a7ebaec7a0222283c2c5eb6",
+              "field": "_widget_1518269700114"
+            },
+            "filter": {
+              "cond": [
+                {
+                  "mode": "depend",
+                  "field": "_widget_1528117185067",
+                  "type": "text",
+                  "method": "eq",
+                  "depend": {
+                    "field": "_widget_1545376186323"
+                  },
+                  "entryId": "5a7ebaec7a0222283c2c5eb6"
+                }
+              ],
+              "rel": "and"
+            }
+          }
+        }
+      },
+      {
+        "description": null,
+        "label": "产品分类",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "combo",
+          "widgetName": "_widget_1541137984125",
+          "colorEnable": false,
+          "items": [
+            {
+              "text": "平车",
+              "value": "平车"
+            },
+            {
+              "text": "毛衣",
+              "value": "毛衣"
+            }
+          ]
+        }
+      },
+      {
+        "description": null,
+        "label": "年份-季节",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "text",
+          "widgetName": "_widget_1642247028027",
+          "value": "26年-春夏"
+        }
+      },
+      {
+        "description": null,
+        "label": "季节",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "combo",
+          "widgetName": "_widget_1600666887297",
+          "colorEnable": false,
+          "items": [
+            {
+              "text": "春",
+              "value": "春",
+              "selected": false
+            },
+            {
+              "text": "夏",
+              "value": "夏",
+              "selected": true
+            },
+            {
+              "text": "秋",
+              "value": "秋",
+              "selected": false
+            },
+            {
+              "text": "冬",
+              "value": "冬",
+              "selected": false
+            }
+          ]
+        }
+      },
+      {
+        "description": null,
+        "label": "款式类型",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "combo",
+          "widgetName": "_widget_1566539801743",
+          "colorEnable": false,
+          "async": {
+            "data": {
+              "field": "_widget_1518186548523",
+              "formId": "5a7daebaa9c1bd571280d1ed"
+            }
+          },
+          "rely": null
+        }
+      },
+      {
+        "description": null,
+        "label": "款号",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "text",
+          "widgetName": "_widget_1528444555273",
+          "repeatRemind": "此项内容已存在，不允许重复提交",
+          "noRepeat": true
+        }
+      },
+      {
+        "description": "",
+        "label": "成本",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "number",
+          "widgetName": "_widget_1736039129942",
+          "displayMode": "number",
+          "precision": null,
+          "thousandsSeparator": false,
+          "maxNumber": null,
+          "minNumber": null
+        }
+      },
+      {
+        "description": "<p><span style=\"color:rgb(92, 184, 92);\">请在最后一行添加-通用</span></p>",
+        "label": "款号详情",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "subform",
+          "widgetName": "_widget_1528444555287",
+          "subform_create": true,
+          "subform_insert": false,
+          "subform_edit": true,
+          "subform_delete": true,
+          "pc_sticky_column": {
+            "enable": false,
+            "limit": 1
+          },
+          "mobile_sticky_column": {
+            "enable": false,
+            "limit": 1
+          },
+          "mobile_view_style": "vertical",
+          "items": [
+            {
+              "label": "款号颜色",
+              "labelHidden": false,
+              "widget": {
+                "visible": true,
+                "enable": true,
+                "type": "combo",
+                "widgetName": "_widget_1528444555318",
+                "colorEnable": false,
+                "async": {
+                  "data": {
+                    "field": "_widget_1519655074658",
+                    "formId": "5a938c3dbacba0795759ccbc"
+                  }
+                },
+                "rely": null
+              }
+            },
+            {
+              "label": "_通用检测",
+              "labelHidden": false,
+              "hint": "",
+              "widget": {
+                "visible": false,
+                "enable": true,
+                "type": "text",
+                "widgetName": "_widget_1528686807728",
+                "regex": null,
+                "scan": false,
+                "value": null,
+                "rely": {
+                  "widgets": [
+                    "_widget_1528444555287._widget_1528444555318"
+                  ],
+                  "formula": {
+                    "type": "formula",
+                    "text": "公式",
+                    "formula": "IF($_widget_1528444555287._widget_1528444555318#==\"通用\",\"通用\",\"普通\")"
+                  }
+                }
+              }
+            },
+            {
+              "label": "_聚合指标",
+              "labelHidden": false,
+              "widget": {
+                "visible": false,
+                "enable": true,
+                "type": "number",
+                "widgetName": "_widget_1528765000923",
+                "displayMode": "number",
+                "value": 1
+              }
+            },
+            {
+              "label": "_款号+通用检测",
+              "labelHidden": false,
+              "hint": "",
+              "widget": {
+                "visible": false,
+                "enable": true,
+                "type": "text",
+                "widgetName": "_widget_1531985741474",
+                "regex": null,
+                "scan": false,
+                "value": null,
+                "rely": {
+                  "formula": {
+                    "formula": "CONCATENATE($_widget_1528444555273#,$_widget_1528444555287._widget_1528686807728#)",
+                    "text": "公式",
+                    "type": "formula"
+                  },
+                  "widgets": [
+                    "_widget_1528444555273",
+                    "_widget_1528444555287._widget_1528686807728"
+                  ]
+                }
+              }
+            }
+          ],
+          "value": null,
+          "quick_fill": true
+        }
+      }
+    ],
+    "type": "form",
+    "layout_fields": [],
+    "field_layout": [
+      "_widget_1545376186323",
+      "_widget_1528791105649",
+      "_widget_1545376186272",
+      "_widget_1541137984125",
+      "_widget_1642247028027",
+      "_widget_1600666887297",
+      "_widget_1566539801743",
+      "_widget_1528444555273",
+      "_widget_1736039129942",
+      "_widget_1528444555287"
+    ],
+    "validators": [],
+    "submitRule": 3,
+    "widget_submit_rules": {},
+    "fieldShowRules": [],
+    "subformFieldShowRules": {},
+    "layout": "normal"
+  },
+  "attr": {
+    "showFields": [
+      "label",
+      "_widget_1545376186323",
+      "_widget_1528791105649",
+      "_widget_1545376186272",
+      "_widget_1541137984125",
+      "_widget_1566539801743",
+      "_widget_1528444555273",
+      "_widget_1528444555287._widget_1528444555318",
+      "_widget_1528444555287._widget_1528686807728",
+      "_widget_1528444555287._widget_1528765000923",
+      "_widget_1528444555287._widget_1531985741474",
+      "creator",
+      "createTime",
+      "updateTime",
+      "_widget_1600666887297"
+    ],
+    "showFieldsMeta": {
+      "_widget_1528444555273": {
+        "width": 150
+      }
+    },
+    "isPublic": false,
+    "hasExtParams": false,
+    "extParams": [],
+    "hasCoop": true,
+    "hasFlow": false,
+    "hasCache": false,
+    "parent": "5a7de33ba9c1bd5712812734",
+    "comment": {
+      "enable": true,
+      "channels": [
+        "site"
+      ]
+    },
+    "mobileLayout": {
+      "label": {
+        "layout": "vertical"
+      },
+      "description": {
+        "visible": true
+      }
+    },
+    "pcLayout": {
+      "label": {
+        "layout": "vertical"
+      },
+      "description": {
+        "visible": true
+      },
+      "input": {
+        "width": "normal"
+      }
+    },
+    "formEvents": [],
+    "submit_btn": {},
+    "draft_btn": {},
+    "maxWidgetCount": 500,
+    "flow": {
+      "verId": 0,
+      "designVer": [],
+      "versions": []
+    },
+    "isPublicData": false,
+    "publicOptAuth": {}
+  },
+  "is_system_form": false,
+  "dataPermOperations": [
+    {
+      "value": "read",
+      "text": "查看"
+    },
+    {
+      "value": "create",
+      "text": "添加"
+    },
+    {
+      "value": "copy",
+      "text": "复制"
+    },
+    {
+      "value": "update",
+      "text": "编辑"
+    },
+    {
+      "value": "delete",
+      "text": "删除"
+    },
+    {
+      "value": "batch_print",
+      "text": "批量打印"
+    },
+    {
+      "value": "batch_update",
+      "text": "批量修改"
+    },
+    {
+      "value": "import",
+      "text": "导入"
+    },
+    {
+      "value": "export",
+      "text": "导出"
+    }
+  ],
+  "optAuthConfigPerm": {
+    "_widget_1545376186323": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1528791105649": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1545376186272": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1541137984125": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1642247028027": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1600666887297": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1566539801743": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1528444555273": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1736039129942": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1528444555287": {
+      "visible": true,
+      "editable": true
+    }
+  },
+  "printList": [
+    {
+      "id": "system",
+      "name": "系统打印"
+    }
+  ],
+  "canSearchAllFields": true,
+  "relationshipList": [],
+  "syncFields": {}
+}

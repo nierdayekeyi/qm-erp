@@ -1,0 +1,572 @@
+{
+  "_id": "69b9093270ed57cfc8a431f4",
+  "appId": "69b9093170ed57cfc8a431cf",
+  "entryId": "5a938d059430cb0dc10dea4f",
+  "name": "员工信息",
+  "content": {
+    "items": [
+      {
+        "description": null,
+        "label": "选择工厂",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "combo",
+          "widgetName": "_widget_1566095127921",
+          "colorEnable": false,
+          "async": {
+            "data": {
+              "field": "_widget_1565068605208",
+              "formId": "5d490d9a3628824128dca688"
+            }
+          },
+          "rely": null
+        }
+      },
+      {
+        "description": null,
+        "label": "员工编号",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": false,
+          "allowBlank": false,
+          "type": "text",
+          "widgetName": "_widget_1529560816491",
+          "noRepeat": false,
+          "value": null,
+          "rely": {
+            "widgets": [
+              "_widget_1566910465235",
+              "_widget_1566909736008"
+            ],
+            "formula": {
+              "type": "formula",
+              "text": "公式",
+              "formula": "IF($_widget_1566910465235#==\"\",\"YG\"+RIGHT(\"0000\"+TEXT(VALUE(RIGHT(MAPX(\"last\",$_widget_1566909736008#,$_widget_1566909736008#5a938d059430cb0dc10dea4f,$_widget_1529560816491#5a938d059430cb0dc10dea4f),4))+1),4),\"YG\"+RIGHT(\"0000\"+TEXT(VALUE(RIGHT(MAPX(\"last\",$_widget_1566909736008#,$_widget_1566909736008#5a938d059430cb0dc10dea4f,$_widget_1529560816491#5a938d059430cb0dc10dea4f),4))+1),4))"
+            }
+          }
+        }
+      },
+      {
+        "description": null,
+        "label": "员工编号重复点击",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": true,
+          "type": "radiogroup",
+          "widgetName": "_widget_1566910465235",
+          "items": [
+            {
+              "text": "点击",
+              "value": "点击"
+            }
+          ],
+          "layout": "horizontal",
+          "colorEnable": false
+        }
+      },
+      {
+        "description": null,
+        "label": "姓名",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "text",
+          "widgetName": "_widget_1520040029766",
+          "noRepeat": false
+        }
+      },
+      {
+        "description": null,
+        "label": "部门",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "combo",
+          "widgetName": "_widget_1566958556091",
+          "colorEnable": false,
+          "items": [
+            {
+              "text": "车间",
+              "value": "车间",
+              "selected": true
+            },
+            {
+              "text": "后道",
+              "value": "后道"
+            },
+            {
+              "text": "裁剪",
+              "value": "裁剪"
+            },
+            {
+              "text": "仓库",
+              "value": "仓库"
+            },
+            {
+              "text": "综合办公室",
+              "value": "综合办公室"
+            }
+          ]
+        }
+      },
+      {
+        "description": null,
+        "label": "类别",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "combo",
+          "widgetName": "_widget_1563957051394",
+          "colorEnable": false,
+          "items": [
+            {
+              "text": "员工",
+              "value": "员工"
+            },
+            {
+              "text": "管理",
+              "value": "管理"
+            }
+          ]
+        }
+      },
+      {
+        "description": null,
+        "label": "_工厂+部门+类别+状态",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": false,
+          "enable": false,
+          "allowBlank": true,
+          "type": "text",
+          "widgetName": "_widget_1566958682789",
+          "value": null,
+          "rely": {
+            "widgets": [
+              "_widget_1566095127921",
+              "_widget_1566958556091",
+              "_widget_1563957051394",
+              "_widget_1520503487379"
+            ],
+            "formula": {
+              "type": "formula",
+              "text": "公式",
+              "formula": "CONCATENATE($_widget_1566095127921#,$_widget_1566958556091#,$_widget_1563957051394#,$_widget_1520503487379#)"
+            }
+          }
+        }
+      },
+      {
+        "description": null,
+        "label": "身份证号码",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "number",
+          "widgetName": "_widget_1529479332056",
+          "displayMode": "number"
+        }
+      },
+      {
+        "description": "<p><span style=\"color:rgb(92, 184, 92);\">可以将身份证正反面、本人照片拍照。</span></p>",
+        "label": "照片",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": true,
+          "type": "image",
+          "widgetName": "_widget_1529479332068",
+          "maxFileCount": 10,
+          "compressed": false,
+          "onlyCamera": false
+        }
+      },
+      {
+        "description": null,
+        "label": "状态",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "combo",
+          "widgetName": "_widget_1520503487379",
+          "colorEnable": false,
+          "items": [
+            {
+              "text": "在岗",
+              "value": "在岗",
+              "selected": true
+            },
+            {
+              "text": "离职",
+              "value": "离职"
+            }
+          ]
+        }
+      },
+      {
+        "description": null,
+        "label": "手机",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "text",
+          "widgetName": "_widget_1531964300634",
+          "regexType": "mobile",
+          "regex": "^((\\(\\d{2,3}\\))|(\\d{3}\\-))?1\\d{10}$",
+          "noRepeat": false
+        }
+      },
+      {
+        "description": null,
+        "label": "宿舍类型",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "combo",
+          "widgetName": "_widget_1529477781083",
+          "colorEnable": false,
+          "items": [
+            {
+              "text": "厂内宿舍",
+              "value": "厂内宿舍",
+              "selected": true
+            },
+            {
+              "text": "厂外自租",
+              "value": "厂外自租"
+            }
+          ]
+        }
+      },
+      {
+        "description": null,
+        "label": "宿舍编号",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": true,
+          "type": "text",
+          "widgetName": "_widget_1531964300494",
+          "noRepeat": false
+        }
+      },
+      {
+        "description": null,
+        "label": "入职日期",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "datetime",
+          "widgetName": "_widget_1529479332045",
+          "format": "yyyy-MM-dd HH:mm:ss"
+        }
+      },
+      {
+        "description": null,
+        "label": "_工厂+类别",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": false,
+          "enable": false,
+          "allowBlank": true,
+          "type": "text",
+          "widgetName": "_widget_1566095909367",
+          "value": null,
+          "rely": {
+            "widgets": [
+              "_widget_1566095127921",
+              "_widget_1563957051394"
+            ],
+            "formula": {
+              "type": "formula",
+              "text": "公式",
+              "formula": "CONCATENATE($_widget_1566095127921#,$_widget_1563957051394#)"
+            }
+          }
+        }
+      },
+      {
+        "description": null,
+        "label": "_编号",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": false,
+          "enable": false,
+          "allowBlank": true,
+          "type": "number",
+          "widgetName": "_widget_1566909736008",
+          "displayMode": "number",
+          "maxNumber": null,
+          "minNumber": null,
+          "value": 1
+        }
+      },
+      {
+        "description": "",
+        "label": "仓库",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": true,
+          "type": "text",
+          "widgetName": "_widget_1710154389975"
+        }
+      }
+    ],
+    "type": "form",
+    "layout_fields": [],
+    "field_layout": [
+      "_widget_1566095127921",
+      "_widget_1529560816491",
+      "_widget_1566910465235",
+      "_widget_1520040029766",
+      "_widget_1566958556091",
+      "_widget_1563957051394",
+      "_widget_1566958682789",
+      "_widget_1529479332056",
+      "_widget_1529479332068",
+      "_widget_1520503487379",
+      "_widget_1531964300634",
+      "_widget_1529477781083",
+      "_widget_1531964300494",
+      "_widget_1529479332045",
+      "_widget_1566095909367",
+      "_widget_1566909736008",
+      "_widget_1710154389975"
+    ],
+    "validators": [],
+    "submitRule": 3,
+    "widget_submit_rules": {},
+    "fieldShowRules": [],
+    "subformFieldShowRules": {},
+    "layout": "normal"
+  },
+  "attr": {
+    "showFields": [
+      "label",
+      "_widget_1566095127921",
+      "_widget_1529560816491",
+      "_widget_1566910465235",
+      "_widget_1520040029766",
+      "_widget_1566958556091",
+      "_widget_1563957051394",
+      "_widget_1566958682789",
+      "_widget_1529479332056",
+      "_widget_1529479332068",
+      "_widget_1520503487379",
+      "_widget_1531964300634",
+      "_widget_1529477781083",
+      "_widget_1531964300494",
+      "_widget_1529479332045",
+      "_widget_1566095909367",
+      "_widget_1566909736008",
+      "_widget_1710154389975",
+      "creator",
+      "createTime",
+      "updateTime"
+    ],
+    "isPublic": false,
+    "hasExtParams": false,
+    "extParams": [],
+    "hasCoop": true,
+    "hasFlow": false,
+    "hasCache": false,
+    "parent": "5a938cff95a7527951f07ea0",
+    "comment": {
+      "enable": true,
+      "channels": [
+        "site"
+      ]
+    },
+    "mobileLayout": {
+      "label": {
+        "layout": "vertical"
+      },
+      "description": {
+        "visible": true
+      }
+    },
+    "pcLayout": {
+      "label": {
+        "layout": "vertical"
+      },
+      "description": {
+        "visible": true
+      },
+      "input": {
+        "width": "normal"
+      }
+    },
+    "formEvents": [],
+    "submit_btn": {},
+    "draft_btn": {},
+    "maxWidgetCount": 500,
+    "flow": {
+      "verId": 0,
+      "designVer": [],
+      "versions": []
+    },
+    "isPublicData": false,
+    "publicOptAuth": {}
+  },
+  "is_system_form": false,
+  "dataPermOperations": [
+    {
+      "value": "read",
+      "text": "查看"
+    },
+    {
+      "value": "create",
+      "text": "添加"
+    },
+    {
+      "value": "copy",
+      "text": "复制"
+    },
+    {
+      "value": "update",
+      "text": "编辑"
+    },
+    {
+      "value": "delete",
+      "text": "删除"
+    },
+    {
+      "value": "batch_print",
+      "text": "批量打印"
+    },
+    {
+      "value": "batch_update",
+      "text": "批量修改"
+    },
+    {
+      "value": "import",
+      "text": "导入"
+    },
+    {
+      "value": "export",
+      "text": "导出"
+    }
+  ],
+  "optAuthConfigPerm": {
+    "_widget_1566095127921": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1529560816491": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1566910465235": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1520040029766": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1566958556091": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1563957051394": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1566958682789": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1529479332056": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1529479332068": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1520503487379": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1531964300634": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1529477781083": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1531964300494": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1529479332045": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1566095909367": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1566909736008": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1710154389975": {
+      "visible": true,
+      "editable": true
+    }
+  },
+  "printList": [
+    {
+      "id": "system",
+      "name": "系统打印"
+    }
+  ],
+  "canSearchAllFields": true,
+  "relationshipList": [],
+  "syncFields": {}
+}

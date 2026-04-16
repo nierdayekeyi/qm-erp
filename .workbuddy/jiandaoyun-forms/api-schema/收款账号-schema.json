@@ -1,0 +1,355 @@
+{
+  "_id": "69b9093270ed57cfc8a43219",
+  "appId": "69b9093170ed57cfc8a431cf",
+  "entryId": "5b25079ae2241f447560896c",
+  "name": "收款账号",
+  "content": {
+    "items": [
+      {
+        "description": null,
+        "label": "收/付款人",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "combo",
+          "widgetName": "_widget_1520826044345",
+          "colorEnable": false,
+          "items": [
+            {
+              "text": "林其民",
+              "value": "林其民"
+            },
+            {
+              "text": "吴瑞瑞",
+              "value": "吴瑞瑞"
+            },
+            {
+              "text": "吴其横",
+              "value": "吴其横"
+            },
+            {
+              "text": "店刷卡",
+              "value": "店刷卡"
+            },
+            {
+              "value": "苟育航",
+              "text": "苟育航",
+              "color": "#D144F4"
+            },
+            {
+              "value": "郑万盖",
+              "text": "郑万盖",
+              "color": "#656565"
+            },
+            {
+              "value": "金献盛",
+              "text": "金献盛",
+              "color": "#FF9D8D"
+            }
+          ]
+        }
+      },
+      {
+        "description": null,
+        "label": "经手人",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "user",
+          "widgetName": "_widget_1529559180288",
+          "value": {
+            "_id": "100000000000000000000001",
+            "nickname": "当前用户"
+          },
+          "noRepeat": false,
+          "limit": {},
+          "limitWidget": null,
+          "valueOption": 0,
+          "rely": null
+        }
+      },
+      {
+        "description": null,
+        "label": "银行或微信",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "combo",
+          "widgetName": "_widget_1520826044332",
+          "colorEnable": false,
+          "items": [
+            {
+              "text": "邮政银行",
+              "value": "邮政银行"
+            },
+            {
+              "text": "农业银行",
+              "value": "农业银行"
+            },
+            {
+              "text": "建设银行",
+              "value": "建设银行"
+            },
+            {
+              "text": "交通银行",
+              "value": "交通银行"
+            },
+            {
+              "text": "民生银行",
+              "value": "民生银行"
+            },
+            {
+              "text": "支付宝",
+              "value": "支付宝"
+            },
+            {
+              "text": "微信",
+              "value": "微信"
+            },
+            {
+              "text": "现金",
+              "value": "现金"
+            },
+            {
+              "text": "工商银行",
+              "value": "工商银行"
+            },
+            {
+              "value": "兴业银行",
+              "text": "兴业银行",
+              "color": "#7957FF"
+            },
+            {
+              "value": "光大银行",
+              "text": "光大银行",
+              "color": "#00B899"
+            },
+            {
+              "value": "浙商银行",
+              "text": "浙商银行",
+              "color": "#6AC73C"
+            }
+          ]
+        }
+      },
+      {
+        "description": null,
+        "label": "卡号",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "text",
+          "widgetName": "_widget_1529375571151",
+          "noRepeat": false
+        }
+      },
+      {
+        "description": null,
+        "label": "账号",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": true,
+          "type": "text",
+          "widgetName": "_widget_1529375285633",
+          "noRepeat": false,
+          "value": null,
+          "rely": {
+            "widgets": [
+              "_widget_1520826044345",
+              "_widget_1520826044332",
+              "_widget_1529375571151"
+            ],
+            "formula": {
+              "type": "formula",
+              "text": "公式",
+              "formula": "CONCATENATE($_widget_1520826044345#,\"-\",$_widget_1520826044332#,\"-\",$_widget_1529375571151#)"
+            }
+          }
+        }
+      }
+    ],
+    "type": "form",
+    "validators": [],
+    "submitRule": 1,
+    "widget_submit_rules": {},
+    "fieldShowRules": [],
+    "subformFieldShowRules": {},
+    "layout": "normal",
+    "field_layout": [
+      "_widget_1520826044345",
+      "_widget_1529559180288",
+      "_widget_1520826044332",
+      "_widget_1529375571151",
+      "_widget_1529375285633"
+    ],
+    "layout_fields": []
+  },
+  "attr": {
+    "showFieldsMeta": {
+      "rowCheck": {
+        "width": 35
+      },
+      "_widget_1520826044345": {
+        "width": 150
+      },
+      "_widget_1529559180288": {
+        "width": 150
+      },
+      "_widget_1520826044332": {
+        "width": 150
+      },
+      "_widget_1529375571151": {
+        "width": 266
+      },
+      "_widget_1529375285633": {
+        "width": 313
+      },
+      "creator": {
+        "width": 150
+      },
+      "createTime": {
+        "width": 150
+      },
+      "updateTime": {
+        "width": 150
+      }
+    },
+    "isPublic": false,
+    "hasExtParams": false,
+    "extParams": [],
+    "hasCoop": true,
+    "hasFlow": false,
+    "hasCache": false,
+    "parent": "5aa5f6ad75165e5939b03dc6",
+    "comment": {
+      "enable": true,
+      "channels": [
+        "site"
+      ]
+    },
+    "mobileLayout": {
+      "label": {
+        "layout": "vertical"
+      },
+      "description": {
+        "visible": true
+      }
+    },
+    "pcLayout": {
+      "label": {
+        "layout": "vertical"
+      },
+      "description": {
+        "visible": true
+      },
+      "input": {
+        "width": "normal"
+      }
+    },
+    "formEvents": [],
+    "submit_btn": {},
+    "draft_btn": {},
+    "maxWidgetCount": 500,
+    "flow": {
+      "verId": 0,
+      "designVer": [],
+      "versions": []
+    },
+    "isPublicData": false,
+    "publicOptAuth": {
+      "_widget_1520826044345": 1,
+      "_widget_1529559180288": 1,
+      "_widget_1520826044332": 1,
+      "_widget_1529375571151": 1,
+      "_widget_1529375285633": 1,
+      "creator": 1,
+      "createTime": 1,
+      "updateTime": 1
+    }
+  },
+  "is_system_form": false,
+  "dataPermOperations": [
+    {
+      "value": "read",
+      "text": "查看"
+    },
+    {
+      "value": "create",
+      "text": "添加"
+    },
+    {
+      "value": "copy",
+      "text": "复制"
+    },
+    {
+      "value": "update",
+      "text": "编辑"
+    },
+    {
+      "value": "delete",
+      "text": "删除"
+    },
+    {
+      "value": "batch_print",
+      "text": "批量打印"
+    },
+    {
+      "value": "batch_update",
+      "text": "批量修改"
+    },
+    {
+      "value": "import",
+      "text": "导入"
+    },
+    {
+      "value": "export",
+      "text": "导出"
+    }
+  ],
+  "optAuthConfigPerm": {
+    "_widget_1520826044345": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1529559180288": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1520826044332": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1529375571151": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1529375285633": {
+      "visible": true,
+      "editable": true
+    }
+  },
+  "printList": [
+    {
+      "id": "system",
+      "name": "系统打印"
+    }
+  ],
+  "canSearchAllFields": true,
+  "relationshipList": [],
+  "syncFields": {}
+}

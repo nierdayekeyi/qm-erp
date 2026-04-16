@@ -1,0 +1,41 @@
+{
+  "name": "车间报废账本",
+  "fields": [
+    {
+      "label": "日期时间",
+      "type": "datetime",
+      "required": true
+    },
+    {
+      "label": "发货编号",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "报废工厂",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "报废原因",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "是否收货完成",
+      "type": "radiogroup",
+      "required": true
+    },
+    {
+      "label": "数量合计",
+      "type": "number",
+      "required": false
+    },
+    {
+      "label": "金额合计",
+      "type": "number",
+      "required": false
+    }
+  ],
+  "count": 7
+}

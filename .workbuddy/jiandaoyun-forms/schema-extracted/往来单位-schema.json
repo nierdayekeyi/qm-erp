@@ -1,0 +1,76 @@
+{
+  "name": "往来单位",
+  "fields": [
+    {
+      "label": "单位类型",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "品牌",
+      "type": "combo",
+      "required": false
+    },
+    {
+      "label": "单位名称",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "名称缩写",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "厂家编号",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "电话",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "手机号",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "城市",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "付款账号",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "基础金额",
+      "type": "number",
+      "required": false
+    },
+    {
+      "label": "累计金额",
+      "type": "number",
+      "required": false
+    },
+    {
+      "label": "是否现金客户",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "设置跟单组",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "是否拉群",
+      "type": "combo",
+      "required": true
+    }
+  ],
+  "count": 14
+}

@@ -1,0 +1,55 @@
+import CrudPage, { CrudConfig } from '@/components/CrudPage';
+
+const config: CrudConfig = {
+  title: '工艺加工',
+  tableName: 'craft_process',
+  columns: [
+    { key: 'processNo', label: '加工单号', sortable: false },
+    { key: 'processDate', label: '加工日期', sortable: false },
+    { key: 'craftNo', label: '工艺编号', sortable: false },
+    { key: 'craftName', label: '工艺名称', sortable: false },
+    { key: 'styleNo', label: '款号', sortable: false },
+    { key: 'quantity', label: '加工数量', sortable: false },
+    { key: 'unitPrice', label: '单价', sortable: false },
+    { key: 'totalAmount', label: '总金额', sortable: false },
+    { key: 'factory', label: '加工厂', sortable: false },
+    { key: 'status', label: '状态', sortable: false },
+    { key: 'remark', label: '备注', sortable: false },
+  ],
+  formFields: [
+    { key: 'processNo', label: '加工单号',
+    required: true,
+    },
+    { key: 'processDate', label: '加工日期',
+    type: 'date',
+    },
+    { key: 'craftNo', label: '工艺编号',
+    },
+    { key: 'craftName', label: '工艺名称',
+    },
+    { key: 'styleNo', label: '款号',
+    },
+    { key: 'quantity', label: '加工数量',
+    type: 'number',
+    },
+    { key: 'unitPrice', label: '单价',
+    type: 'money',
+    },
+    { key: 'totalAmount', label: '总金额',
+    type: 'money',
+    },
+    { key: 'factory', label: '加工厂',
+    },
+    { key: 'status', label: '状态',
+    type: 'select',
+    },
+    { key: 'remark', label: '备注',
+    type: 'textarea',
+    },
+  ],
+  defaultSortKey: "processDate",
+};
+
+export default function Page() {
+  return <CrudPage config={config} />;
+}

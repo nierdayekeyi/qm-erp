@@ -1,0 +1,712 @@
+// PostgreSQL 数据库 Schema
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ==================== 权限系统 ====================
+
+// 角色
+enum Role {
+  ADMIN      // 管理员
+  FINANCE    // 财务
+  SALES      // 销售
+  WAREHOUSE  // 仓库
+  EMPLOYEE   // 员工
+}
+
+model User {
+  id          String   @id @default(uuid())
+  username    String   @unique
+  password    String
+  realName    String?
+  role        Role     @default(EMPLOYEE)
+  isActive    Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  // 关联
+  employeeId  String?  // 如果是员工，关联员工档案
+  employee    Employee? @relation(fields: [employeeId], references: [id])
+  
+  // 供应商token（员工/管理员可创建供应商账号）
+  supplierTokens SupplierToken[]
+
+  @@map("users")
+}
+
+// 供应商Token（用于供应商API访问）
+model SupplierToken {
+  id          String   @id @default(uuid())
+  token       String   @unique @default(uuid())
+  supplierName String
+  contactName String?
+  contactPhone String?
+  isActive    Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  expiresAt   DateTime? // 过期时间，null表示永不过期
+
+  // 关联用户
+  userId      String
+  user        User     @relation(fields: [userId], references: [id])
+
+  // 供应商可操作的面料/辅料记录
+  fabricOrders    FabricOrder[]
+  fabricArrivals   FabricArrival[]
+  accessoriesOrders AccessoriesOrder[]
+  accessoriesArrivals AccessoriesArrival[]
+
+  @@map("supplier_tokens")
+}
+
+// ==================== 基础档案 ====================
+
+model Contact {
+  id          String   @id @default(uuid())
+  name        String
+  type        String   // customer/supplier/partner
+  category    String?  // 客户分类
+  phone       String?
+  address     String?
+  bankName    String?
+  bankAccount String?
+  remarks     String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  // 关联销售/采购
+  salesOrders  SalesOrder[]
+  clothingSales ClothingSales[]
+  returns      Return[]
+
+  @@map("contacts")
+}
+
+model Employee {
+  id          String   @id @default(uuid())
+  employeeNo  String   @unique
+  name        String
+  phone       String?
+  groupId     String?
+  group       EmployeeGroup? @relation(fields: [groupId], references: [id])
+  position    String?
+  isActive    Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  // 关联用户
+  users       User[]
+
+  // 关联计件工资
+  pieceworks  Piecework[]
+  advances    Advance[]
+  salaries    Salary[]
+
+  @@map("employees")
+}
+
+model EmployeeGroup {
+  id          String   @id @default(uuid())
+  name        String   @unique
+  leaderId    String?  // 组长ID
+  createdAt   DateTime @default(now())
+
+  employees   Employee[]
+
+  @@map("employee_groups")
+}
+
+model Style {
+  id          String   @id @default(uuid())
+  styleNo     String   @unique
+  name        String
+  type        String?  // 款式类型
+  color       String?  // 默认颜色
+  unit        String?  // 单位
+  price       Decimal? @db.Decimal(10, 2)
+  cost        Decimal? @db.Decimal(10, 2)
+  isActive    Boolean  @default(true)
+  description String?  // 版号说明
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@map("styles")
+}
+
+model Fabric {
+  id          String   @id @default(uuid())
+  fabricNo    String   @unique
+  name        String
+  type        String?  // 面料类型
+  unit        String?  // 单位
+  price       Decimal? @db.Decimal(10, 2)
+  stock       Decimal  @default(0) @db.Decimal(12, 2)
+  isActive    Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@map("fabrics")
+}
+
+model Accessories {
+  id          String   @id @default(uuid())
+  code        String   @unique
+  name        String
+  type        String?  // 辅料类型
+  unit        String?  // 单位
+  price       Decimal? @db.Decimal(10, 2)
+  stock       Decimal  @default(0) @db.Decimal(12, 2)
+  isActive    Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@map("accessories")
+}
+
+// ==================== 销售模块 ====================
+
+model SalesOrder {
+  id              String   @id @default(uuid())
+  orderNo         String   @unique  // 订单编号
+  orderDate       DateTime @default(now())
+  customerId      String
+  customer        Contact  @relation(fields: [customerId], references: [id])
+  totalAmount     Decimal  @default(0) @db.Decimal(12, 2)
+  receivedAmount  Decimal  @default(0) @db.Decimal(12, 2)
+  status          String   @default("pending") // pending/produced/shipped/closed
+  deliveryDate    DateTime?
+  remarks         String?
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  // 子表明细
+  items           SalesOrderItem[]
+
+  @@map("sales_orders")
+}
+
+model SalesOrderItem {
+  id              String   @id @default(uuid())
+  orderId         String
+  order           SalesOrder @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  styleNo         String
+  styleName       String
+  color           String
+  size48          Int      @default(0)
+  size50          Int      @default(0)
+  size52          Int      @default(0)
+  size54          Int      @default(0)
+  size56          Int      @default(0)
+  size58          Int      @default(0)
+  unitPrice       Decimal  @db.Decimal(10, 2)
+  amount          Decimal  @db.Decimal(12, 2)
+  remarks         String?
+
+  @@map("sales_order_items")
+}
+
+model ClothingSales {
+  id              String   @id @default(uuid())
+  salesNo         String   @unique  // 销售单编号
+  salesDate       DateTime @default(now())
+  customerId      String
+  customer        Contact  @relation(fields: [customerId], references: [id])
+  relatedOrderId  String?  // 关联订单
+  totalAmount     Decimal  @default(0) @db.Decimal(12, 2)
+  receivedAmount  Decimal  @default(0) @db.Decimal(12, 2)
+  status          String   @default("shipped")
+  remarks         String?
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  items           ClothingSalesItem[]
+
+  @@map("clothing_sales")
+}
+
+model ClothingSalesItem {
+  id              String   @id @default(uuid())
+  salesId         String
+  sales           ClothingSales @relation(fields: [salesId], references: [id], onDelete: Cascade)
+  styleNo         String
+  color           String
+  size48          Int      @default(0)
+  size50          Int      @default(0)
+  size52          Int      @default(0)
+  size54          Int      @default(0)
+  size56          Int      @default(0)
+  size58          Int      @default(0)
+  unitPrice       Decimal  @db.Decimal(10, 2)
+  amount          Decimal  @db.Decimal(12, 2)
+
+  @@map("clothing_sales_items")
+}
+
+// 退货管理
+model Return {
+  id              String   @id @default(uuid())
+  returnNo        String   @unique  // 退单编号
+  returnDate      DateTime @default(now())
+  customerId      String
+  customer        Contact  @relation(fields: [customerId], references: [id])
+  relatedSalesId  String?  // 关联销售单
+  totalAmount     Decimal  @default(0) @db.Decimal(12, 2)
+  reason          String?
+  status          String   @default("pending") // pending/processed
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  items           ReturnItem[]
+
+  @@map("returns")
+}
+
+model ReturnItem {
+  id              String   @id @default(uuid())
+  returnId        String
+  return          Return   @relation(fields: [returnId], references: [id], onDelete: Cascade)
+  styleNo         String
+  color           String
+  size48          Int      @default(0)
+  size50          Int      @default(0)
+  size52          Int      @default(0)
+  size54          Int      @default(0)
+  size56          Int      @default(0)
+  size58          Int      @default(0)
+  unitPrice       Decimal  @db.Decimal(10, 2)
+  amount          Decimal  @db.Decimal(12, 2)
+
+  @@map("return_items")
+}
+
+// ==================== 生产模块 ====================
+
+model ProductionPlan {
+  id              String   @id @default(uuid())
+  planNo          String   @unique  // 计划编号
+  planDate        DateTime @default(now())
+  customerId      String?
+  relatedOrderId  String?  // 关联订单
+  styleNo         String
+  styleName       String
+  quantity        Int      @default(0)
+  status          String   @default("pending") // pending/cutting/producing/finished
+  deliveryDate    DateTime?
+  remarks         String?
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  items           ProductionPlanItem[]
+  cuttingRecords  CuttingRecord[]
+
+  @@map("production_plans")
+}
+
+model ProductionPlanItem {
+  id              String   @id @default(uuid())
+  planId          String
+  plan            ProductionPlan @relation(fields: [planId], references: [id], onDelete: Cascade)
+  styleNo         String
+  color           String
+  size48          Int      @default(0)
+  size50          Int      @default(0)
+  size52          Int      @default(0)
+  size54          Int      @default(0)
+  size56          Int      @default(0)
+  size58          Int      @default(0)
+
+  @@map("production_plan_items")
+}
+
+// 裁剪记录
+model CuttingRecord {
+  id              String   @id @default(uuid())
+  cuttingNo       String   @unique
+  cuttingDate     DateTime @default(now())
+  planId          String?
+  plan            ProductionPlan? @relation(fields: [planId], references: [id])
+  styleNo         String
+  color           String
+  totalQuantity   Int      @default(0)
+  fabricUsage     Decimal  @db.Decimal(12, 2)
+  operatorId      String?
+  status          String   @default("pending")
+  remarks         String?
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  items           CuttingRecordItem[]
+
+  @@map("cutting_records")
+}
+
+model CuttingRecordItem {
+  id              String   @id @default(uuid())
+  recordId        String
+  record          CuttingRecord @relation(fields: [recordId], references: [id], onDelete: Cascade)
+  size            String   // 48/50/52/54/56/58
+  quantity        Int      @default(0)
+  fabricUsage     Decimal  @db.Decimal(12, 2)
+
+  @@map("cutting_record_items")
+}
+
+// 成品入库
+model FinishedIn {
+  id              String   @id @default(uuid())
+  inNo            String   @unique  // 入库编号
+  inDate          DateTime @default(now())
+  relatedPlanId   String?  // 关联生产计划
+  relatedSalesId  String?  // 关联销售单
+  warehouseId    String?
+  totalQuantity   Int      @default(0)
+  status          String   @default("stored")
+  remarks         String?
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  items           FinishedInItem[]
+
+  @@map("finished_in")
+}
+
+model FinishedInItem {
+  id              String   @id @default(uuid())
+  inId            String
+  in              FinishedIn @relation(fields: [inId], references: [id], onDelete: Cascade)
+  styleNo         String
+  color           String
+  size48          Int      @default(0)
+  size50          Int      @default(0)
+  size52          Int      @default(0)
+  size54          Int      @default(0)
+  size56          Int      @default(0)
+  size58          Int      @default(0)
+
+  @@map("finished_in_items")
+}
+
+// ==================== 面料模块 ====================
+
+model FabricOrder {
+  id              String   @id @default(uuid())
+  orderNo         String   @unique  // 订货单号
+  orderDate       DateTime @default(now())
+  supplierId      String?
+  fabricId        String
+  quantity        Decimal  @db.Decimal(12, 2)
+  unitPrice       Decimal  @db.Decimal(10, 2)
+  totalAmount     Decimal  @db.Decimal(12, 2)
+  deliveryDate    DateTime?
+  status          String   @default("ordered") // ordered/arrived/partial
+  remarks         String?
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  // 供应商Token关联
+  supplierTokenId String?
+  supplierToken   SupplierToken? @relation(fields: [supplierTokenId], references: [id])
+  
+  arrivals        FabricArrival[]
+
+  @@map("fabric_orders")
+}
+
+model FabricArrival {
+  id              String   @id @default(uuid())
+  arrivalNo       String   @unique  // 到货单号
+  arrivalDate     DateTime @default(now())
+  orderId         String
+  order           FabricOrder @relation(fields: [orderId], references: [id])
+  quantity        Decimal  @db.Decimal(12, 2)
+  unitPrice       Decimal  @db.Decimal(10, 2)
+  totalAmount     Decimal  @db.Decimal(12, 2)
+  quality         String?  // 合格/不合格
+  remarks         String?
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  supplierTokenId String?
+  supplierToken   SupplierToken? @relation(fields: [supplierTokenId], references: [id])
+
+  @@map("fabric_arrivals")
+}
+
+model FabricStock {
+  id              String   @id @default(uuid())
+  fabricId        String
+  inRecordId      String?
+  inRecordType    String?  // purchase/arrival/return
+  quantity        Decimal  @db.Decimal(12, 2)
+  unitPrice       Decimal  @db.Decimal(10, 2)
+  balance         Decimal  @db.Decimal(12, 2) // 剩余库存
+  createdAt       DateTime @default(now())
+  remarks         String?
+
+  @@map("fabric_stock")
+}
+
+// ==================== 辅料模块 ====================
+
+model AccessoriesOrder {
+  id              String   @id @default(uuid())
+  orderNo         String   @unique
+  orderDate       DateTime @default(now())
+  supplierId      String?
+  accessoriesId   String
+  quantity        Decimal  @db.Decimal(12, 2)
+  unitPrice       Decimal  @db.Decimal(10, 2)
+  totalAmount     Decimal  @db.Decimal(12, 2)
+  status          String   @default("ordered")
+  remarks         String?
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  supplierTokenId String?
+  supplierToken   SupplierToken? @relation(fields: [supplierTokenId], references: [id])
+
+  arrivals        AccessoriesArrival[]
+
+  @@map("accessories_orders")
+}
+
+model AccessoriesArrival {
+  id              String   @id @default(uuid())
+  arrivalNo       String   @unique
+  arrivalDate     DateTime @default(now())
+  orderId         String
+  order           AccessoriesOrder @relation(fields: [orderId], references: [id])
+  quantity        Decimal  @db.Decimal(12, 2)
+  remarks         String?
+  createdAt       DateTime @default(now())
+
+  supplierTokenId String?
+  supplierToken   SupplierToken? @relation(fields: [supplierTokenId], references: [id])
+
+  @@map("accessories_arrivals")
+}
+
+// ==================== 财务模块 ====================
+
+model Receivable {
+  id              String   @id @default(uuid())
+  recordNo        String   @unique
+  recordDate      DateTime @default(now())
+  customerId      String
+  type            String   // invoice/receipt/return/adjust
+  relatedSalesId  String?
+  relatedReturnId String?
+  amount          Decimal  @db.Decimal(12, 2)
+  balance         Decimal  @db.Decimal(12, 2) // 剩余应收
+  remarks         String?
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  @@map("receivables")
+}
+
+model Payable {
+  id              String   @id @default(uuid())
+  recordNo        String   @unique
+  recordDate      DateTime @default(now())
+  supplierId      String
+  type            String   // purchase/return/payment/adjust
+  relatedPurchaseId String?
+  amount          Decimal  @db.Decimal(12, 2)
+  balance         Decimal  @db.Decimal(12, 2)
+  remarks         String?
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  @@map("payables")
+}
+
+// ==================== 员工模块 ====================
+
+model Piecework {
+  id              String   @id @default(uuid())
+  recordNo        String   @unique
+  recordDate      DateTime @default(now())
+  employeeId      String
+  employee        Employee @relation(fields: [employeeId], references: [id])
+  styleNo         String
+  processType     String   // 横机/套口/缩绒/整烫
+  quantity        Int      @default(0)
+  unitPrice       Decimal  @db.Decimal(10, 2)
+  totalAmount     Decimal  @db.Decimal(12, 2)
+  remarks         String?
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  @@map("pieceworks")
+}
+
+model Advance {
+  id              String   @id @default(uuid())
+  recordNo        String   @unique
+  recordDate      DateTime @default(now())
+  employeeId      String
+  employee        Employee @relation(fields: [employeeId], references: [id])
+  amount          Decimal  @db.Decimal(12, 2)
+  reason          String?
+  status          String   @default("pending") // pending/approved/paid
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  @@map("advances")
+}
+
+model Salary {
+  id              String   @id @default(uuid())
+  recordNo        String   @unique
+  recordDate      DateTime @default(now())
+  employeeId      String
+  employee        Employee @relation(fields: [employeeId], references: [id])
+  baseSalary      Decimal  @db.Decimal(10, 2)
+  pieceworkAmount Decimal  @db.Decimal(12, 2)
+  deductAmount    Decimal  @db.Decimal(12, 2)
+  advanceAmount   Decimal  @db.Decimal(12, 2)
+  netSalary       Decimal  @db.Decimal(12, 2)
+  status          String   @default("pending")
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  @@map("salaries")
+}
+
+// ==================== 通用动态表单表（存所有 dynamicStore 数据）====================
+
+model GenericRecord {
+  id        String   @id @default(uuid())
+  storeName String   // storeName for IndexedDB stores like contacts/sales
+  recordNo  String?  // 可选编号字段
+  data      Json     // 所有字段的 JSON 数据
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([storeName])
+  @@index([storeName, recordNo])
+  @@map("generic_records")
+}
+
+// 单位名称（产品类型 + 单位，两字段都是枚举）
+model UnitName {
+  id         String   @id @default(uuid())
+  productType String  // 如：面料/辅料/加工/客户/成衣供应商
+  unit       String   // 如：米/件/个/公斤
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  @@unique([productType, unit])
+  @@map("unit_names")
+}
+
+// 往来单位（扩展版）
+model ContactFull {
+  id              String   @id @default(uuid())
+  recordNo        String   @unique
+  contactType     String?
+  brand           String?
+  name            String
+  shortName       String?
+  phone           String?
+  telephone       String?
+  cashCustomer    String?  // 现金客户/欠账客户
+  province        String?
+  city            String?
+  address         String?
+  baseAmount      Decimal? @db.Decimal(12, 2)
+  totalAmount     Decimal? @db.Decimal(12, 2)
+  followupGroup   String?
+  groupChat       String?
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  @@map("contacts_full")
+}
+
+// 员工信息（扩展版）
+model EmployeeFull {
+  id              String   @id @default(uuid())
+  recordNo        String   @unique
+  factory         String?
+  name            String?
+  department      String?
+  category        String?
+  idCard          String?
+  status          String?
+  phone           String?
+  dormType        String?
+  dormNo          String?
+  hireDate        DateTime?
+  warehouse       String?
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  @@map("employees_full")
+}
+
+// 执行标准管理
+model ExecStd {
+  id            String   @id @default(uuid())
+  styleType     String   // 款式类型：上装/下装/套装
+  name          String   // 执行标准名称
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  @@map("exec_stds")
+}
+
+// ==================== 基础档案 - 成分管理 ====================
+model BasicComposition {
+  id          String   @id @default(uuid())
+  name        String   @unique
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@map("basic_composition")
+}
+
+// ==================== 基础档案 - 安全技术类别管理 ====================
+model BasicSafetyCategory {
+  id          String   @id @default(uuid())
+  name        String   @unique
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@map("basic_safety_category")
+}
+
+// ==================== 基础档案 - 部位管理 ====================
+model BasicPart {
+  id        String   @id @default(uuid())
+  name      String   @unique
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@map("部位管理")
+}
+
+// ==================== 基础档案 - 款式类型管理 ====================
+model BasicStyleType {
+  id        String   @id @default(uuid())
+  name      String   @unique
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@map("basic_style_type")
+}
+
+model BasicColor {
+  id        String   @id @default(uuid())
+  color     String
+  colorCode String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@map("basic_colors")
+}

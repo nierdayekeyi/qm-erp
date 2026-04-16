@@ -1,0 +1,54 @@
+{
+  "name": "款号信息-schema",
+  "fields": [
+    {
+      "key": "_单位类型",
+      "label": "_单位类型",
+      "type": "text",
+      "required": false
+    },
+    {
+      "key": "_面料名称+面料供应商",
+      "label": "_面料名称+面料供应商",
+      "type": "text",
+      "required": false
+    },
+    {
+      "key": "面料名称",
+      "label": "面料名称",
+      "type": "text",
+      "required": false
+    },
+    {
+      "key": "门幅",
+      "label": "门幅",
+      "type": "number",
+      "required": false
+    },
+    {
+      "key": "单价",
+      "label": "单价",
+      "type": "number",
+      "required": false
+    },
+    {
+      "key": "成分",
+      "label": "成分",
+      "type": "text",
+      "required": false
+    },
+    {
+      "key": "克重",
+      "label": "克重",
+      "type": "text",
+      "required": false
+    }
+  ],
+  "raw_key": [
+    "_id",
+    "appId",
+    "entryId",
+    "name",
+    "content"
+  ]
+}

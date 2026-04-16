@@ -1,0 +1,11 @@
+{
+  "name": "安全技术类别管理-schema",
+  "fields": [],
+  "raw_key": [
+    "_id",
+    "appId",
+    "entryId",
+    "name",
+    "content"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "外发工艺管理",
+  "fields": [
+    {
+      "label": "工艺名称",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "供应商",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "单价",
+      "type": "number",
+      "required": false
+    }
+  ],
+  "count": 3
+}

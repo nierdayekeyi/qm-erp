@@ -1,0 +1,26 @@
+{
+  "name": "版号名称",
+  "fields": [
+    {
+      "label": "版号类型",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "版号",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "款式说明",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "在钉盘内，根据版号类型不同，放置到对应的文件夹中。",
+      "type": "separator",
+      "required": false
+    }
+  ],
+  "count": 4
+}

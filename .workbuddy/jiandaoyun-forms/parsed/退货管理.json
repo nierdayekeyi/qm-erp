@@ -1,0 +1,240 @@
+{
+  "form": "退货管理",
+  "formId": "5b15fef8a59e56633de60137",
+  "fields": [
+    {
+      "label": "退货单位",
+      "type": "combo",
+      "name": "_widget_1525926158409",
+      "visible": true,
+      "required": true,
+      "alias": "name",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "品牌",
+      "type": "combo",
+      "name": "_widget_1533885687815",
+      "visible": true,
+      "required": true,
+      "alias": "pinpai",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "按钮",
+      "type": "radiogroup",
+      "name": "_widget_1642247079101",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "城市",
+      "type": "text",
+      "name": "_widget_1649208182396",
+      "visible": true,
+      "required": true,
+      "alias": "city",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "门店",
+      "type": "text",
+      "name": "_widget_1689742366984",
+      "visible": true,
+      "required": false,
+      "alias": "mendian",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "联系方式",
+      "type": "text",
+      "name": "_widget_1528117297611",
+      "visible": true,
+      "required": true,
+      "alias": "",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "经手人",
+      "type": "user",
+      "name": "_widget_1525926158471",
+      "visible": true,
+      "required": true,
+      "alias": "jingshouren",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "退货日期",
+      "type": "datetime",
+      "name": "_widget_1525926158499",
+      "visible": true,
+      "required": true,
+      "alias": "xiadanriqi",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "收货工厂",
+      "type": "text",
+      "name": "_widget_1590557123561",
+      "visible": true,
+      "required": false,
+      "alias": "warehouse",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "退货原因",
+      "type": "combo",
+      "name": "_widget_1528959642237",
+      "visible": true,
+      "required": true,
+      "alias": "",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "财务审核",
+      "type": "usergroup",
+      "name": "_widget_1594194801870",
+      "visible": true,
+      "required": true,
+      "alias": "",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "附加说明",
+      "type": "text",
+      "name": "_widget_1525926158422",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "内部说明",
+      "type": "text",
+      "name": "_widget_1674209609286",
+      "visible": true,
+      "required": false,
+      "alias": "neibushuoming",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "跟单组",
+      "type": "text",
+      "name": "_widget_1590641753557",
+      "visible": true,
+      "required": true,
+      "alias": "gendan",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "退货内容",
+      "type": "subform",
+      "name": "_widget_1525926430913",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 12
+    },
+    {
+      "label": "数量合计",
+      "type": "number",
+      "name": "_widget_1533893798654",
+      "visible": true,
+      "required": false,
+      "alias": "shuliangheji_sum",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "金额合计",
+      "type": "number",
+      "name": "_widget_1533893798667",
+      "visible": true,
+      "required": false,
+      "alias": "jinerheji_sum",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "制单人",
+      "type": "text",
+      "name": "_widget_1646024381127",
+      "visible": true,
+      "required": false,
+      "alias": "zhidanren",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "_编号",
+      "type": "number",
+      "name": "_widget_1564904525352",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "_累计退货",
+      "type": "number",
+      "name": "_widget_1564904525542",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 6
+    }
+  ],
+  "hiddenFields": [
+    {
+      "label": "_单位类型",
+      "type": "text",
+      "name": "_widget_1533885687556",
+      "visible": false,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "退单编号",
+      "type": "text",
+      "name": "_widget_1546677738384",
+      "visible": false,
+      "required": true,
+      "alias": "dingdanbianhao",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "联系地址",
+      "type": "address",
+      "name": "_widget_1546845609645",
+      "visible": false,
+      "required": true,
+      "alias": "address",
+      "description": "",
+      "lineWidth": 6
+    }
+  ],
+  "subforms": [],
+  "totalFields": 23
+}

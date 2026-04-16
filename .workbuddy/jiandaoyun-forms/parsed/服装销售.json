@@ -1,0 +1,785 @@
+{
+  "form": "服装销售",
+  "formId": "5b15398ea59e56633de2eb82",
+  "fields": [
+    {
+      "label": "订单编号",
+      "type": "combo",
+      "name": "_widget_1529056204097",
+      "visible": true,
+      "required": true,
+      "alias": "dingdanbianhao",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "销售单编号",
+      "type": "text",
+      "name": "_widget_1532312586443",
+      "visible": true,
+      "required": false,
+      "alias": "xiaoshoudanbiaohao",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "购买单位",
+      "type": "text",
+      "name": "_widget_1529376685621",
+      "visible": true,
+      "required": false,
+      "alias": "name",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "销售编号",
+      "type": "text",
+      "name": "_widget_1548812314989",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "联系方式",
+      "type": "text",
+      "name": "_widget_1528117297611",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "联系地址",
+      "type": "address",
+      "name": "_widget_1532313821125",
+      "visible": true,
+      "required": false,
+      "alias": "address",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "销售日期",
+      "type": "datetime",
+      "name": "_widget_1525926158499",
+      "visible": true,
+      "required": true,
+      "alias": "xiadanriqi",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "_销售日期",
+      "type": "text",
+      "name": "_widget_1660615466149",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "经手人",
+      "type": "user",
+      "name": "_widget_1525926158471",
+      "visible": true,
+      "required": true,
+      "alias": "jingshouren",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "品牌",
+      "type": "text",
+      "name": "_widget_1528391282904",
+      "visible": true,
+      "required": true,
+      "alias": "pinpai",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "销售工厂",
+      "type": "text",
+      "name": "_widget_1590556177576",
+      "visible": true,
+      "required": false,
+      "alias": "warehouse",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "物流方式",
+      "type": "combo",
+      "name": "_widget_1533876886168",
+      "visible": true,
+      "required": true,
+      "alias": "",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "附加说明",
+      "type": "text",
+      "name": "_widget_1525926158422",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "门店",
+      "type": "text",
+      "name": "_widget_1689742091359",
+      "visible": true,
+      "required": false,
+      "alias": "mendian",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "内部说明",
+      "type": "text",
+      "name": "_widget_1562161709495",
+      "visible": true,
+      "required": false,
+      "alias": "neibushuoming",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "物流回单",
+      "type": "image",
+      "name": "_widget_1555252499896",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "跟单组",
+      "type": "text",
+      "name": "_widget_1590641698010",
+      "visible": true,
+      "required": true,
+      "alias": "gendan",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "_销售单标题",
+      "type": "text",
+      "name": "_widget_1691042513543",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "城市",
+      "type": "text",
+      "name": "_widget_1649208057887",
+      "visible": true,
+      "required": true,
+      "alias": "city",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "累计金额",
+      "type": "number",
+      "name": "_widget_1537517982292",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "数量合计",
+      "type": "number",
+      "name": "_widget_1534898083371",
+      "visible": true,
+      "required": false,
+      "alias": "shuliangheji_sum",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "金额合计",
+      "type": "number",
+      "name": "_widget_1534898083387",
+      "visible": true,
+      "required": false,
+      "alias": "jinerheji_sum",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "利润合计",
+      "type": "number",
+      "name": "_widget_1736039857475",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "制单人",
+      "type": "text",
+      "name": "_widget_1646024323895",
+      "visible": true,
+      "required": false,
+      "alias": "zhidanren",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "_名称缩写",
+      "type": "text",
+      "name": "_widget_1548811848115",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "_是否完成订单",
+      "type": "number",
+      "name": "_widget_1567751363397",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "_编号",
+      "type": "number",
+      "name": "_widget_1564904441249",
+      "visible": true,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 6
+    }
+  ],
+  "hiddenFields": [
+    {
+      "label": "完成判断",
+      "type": "number",
+      "name": "_widget_1532332701031",
+      "visible": false,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "收款金额",
+      "type": "number",
+      "name": "_widget_1537517982260",
+      "visible": false,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 6
+    },
+    {
+      "label": "_订单完成判断",
+      "type": "number",
+      "name": "_widget_1532332700161",
+      "visible": false,
+      "required": false,
+      "alias": "",
+      "description": "",
+      "lineWidth": 6
+    }
+  ],
+  "subforms": [
+    {
+      "label": "服装销售",
+      "name": "_widget_1525926430913",
+      "subFields": [
+        {
+          "label": "销售货号",
+          "type": "combo",
+          "name": "_widget_1529040534678",
+          "visible": true,
+          "required": true,
+          "alias": "xiaoshouhuohao",
+          "description": ""
+        },
+        {
+          "label": "颜色",
+          "type": "combo",
+          "name": "_widget_1525926431152",
+          "visible": true,
+          "required": true,
+          "alias": "yanse",
+          "description": ""
+        },
+        {
+          "label": "备注",
+          "type": "text",
+          "name": "_widget_1537497113791",
+          "visible": true,
+          "required": false,
+          "alias": "",
+          "description": ""
+        },
+        {
+          "label": "170/48参考",
+          "type": "number",
+          "name": "_widget_1525926431193",
+          "visible": false,
+          "required": true,
+          "alias": "",
+          "description": ""
+        },
+        {
+          "label": "170/48",
+          "type": "number",
+          "name": "_widget_1532326316398",
+          "visible": true,
+          "required": true,
+          "alias": "m48",
+          "description": ""
+        },
+        {
+          "label": "170/48实际",
+          "type": "number",
+          "name": "_widget_1532313822460",
+          "visible": false,
+          "required": true,
+          "alias": "",
+          "description": ""
+        },
+        {
+          "label": "170/48取消",
+          "type": "number",
+          "name": "_widget_1562913545514",
+          "visible": false,
+          "required": true,
+          "alias": "q48",
+          "description": ""
+        },
+        {
+          "label": "175/50参考",
+          "type": "number",
+          "name": "_widget_1525926431195",
+          "visible": false,
+          "required": true,
+          "alias": "",
+          "description": ""
+        },
+        {
+          "label": "175/50",
+          "type": "number",
+          "name": "_widget_1532326316439",
+          "visible": true,
+          "required": true,
+          "alias": "m50",
+          "description": ""
+        },
+        {
+          "label": "175/50实际",
+          "type": "number",
+          "name": "_widget_1532313822489",
+          "visible": false,
+          "required": true,
+          "alias": "",
+          "description": ""
+        },
+        {
+          "label": "175/50取消",
+          "type": "number",
+          "name": "_widget_1562913545668",
+          "visible": false,
+          "required": true,
+          "alias": "q50",
+          "description": ""
+        },
+        {
+          "label": "180/52参考",
+          "type": "number",
+          "name": "_widget_1525926431197",
+          "visible": true,
+          "required": true,
+          "alias": "",
+          "description": ""
+        },
+        {
+          "label": "180/52",
+          "type": "number",
+          "name": "_widget_1532326316481",
+          "visible": true,
+          "required": true,
+          "alias": "m52",
+          "description": ""
+        },
+        {
+          "label": "180/52实际",
+          "type": "number",
+          "name": "_widget_1532313822519",
+          "visible": true,
+          "required": true,
+          "alias": "",
+          "description": ""
+        },
+        {
+          "label": "180/52取消",
+          "type": "number",
+          "name": "_widget_1562913545833",
+          "visible": true,
+          "required": true,
+          "alias": "q52",
+          "description": ""
+        },
+        {
+          "label": "185/54参考",
+          "type": "number",
+          "name": "_widget_1525926431199",
+          "visible": false,
+          "required": true,
+          "alias": "",
+          "description": ""
+        },
+        {
+          "label": "185/54",
+          "type": "number",
+          "name": "_widget_1532326316524",
+          "visible": true,
+          "required": true,
+          "alias": "m54",
+          "description": ""
+        },
+        {
+          "label": "185/54实际",
+          "type": "number",
+          "name": "_widget_1532313822550",
+          "visible": false,
+          "required": true,
+          "alias": "",
+          "description": ""
+        },
+        {
+          "label": "185/54取消",
+          "type": "number",
+          "name": "_widget_1562913545979",
+          "visible": false,
+          "required": true,
+          "alias": "q54",
+          "description": ""
+        },
+        {
+          "label": "190/56参考",
+          "type": "number",
+          "name": "_widget_1525926431201",
+          "visible": false,
+          "required": true,
+          "alias": "",
+          "description": ""
+        },
+        {
+          "label": "190/56",
+          "type": "number",
+          "name": "_widget_1532326316568",
+          "visible": true,
+          "required": true,
+          "alias": "m56",
+          "description": ""
+        },
+        {
+          "label": "190/56实际",
+          "type": "number",
+          "name": "_widget_1532313822582",
+          "visible": false,
+          "required": true,
+          "alias": "",
+          "description": ""
+        },
+        {
+          "label": "190/56取消",
+          "type": "number",
+          "name": "_widget_1562913546148",
+          "visible": false,
+          "required": true,
+          "alias": "q56",
+          "description": ""
+        },
+        {
+          "label": "195/58参考",
+          "type": "number",
+          "name": "_widget_1525926431293",
+          "visible": false,
+          "required": true,
+          "alias": "",
+          "description": ""
+        },
+        {
+          "label": "195/58",
+          "type": "number",
+          "name": "_widget_1532326316624",
+          "visible": true,
+          "required": true,
+          "alias": "m58",
+          "description": ""
+        },
+        {
+          "label": "195/58实际",
+          "type": "number",
+          "name": "_widget_1532313822615",
+          "visible": false,
+          "required": true,
+          "alias": "",
+          "description": ""
+        },
+        {
+          "label": "195/58取消",
+          "type": "number",
+          "name": "_widget_1562913546299",
+          "visible": false,
+          "required": true,
+          "alias": "q58",
+          "description": ""
+        },
+        {
+          "label": "单价",
+          "type": "number",
+          "name": "_widget_1525926431542",
+          "visible": true,
+          "required": true,
+          "alias": "danjia",
+          "description": ""
+        },
+        {
+          "label": "尺寸合计",
+          "type": "number",
+          "name": "_widget_1529045883083",
+          "visible": true,
+          "required": true,
+          "alias": "shuliangheji",
+          "description": ""
+        },
+        {
+          "label": "实际合计",
+          "type": "number",
+          "name": "_widget_1562916666517",
+          "visible": true,
+          "required": true,
+          "alias": "",
+          "description": ""
+        },
+        {
+          "label": "取消合计",
+          "type": "number",
+          "name": "_widget_1562915089444",
+          "visible": true,
+          "required": true,
+          "alias": "qshuliangheji",
+          "description": ""
+        },
+        {
+          "label": "金额",
+          "type": "number",
+          "name": "_widget_1525926431562",
+          "visible": true,
+          "required": true,
+          "alias": "jinerheji",
+          "description": ""
+        },
+        {
+          "label": "取消金额",
+          "type": "number",
+          "name": "_widget_1599224380317",
+          "visible": true,
+          "required": true,
+          "alias": "qjinerheji",
+          "description": ""
+        },
+        {
+          "label": "剩余未发订单是否保存",
+          "type": "radiogroup",
+          "name": "_widget_1528167999821",
+          "visible": true,
+          "required": true,
+          "alias": "",
+          "description": ""
+        },
+        {
+          "label": "状态",
+          "type": "combo",
+          "name": "_widget_1528167999966",
+          "visible": true,
+          "required": true,
+          "alias": "",
+          "description": ""
+        },
+        {
+          "label": "款号2",
+          "type": "text",
+          "name": "_widget_1534323361228",
+          "visible": false,
+          "required": false,
+          "alias": "kuanhao2",
+          "description": ""
+        },
+        {
+          "label": "_聚合指标",
+          "type": "number",
+          "name": "_widget_1529376685012",
+          "visible": false,
+          "required": true,
+          "alias": "",
+          "description": ""
+        },
+        {
+          "label": "_完成判断",
+          "type": "number",
+          "name": "_widget_1532332700595",
+          "visible": false,
+          "required": true,
+          "alias": "",
+          "description": ""
+        },
+        {
+          "label": "_成衣进货价",
+          "type": "number",
+          "name": "_widget_1566451393871",
+          "visible": true,
+          "required": false,
+          "alias": "",
+          "description": ""
+        },
+        {
+          "label": "_成衣供应商",
+          "type": "text",
+          "name": "_widget_1564280474477",
+          "visible": false,
+          "required": false,
+          "alias": "",
+          "description": ""
+        },
+        {
+          "label": "_订单编号",
+          "type": "text",
+          "name": "_widget_1545874770701",
+          "visible": true,
+          "required": false,
+          "alias": "",
+          "description": ""
+        },
+        {
+          "label": "_单位名称+销售货号+颜色",
+          "type": "text",
+          "name": "_widget_1562210078845",
+          "visible": true,
+          "required": false,
+          "alias": "",
+          "description": ""
+        },
+        {
+          "label": "_单位名称+款号+颜色",
+          "type": "text",
+          "name": "_widget_1566613012812",
+          "visible": true,
+          "required": false,
+          "alias": "",
+          "description": ""
+        },
+        {
+          "label": "_通用指标",
+          "type": "text",
+          "name": "_widget_1566822866812",
+          "visible": true,
+          "required": false,
+          "alias": "",
+          "description": ""
+        },
+        {
+          "label": "_销售货号+颜色+订单编号",
+          "type": "text",
+          "name": "_widget_1567754800869",
+          "visible": false,
+          "required": false,
+          "alias": "xshh_ys_ddbh",
+          "description": ""
+        },
+        {
+          "label": "_款号+颜色",
+          "type": "text",
+          "name": "_widget_1566451394175",
+          "visible": true,
+          "required": false,
+          "alias": "",
+          "description": ""
+        },
+        {
+          "label": "_款式类型",
+          "type": "text",
+          "name": "_widget_1564805369131",
+          "visible": true,
+          "required": false,
+          "alias": "kuanshileixing",
+          "description": ""
+        },
+        {
+          "label": "_季节",
+          "type": "text",
+          "name": "_widget_1600667578812",
+          "visible": true,
+          "required": false,
+          "alias": "jijie",
+          "description": ""
+        },
+        {
+          "label": "_年份-季节",
+          "type": "text",
+          "name": "_widget_1642247621285",
+          "visible": true,
+          "required": false,
+          "alias": "year_jijie",
+          "description": ""
+        },
+        {
+          "label": "成本",
+          "type": "number",
+          "name": "_widget_1736039670778",
+          "visible": true,
+          "required": false,
+          "alias": "",
+          "description": ""
+        },
+        {
+          "label": "成本合计",
+          "type": "number",
+          "name": "_widget_1736039670779",
+          "visible": true,
+          "required": false,
+          "alias": "",
+          "description": ""
+        },
+        {
+          "label": "利润合计",
+          "type": "number",
+          "name": "_widget_1736039670780",
+          "visible": true,
+          "required": false,
+          "alias": "",
+          "description": ""
+        }
+      ]
+    }
+  ],
+  "totalFields": 30
+}

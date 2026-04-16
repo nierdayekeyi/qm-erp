@@ -1,0 +1,11 @@
+{
+  "name": "费用账本-schema",
+  "fields": [],
+  "raw_key": [
+    "_id",
+    "appId",
+    "entryId",
+    "name",
+    "content"
+  ]
+}

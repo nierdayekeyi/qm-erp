@@ -1,0 +1,11 @@
+{
+  "name": "成分管理",
+  "fields": [
+    {
+      "label": "成分名称",
+      "type": "text",
+      "required": true
+    }
+  ],
+  "count": 1
+}

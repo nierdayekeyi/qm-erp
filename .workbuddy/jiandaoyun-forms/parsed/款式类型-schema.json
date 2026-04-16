@@ -1,0 +1,11 @@
+{
+  "name": "款式类型-schema",
+  "fields": [],
+  "raw_key": [
+    "_id",
+    "appId",
+    "entryId",
+    "name",
+    "content"
+  ]
+}

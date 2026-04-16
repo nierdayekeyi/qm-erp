@@ -1,0 +1,11 @@
+{
+  "name": "款式类型",
+  "fields": [
+    {
+      "label": "款式类型",
+      "type": "text",
+      "required": true
+    }
+  ],
+  "count": 1
+}

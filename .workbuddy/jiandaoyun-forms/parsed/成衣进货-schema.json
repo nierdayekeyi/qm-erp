@@ -1,0 +1,11 @@
+{
+  "name": "成衣进货-schema",
+  "fields": [],
+  "raw_key": [
+    "_id",
+    "appId",
+    "entryId",
+    "name",
+    "content"
+  ]
+}

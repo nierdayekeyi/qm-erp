@@ -1,0 +1,950 @@
+{
+  "_id": "69b9093270ed57cfc8a43217",
+  "appId": "69b9093170ed57cfc8a431cf",
+  "entryId": "5b22142b94c3b92dbfd9abb0",
+  "name": "成衣进货",
+  "content": {
+    "items": [
+      {
+        "description": null,
+        "label": "_单位类型",
+        "labelHidden": false,
+        "lineWidth": 6,
+        "widget": {
+          "visible": false,
+          "enable": true,
+          "allowBlank": true,
+          "type": "text",
+          "widgetName": "_widget_1529397727777",
+          "noRepeat": false,
+          "value": "成衣供应商"
+        }
+      },
+      {
+        "description": null,
+        "label": "成衣供应商",
+        "labelHidden": false,
+        "lineWidth": 6,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "combo",
+          "widgetName": "_widget_1533886318359",
+          "colorEnable": false,
+          "async": {
+            "data": {
+              "field": "_widget_1518269700114",
+              "formId": "5a7ebaec7a0222283c2c5eb6"
+            }
+          },
+          "rely": {
+            "widgets": [
+              "_widget_1529397727777"
+            ],
+            "ref": {
+              "formId": "5a7ebaec7a0222283c2c5eb6",
+              "field": "_widget_1528117185067"
+            },
+            "data": {
+              "formId": "5a7ebaec7a0222283c2c5eb6",
+              "field": "_widget_1518269700114"
+            },
+            "filter": {
+              "cond": [
+                {
+                  "mode": "depend",
+                  "field": "_widget_1528117185067",
+                  "type": "text",
+                  "method": "eq",
+                  "depend": {
+                    "field": "_widget_1529397727777"
+                  },
+                  "entryId": "5a7ebaec7a0222283c2c5eb6"
+                }
+              ],
+              "rel": "and"
+            }
+          }
+        }
+      },
+      {
+        "description": "",
+        "label": "进货编号",
+        "labelHidden": false,
+        "lineWidth": 6,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "text",
+          "widgetName": "_widget_1529034078608",
+          "noRepeat": false,
+          "value": null,
+          "rely": {
+            "formula": {
+              "formula": "\"JHBH\"+RIGHT(\"0000\"+TEXT(VALUE(RIGHT(MAPX(\"last\",$_widget_1529034078386#,$_widget_1529034078386#5b22142b94c3b92dbfd9abb0,$_widget_1529034078608#5b22142b94c3b92dbfd9abb0),3))+1),3)",
+              "text": "公式",
+              "type": "formula"
+            },
+            "widgets": [
+              "_widget_1529034078386"
+            ]
+          }
+        }
+      },
+      {
+        "description": null,
+        "label": "仓库区",
+        "labelHidden": false,
+        "lineWidth": 6,
+        "widget": {
+          "visible": true,
+          "enable": false,
+          "allowBlank": false,
+          "type": "text",
+          "widgetName": "_widget_1565073509583",
+          "value": null,
+          "rely": {
+            "widgets": [],
+            "formula": {
+              "type": "formula",
+              "text": "公式",
+              "formula": "MAPX(\"first\",GETUSERNAME(),$_widget_1520040029766#5a938d059430cb0dc10dea4f,$_widget_1566095127921#5a938d059430cb0dc10dea4f)"
+            }
+          }
+        }
+      },
+      {
+        "description": "",
+        "label": "加工厂",
+        "labelHidden": false,
+        "lineWidth": 6,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "combo",
+          "widgetName": "_widget_1646701805860",
+          "colorEnable": false,
+          "items": [
+            {
+              "text": "酷玛尼",
+              "value": "酷玛尼"
+            },
+            {
+              "text": "淇源",
+              "value": "淇源"
+            },
+            {
+              "text": "瑞安",
+              "value": "瑞安"
+            }
+          ]
+        }
+      },
+      {
+        "description": null,
+        "label": "_编号",
+        "labelHidden": false,
+        "lineWidth": 6,
+        "widget": {
+          "visible": false,
+          "enable": true,
+          "allowBlank": true,
+          "type": "text",
+          "widgetName": "_widget_1529034078386",
+          "noRepeat": false,
+          "value": "1"
+        }
+      },
+      {
+        "description": "",
+        "label": "联系方式",
+        "labelHidden": false,
+        "lineWidth": 6,
+        "widget": {
+          "visible": true,
+          "enable": false,
+          "allowBlank": true,
+          "type": "text",
+          "widgetName": "_widget_1528117297611",
+          "noRepeat": false,
+          "value": null,
+          "rely": {
+            "data": {
+              "field": "_widget_1528966497195",
+              "formId": "5a7ebaec7a0222283c2c5eb6"
+            },
+            "ref": {
+              "field": "_widget_1518269700114",
+              "formId": "5a7ebaec7a0222283c2c5eb6"
+            },
+            "widgets": [
+              "_widget_1533886318359"
+            ],
+            "filter": {
+              "cond": [
+                {
+                  "mode": "depend",
+                  "field": "_widget_1528117185067",
+                  "type": "text",
+                  "method": "eq",
+                  "depend": {
+                    "field": "_widget_1529397727777"
+                  },
+                  "entryId": "5a7ebaec7a0222283c2c5eb6"
+                },
+                {
+                  "mode": "depend",
+                  "field": "_widget_1518269700114",
+                  "type": "text",
+                  "method": "eq",
+                  "depend": {
+                    "field": "_widget_1533886318359"
+                  },
+                  "entryId": "5a7ebaec7a0222283c2c5eb6"
+                }
+              ],
+              "rel": "and"
+            }
+          }
+        }
+      },
+      {
+        "description": "",
+        "label": "经手人",
+        "labelHidden": false,
+        "lineWidth": 6,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "user",
+          "widgetName": "_widget_1525926158471",
+          "value": {
+            "_id": "100000000000000000000001",
+            "nickname": "当前用户"
+          },
+          "noRepeat": false,
+          "limit": {
+            "hasCurrentUser": true
+          },
+          "valueOption": 0
+        }
+      },
+      {
+        "description": "",
+        "label": "收货日期",
+        "labelHidden": false,
+        "lineWidth": 6,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "datetime",
+          "widgetName": "_widget_1525926158499",
+          "format": "yyyy-MM-dd"
+        }
+      },
+      {
+        "description": "",
+        "label": "附加说明",
+        "labelHidden": false,
+        "lineWidth": 6,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": true,
+          "type": "text",
+          "widgetName": "_widget_1525926158422",
+          "noRepeat": false
+        }
+      },
+      {
+        "description": "",
+        "label": "成衣进货",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": true,
+          "type": "subform",
+          "widgetName": "_widget_1525926430913",
+          "subform_create": true,
+          "subform_insert": false,
+          "subform_edit": true,
+          "subform_delete": true,
+          "pc_sticky_column": {
+            "enable": false,
+            "limit": 1
+          },
+          "mobile_sticky_column": {
+            "enable": false,
+            "limit": 1
+          },
+          "mobile_view_style": "vertical",
+          "items": [
+            {
+              "label": "款号",
+              "labelHidden": false,
+              "widget": {
+                "visible": true,
+                "enable": true,
+                "type": "combo",
+                "widgetName": "_widget_1529040416937",
+                "fieldWidth": "half",
+                "colorEnable": false,
+                "async": {
+                  "data": {
+                    "field": "_widget_1528444555273",
+                    "formId": "5b1de62a68b6b56f0425878e"
+                  }
+                },
+                "rely": {
+                  "widgets": [
+                    "_widget_1533886318359"
+                  ],
+                  "ref": {
+                    "formId": "5b1de62a68b6b56f0425878e",
+                    "field": "_widget_1545376186272"
+                  },
+                  "data": {
+                    "formId": "5b1de62a68b6b56f0425878e",
+                    "field": "_widget_1528444555273"
+                  },
+                  "filter": {
+                    "cond": [
+                      {
+                        "mode": "depend",
+                        "field": "_widget_1545376186272",
+                        "type": "text",
+                        "method": "eq",
+                        "depend": {
+                          "field": "_widget_1533886318359"
+                        },
+                        "entryId": "5b1de62a68b6b56f0425878e"
+                      }
+                    ],
+                    "rel": "and"
+                  }
+                }
+              }
+            },
+            {
+              "label": "颜色",
+              "labelHidden": false,
+              "widget": {
+                "visible": true,
+                "enable": true,
+                "type": "combo",
+                "widgetName": "_widget_1525926431152",
+                "fieldWidth": "half",
+                "colorEnable": false,
+                "async": {
+                  "data": {
+                    "field": "_widget_1531986359078",
+                    "formId": "5b1de8ef68b6b56f0425ae13"
+                  }
+                },
+                "rely": {
+                  "data": {
+                    "field": "_widget_1531986359078",
+                    "formId": "5b1de8ef68b6b56f0425ae13"
+                  },
+                  "ref": {
+                    "field": "_widget_1531986359081",
+                    "formId": "5b1de8ef68b6b56f0425ae13"
+                  },
+                  "widgets": [
+                    "_widget_1525926430913._widget_1533886384316"
+                  ],
+                  "filter": {
+                    "cond": [
+                      {
+                        "mode": "depend",
+                        "field": "_widget_1531986359081",
+                        "type": "text",
+                        "method": "eq",
+                        "depend": {
+                          "subform": "_widget_1525926430913",
+                          "subField": "_widget_1533886384316"
+                        },
+                        "entryId": "5b1de8ef68b6b56f0425ae13"
+                      }
+                    ],
+                    "rel": "and"
+                  }
+                }
+              }
+            },
+            {
+              "label": "170/48",
+              "labelHidden": false,
+              "widget": {
+                "visible": true,
+                "enable": true,
+                "type": "number",
+                "widgetName": "_widget_1525926431193",
+                "fieldWidth": "half",
+                "displayMode": "number"
+              }
+            },
+            {
+              "label": "175/50",
+              "labelHidden": false,
+              "widget": {
+                "visible": true,
+                "enable": true,
+                "type": "number",
+                "widgetName": "_widget_1525926431195",
+                "fieldWidth": "half",
+                "displayMode": "number"
+              }
+            },
+            {
+              "label": "180/52",
+              "labelHidden": false,
+              "widget": {
+                "visible": true,
+                "enable": true,
+                "type": "number",
+                "widgetName": "_widget_1525926431197",
+                "fieldWidth": "half",
+                "displayMode": "number"
+              }
+            },
+            {
+              "label": "185/54",
+              "labelHidden": false,
+              "widget": {
+                "visible": true,
+                "enable": true,
+                "type": "number",
+                "widgetName": "_widget_1525926431199",
+                "fieldWidth": "half",
+                "displayMode": "number"
+              }
+            },
+            {
+              "label": "190/56",
+              "labelHidden": false,
+              "widget": {
+                "visible": true,
+                "enable": true,
+                "type": "number",
+                "widgetName": "_widget_1525926431201",
+                "fieldWidth": "half",
+                "displayMode": "number"
+              }
+            },
+            {
+              "label": "195/58",
+              "labelHidden": false,
+              "widget": {
+                "visible": true,
+                "enable": true,
+                "type": "number",
+                "widgetName": "_widget_1525926431293",
+                "fieldWidth": "half",
+                "displayMode": "number"
+              }
+            },
+            {
+              "label": "进货价",
+              "labelHidden": false,
+              "widget": {
+                "visible": true,
+                "enable": true,
+                "type": "number",
+                "widgetName": "_widget_1525926431542",
+                "displayMode": "number",
+                "value": null,
+                "rely": {
+                  "widgets": [
+                    "_widget_1525926430913._widget_1529040416937"
+                  ],
+                  "ref": {
+                    "formId": "5b28a2c66a8e296ec45f8098",
+                    "field": "_widget_1529389768132"
+                  },
+                  "data": {
+                    "formId": "5b28a2c66a8e296ec45f8098",
+                    "field": "_widget_1545377311620"
+                  },
+                  "filter": {
+                    "cond": [
+                      {
+                        "mode": "depend",
+                        "field": "_widget_1529389768132",
+                        "type": "text",
+                        "method": "eq",
+                        "depend": {
+                          "subform": "_widget_1525926430913",
+                          "subField": "_widget_1529040416937"
+                        },
+                        "entryId": "5b28a2c66a8e296ec45f8098"
+                      }
+                    ],
+                    "rel": "and"
+                  }
+                }
+              }
+            },
+            {
+              "label": "尺寸合计",
+              "labelHidden": false,
+              "widget": {
+                "visible": true,
+                "enable": true,
+                "type": "number",
+                "widgetName": "_widget_1529045820835",
+                "displayMode": "number",
+                "value": null,
+                "rely": {
+                  "widgets": [
+                    "_widget_1525926430913._widget_1525926431193",
+                    "_widget_1525926430913._widget_1525926431195",
+                    "_widget_1525926430913._widget_1525926431197",
+                    "_widget_1525926430913._widget_1525926431199",
+                    "_widget_1525926430913._widget_1525926431201",
+                    "_widget_1525926430913._widget_1525926431293"
+                  ],
+                  "formula": {
+                    "type": "formula",
+                    "text": "公式",
+                    "formula": "SUM($_widget_1525926430913._widget_1525926431193#,$_widget_1525926430913._widget_1525926431195#,$_widget_1525926430913._widget_1525926431197#,$_widget_1525926430913._widget_1525926431199#,$_widget_1525926430913._widget_1525926431201#,$_widget_1525926430913._widget_1525926431293#)"
+                  }
+                }
+              }
+            },
+            {
+              "label": "金额",
+              "labelHidden": false,
+              "widget": {
+                "visible": true,
+                "enable": true,
+                "type": "number",
+                "widgetName": "_widget_1525926431562",
+                "displayMode": "number",
+                "value": null,
+                "rely": {
+                  "formula": {
+                    "formula": "$_widget_1525926430913._widget_1525926431542#*$_widget_1525926430913._widget_1529045820835#",
+                    "text": "公式",
+                    "type": "formula"
+                  },
+                  "widgets": [
+                    "_widget_1525926430913._widget_1525926431542",
+                    "_widget_1525926430913._widget_1529045820835"
+                  ]
+                }
+              }
+            },
+            {
+              "label": "_款号+通用检测",
+              "labelHidden": false,
+              "widget": {
+                "visible": false,
+                "enable": true,
+                "allowBlank": true,
+                "type": "text",
+                "widgetName": "_widget_1533886384316",
+                "value": null,
+                "rely": {
+                  "formula": {
+                    "formula": "CONCATENATE($_widget_1525926430913._widget_1529040416937#,\"普通\")",
+                    "text": "公式",
+                    "type": "formula"
+                  },
+                  "widgets": [
+                    "_widget_1525926430913._widget_1529040416937"
+                  ]
+                }
+              }
+            },
+            {
+              "label": "_仓库+款号+颜色",
+              "labelHidden": false,
+              "widget": {
+                "visible": false,
+                "enable": true,
+                "allowBlank": true,
+                "type": "text",
+                "widgetName": "_widget_1565073649963",
+                "value": null,
+                "rely": {
+                  "widgets": [
+                    "_widget_1565073509583",
+                    "_widget_1525926430913._widget_1529040416937",
+                    "_widget_1525926430913._widget_1525926431152"
+                  ],
+                  "formula": {
+                    "type": "formula",
+                    "text": "公式",
+                    "formula": "CONCATENATE($_widget_1565073509583#,$_widget_1525926430913._widget_1529040416937#,$_widget_1525926430913._widget_1525926431152#)"
+                  }
+                }
+              }
+            },
+            {
+              "label": "_款式类型",
+              "labelHidden": false,
+              "widget": {
+                "visible": false,
+                "enable": false,
+                "allowBlank": true,
+                "type": "text",
+                "widgetName": "_widget_1566540397995",
+                "value": null,
+                "rely": {
+                  "widgets": [
+                    "_widget_1525926430913._widget_1529040416937"
+                  ],
+                  "ref": {
+                    "formId": "5b1de62a68b6b56f0425878e",
+                    "field": "_widget_1528444555273"
+                  },
+                  "data": {
+                    "formId": "5b1de62a68b6b56f0425878e",
+                    "field": "_widget_1566539801743"
+                  },
+                  "filter": {
+                    "cond": [
+                      {
+                        "mode": "depend",
+                        "field": "_widget_1545376186272",
+                        "type": "text",
+                        "method": "eq",
+                        "depend": {
+                          "field": "_widget_1533886318359"
+                        },
+                        "entryId": "5b1de62a68b6b56f0425878e"
+                      },
+                      {
+                        "mode": "depend",
+                        "field": "_widget_1528444555273",
+                        "type": "text",
+                        "method": "eq",
+                        "depend": {
+                          "subform": "_widget_1525926430913",
+                          "subField": "_widget_1529040416937"
+                        },
+                        "entryId": "5b1de62a68b6b56f0425878e"
+                      }
+                    ],
+                    "rel": "and"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "description": null,
+        "label": "合计数量",
+        "labelHidden": false,
+        "lineWidth": 6,
+        "widget": {
+          "visible": true,
+          "enable": false,
+          "allowBlank": true,
+          "type": "number",
+          "widgetName": "_widget_1533886384927",
+          "displayMode": "number",
+          "value": null,
+          "rely": {
+            "formula": {
+              "formula": "SUM($_widget_1525926430913._widget_1529045820835#)",
+              "text": "公式",
+              "type": "formula"
+            },
+            "widgets": [
+              "_widget_1525926430913._widget_1529045820835"
+            ]
+          }
+        }
+      },
+      {
+        "description": null,
+        "label": "合计金额",
+        "labelHidden": false,
+        "lineWidth": 6,
+        "widget": {
+          "visible": true,
+          "enable": false,
+          "allowBlank": true,
+          "type": "number",
+          "widgetName": "_widget_1533886384940",
+          "displayMode": "number",
+          "value": null,
+          "rely": {
+            "formula": {
+              "formula": "SUM($_widget_1525926430913._widget_1525926431562#)",
+              "text": "公式",
+              "type": "formula"
+            },
+            "widgets": [
+              "_widget_1525926430913._widget_1525926431562"
+            ]
+          }
+        }
+      }
+    ],
+    "type": "form",
+    "validators": [],
+    "submitRule": 3,
+    "widget_submit_rules": {},
+    "fieldShowRules": [],
+    "subformFieldShowRules": {},
+    "layout": "grid-2",
+    "field_layout": [
+      "_widget_1529397727777",
+      "_widget_1533886318359",
+      "_widget_1529034078608",
+      "_widget_1565073509583",
+      "_widget_1646701805860",
+      "_widget_1529034078386",
+      "_widget_1528117297611",
+      "_widget_1525926158471",
+      "_widget_1525926158499",
+      "_widget_1525926158422",
+      "_widget_1525926430913",
+      "_widget_1533886384927",
+      "_widget_1533886384940"
+    ],
+    "layout_fields": []
+  },
+  "attr": {
+    "showFields": [
+      "_widget_1525926430913._widget_1529040416937",
+      "_widget_1525926430913._widget_1525926431152",
+      "_widget_1525926430913._widget_1530259734242",
+      "_widget_1525926430913._widget_1530259734239",
+      "_widget_1525926430913._widget_1525926431173",
+      "_widget_1525926430913._widget_1525926431193",
+      "_widget_1525926430913._widget_1525926431195",
+      "_widget_1525926430913._widget_1525926431197",
+      "_widget_1525926430913._widget_1525926431199",
+      "_widget_1525926430913._widget_1525926431201",
+      "_widget_1525926430913._widget_1525926431293",
+      "_widget_1525926430913._widget_1525926431480",
+      "_widget_1525926430913._widget_1525926431482",
+      "_widget_1525926430913._widget_1530259734285",
+      "_widget_1525926430913._widget_1525926431542",
+      "_widget_1525926430913._widget_1529045820835",
+      "_widget_1525926430913._widget_1525926431562",
+      "_widget_1533886384927",
+      "_widget_1533886384940"
+    ],
+    "showFieldsMeta": {
+      "_widget_1525926431482": {
+        "width": 95
+      },
+      "_widget_1530259734285": {
+        "width": 88
+      },
+      "_widget_1525926431480": {
+        "width": 94
+      },
+      "_widget_1525926431293": {
+        "width": 83
+      },
+      "_widget_1525926431542": {
+        "width": 86
+      },
+      "_widget_1525926431199": {
+        "width": 83
+      },
+      "_widget_1525926431201": {
+        "width": 96
+      },
+      "_widget_1525926431197": {
+        "width": 81
+      },
+      "_widget_1525926431195": {
+        "width": 87
+      },
+      "_widget_1530259734239": {
+        "width": 79
+      },
+      "_widget_1525926431173": {
+        "width": 78
+      },
+      "_widget_1525926431193": {
+        "width": 78
+      },
+      "_widget_1525926431152": {
+        "width": 106
+      },
+      "_widget_1530259734242": {
+        "width": 108
+      }
+    },
+    "isPublic": false,
+    "hasExtParams": false,
+    "extParams": [],
+    "hasCoop": false,
+    "hasFlow": true,
+    "hasCache": false,
+    "flow": {
+      "designVer": [],
+      "flowVer": "1",
+      "verId": 1,
+      "versions": [
+        {
+          "ver": "1",
+          "theme": 1
+        }
+      ]
+    },
+    "parent": "5b6d41d456923108bedf774d",
+    "comment": {
+      "enable": true,
+      "channels": [
+        "site"
+      ]
+    },
+    "mobileLayout": {
+      "label": {
+        "layout": "vertical"
+      },
+      "description": {
+        "visible": true
+      }
+    },
+    "pcLayout": {
+      "label": {
+        "layout": "vertical"
+      },
+      "description": {
+        "visible": true
+      },
+      "input": {
+        "width": "normal"
+      }
+    },
+    "formEvents": [],
+    "submit_btn": {},
+    "draft_btn": {},
+    "maxWidgetCount": 500,
+    "isPublicData": false,
+    "publicOptAuth": {}
+  },
+  "is_system_form": false,
+  "dataPermOperations": [
+    {
+      "value": "flow_read",
+      "text": "查看"
+    },
+    {
+      "value": "flow_create",
+      "text": "添加"
+    },
+    {
+      "value": "flow_copy",
+      "text": "复制"
+    },
+    {
+      "value": "flow_update",
+      "text": "编辑"
+    },
+    {
+      "value": "flow_delete",
+      "text": "删除"
+    },
+    {
+      "value": "flow_transfer",
+      "text": "调整流程负责人"
+    },
+    {
+      "value": "flow_close",
+      "text": "结束流程"
+    },
+    {
+      "value": "flow_activate",
+      "text": "激活流程"
+    },
+    {
+      "value": "flow_batch_print",
+      "text": "批量打印"
+    },
+    {
+      "value": "flow_batch_update",
+      "text": "批量修改"
+    },
+    {
+      "value": "flow_export",
+      "text": "导出"
+    },
+    {
+      "value": "flow_import",
+      "text": "导入"
+    }
+  ],
+  "optAuthConfigPerm": {
+    "_widget_1529397727777": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1533886318359": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1529034078608": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1565073509583": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1646701805860": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1529034078386": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1528117297611": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1525926158471": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1525926158499": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1525926158422": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1525926430913": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1533886384927": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1533886384940": {
+      "visible": true,
+      "editable": true
+    }
+  },
+  "printList": [
+    {
+      "id": "system",
+      "name": "系统打印"
+    }
+  ],
+  "canSearchAllFields": true,
+  "relationshipList": [],
+  "syncFields": {}
+}

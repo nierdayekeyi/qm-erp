@@ -1,0 +1,41 @@
+{
+  "name": "月工资单",
+  "fields": [
+    {
+      "label": "姓名",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "工号",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "辅助（组别）",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "人数",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "手机",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "宿舍编号",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "本月工资",
+      "type": "number",
+      "required": false
+    }
+  ],
+  "count": 7
+}

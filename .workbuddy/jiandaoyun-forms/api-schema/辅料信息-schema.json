@@ -1,0 +1,479 @@
+{
+  "_id": "69b9093270ed57cfc8a43204",
+  "appId": "69b9093170ed57cfc8a431cf",
+  "entryId": "5b00e42222a016645ca107d6",
+  "name": "辅料信息",
+  "content": {
+    "items": [
+      {
+        "description": null,
+        "label": "_单位类型",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": false,
+          "enable": true,
+          "allowBlank": true,
+          "type": "text",
+          "widgetName": "_widget_1528709838998",
+          "noRepeat": false,
+          "value": "辅料供应商"
+        }
+      },
+      {
+        "description": null,
+        "label": "辅料名称",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "text",
+          "widgetName": "_widget_1518270151809",
+          "noRepeat": false
+        }
+      },
+      {
+        "description": null,
+        "label": "辅料供应商",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "combo",
+          "widgetName": "_widget_1532054086168",
+          "colorEnable": false,
+          "async": {
+            "data": {
+              "field": "_widget_1518269700114",
+              "formId": "5a7ebaec7a0222283c2c5eb6"
+            }
+          },
+          "rely": {
+            "data": {
+              "field": "_widget_1518269700114",
+              "formId": "5a7ebaec7a0222283c2c5eb6"
+            },
+            "ref": {
+              "field": "_widget_1528117185067",
+              "formId": "5a7ebaec7a0222283c2c5eb6"
+            },
+            "widgets": [
+              "_widget_1528709838998"
+            ],
+            "filter": {
+              "cond": [
+                {
+                  "mode": "depend",
+                  "field": "_widget_1528117185067",
+                  "type": "text",
+                  "method": "eq",
+                  "depend": {
+                    "field": "_widget_1528709838998"
+                  },
+                  "entryId": "5a7ebaec7a0222283c2c5eb6"
+                }
+              ],
+              "rel": "and"
+            }
+          }
+        }
+      },
+      {
+        "description": "",
+        "label": "辅料样图",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": true,
+          "type": "image",
+          "widgetName": "_widget_1714116184031",
+          "maxFileCount": 10,
+          "compressed": false,
+          "onlyCamera": false,
+          "watermark": false
+        }
+      },
+      {
+        "description": null,
+        "label": "_辅料名称+辅料供应商",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": true,
+          "type": "text",
+          "widgetName": "_widget_1532054463245",
+          "value": null,
+          "rely": {
+            "widgets": [
+              "_widget_1518270151809",
+              "_widget_1532054086168"
+            ],
+            "formula": {
+              "type": "formula",
+              "text": "公式",
+              "formula": "CONCATENATE($_widget_1518270151809#,$_widget_1532054086168#)"
+            }
+          }
+        }
+      },
+      {
+        "description": null,
+        "label": "辅料明细",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": true,
+          "type": "subform",
+          "widgetName": "_widget_1520134018710",
+          "subform_create": true,
+          "subform_insert": false,
+          "subform_edit": true,
+          "subform_delete": true,
+          "pc_sticky_column": {
+            "enable": false,
+            "limit": 1
+          },
+          "mobile_sticky_column": {
+            "enable": false,
+            "limit": 1
+          },
+          "mobile_view_style": "vertical",
+          "items": [
+            {
+              "label": "颜色",
+              "labelHidden": false,
+              "widget": {
+                "visible": true,
+                "enable": true,
+                "allowBlank": false,
+                "type": "combo",
+                "widgetName": "_widget_1520134018721",
+                "fieldWidth": "normal",
+                "colorEnable": false,
+                "async": {
+                  "data": {
+                    "field": "_widget_1519655074658",
+                    "formId": "5a938c3dbacba0795759ccbc"
+                  }
+                },
+                "rely": null
+              }
+            },
+            {
+              "label": "尺码",
+              "labelHidden": false,
+              "widget": {
+                "visible": true,
+                "enable": true,
+                "allowBlank": true,
+                "type": "combo",
+                "widgetName": "_widget_1714115883590",
+                "fieldWidth": "half",
+                "colorEnable": false,
+                "items": [
+                  {
+                    "value": "通用",
+                    "text": "通用",
+                    "color": "#C643E0"
+                  },
+                  {
+                    "value": "48码",
+                    "text": "48码"
+                  },
+                  {
+                    "value": "50码",
+                    "text": "50码"
+                  },
+                  {
+                    "value": "52码",
+                    "text": "52码"
+                  },
+                  {
+                    "value": "54码",
+                    "text": "54码",
+                    "color": "#A2C204"
+                  },
+                  {
+                    "value": "56码",
+                    "text": "56码",
+                    "color": "#00AED1"
+                  },
+                  {
+                    "value": "58码",
+                    "text": "58码",
+                    "color": "#5865F5"
+                  },
+                  {
+                    "value": "大码",
+                    "text": "大码",
+                    "color": "#F0437D"
+                  },
+                  {
+                    "value": "中码",
+                    "text": "中码",
+                    "color": "#D6C504"
+                  },
+                  {
+                    "value": "小码",
+                    "text": "小码",
+                    "color": "#FA8118"
+                  }
+                ]
+              }
+            },
+            {
+              "label": "规格",
+              "labelHidden": false,
+              "widget": {
+                "visible": true,
+                "enable": true,
+                "allowBlank": true,
+                "type": "text",
+                "widgetName": "_widget_1714115883589"
+              }
+            },
+            {
+              "label": "单位",
+              "labelHidden": false,
+              "widget": {
+                "visible": true,
+                "enable": true,
+                "allowBlank": true,
+                "type": "combo",
+                "widgetName": "_widget_1714116221481",
+                "fieldWidth": "half",
+                "colorEnable": false,
+                "async": {
+                  "data": {
+                    "formId": "5a7ef5e9b421f56a1f62ee6d",
+                    "field": "_widget_1518269931737"
+                  }
+                },
+                "rely": null,
+                "linkFilter": [],
+                "linkFilterRel": "and"
+              }
+            },
+            {
+              "label": "_聚合指标",
+              "labelHidden": false,
+              "widget": {
+                "visible": false,
+                "enable": true,
+                "type": "number",
+                "widgetName": "_widget_1528770408602",
+                "displayMode": "number",
+                "value": 1
+              }
+            },
+            {
+              "label": "备注",
+              "labelHidden": false,
+              "widget": {
+                "visible": true,
+                "enable": true,
+                "allowBlank": true,
+                "type": "text",
+                "widgetName": "_widget_1714117262128",
+                "fieldWidth": "twice"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "description": null,
+        "label": "备注说明",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": true,
+          "type": "text",
+          "widgetName": "_widget_1528708653157",
+          "noRepeat": false
+        }
+      }
+    ],
+    "type": "form",
+    "layout_fields": [],
+    "field_layout": [
+      "_widget_1528709838998",
+      "_widget_1518270151809",
+      "_widget_1532054086168",
+      "_widget_1714116184031",
+      "_widget_1532054463245",
+      "_widget_1520134018710",
+      "_widget_1528708653157"
+    ],
+    "validators": [],
+    "submitRule": 3,
+    "widget_submit_rules": {},
+    "fieldShowRules": [],
+    "subformFieldShowRules": {},
+    "layout": "normal"
+  },
+  "attr": {
+    "showFieldsMeta": {
+      "_widget_1518270151809": {
+        "width": 204
+      }
+    },
+    "isPublic": false,
+    "hasExtParams": false,
+    "extParams": [],
+    "hasCoop": false,
+    "hasFlow": true,
+    "hasCache": false,
+    "flow": {
+      "designVer": [],
+      "flowVer": "1",
+      "verId": 1,
+      "versions": [
+        {
+          "ver": "1",
+          "theme": 1
+        }
+      ]
+    },
+    "parent": "5a994285a760e726a0dae4ff",
+    "comment": {
+      "enable": false,
+      "channels": [
+        "site"
+      ]
+    },
+    "mobileLayout": {
+      "label": {
+        "layout": "vertical"
+      },
+      "description": {
+        "visible": true
+      }
+    },
+    "pcLayout": {
+      "label": {
+        "layout": "vertical"
+      },
+      "description": {
+        "visible": true
+      },
+      "input": {
+        "width": "normal"
+      }
+    },
+    "formEvents": [],
+    "submit_btn": {},
+    "draft_btn": {},
+    "maxWidgetCount": 500,
+    "isPublicData": false,
+    "publicOptAuth": {}
+  },
+  "is_system_form": false,
+  "dataPermOperations": [
+    {
+      "value": "flow_read",
+      "text": "查看"
+    },
+    {
+      "value": "flow_create",
+      "text": "添加"
+    },
+    {
+      "value": "flow_copy",
+      "text": "复制"
+    },
+    {
+      "value": "flow_update",
+      "text": "编辑"
+    },
+    {
+      "value": "flow_delete",
+      "text": "删除"
+    },
+    {
+      "value": "flow_transfer",
+      "text": "调整流程负责人"
+    },
+    {
+      "value": "flow_close",
+      "text": "结束流程"
+    },
+    {
+      "value": "flow_activate",
+      "text": "激活流程"
+    },
+    {
+      "value": "flow_batch_print",
+      "text": "批量打印"
+    },
+    {
+      "value": "flow_batch_update",
+      "text": "批量修改"
+    },
+    {
+      "value": "flow_export",
+      "text": "导出"
+    },
+    {
+      "value": "flow_import",
+      "text": "导入"
+    }
+  ],
+  "optAuthConfigPerm": {
+    "_widget_1528709838998": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1518270151809": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1532054086168": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1714116184031": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1532054463245": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1520134018710": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1528708653157": {
+      "visible": true,
+      "editable": true
+    }
+  },
+  "printList": [
+    {
+      "id": "20180716135206097",
+      "name": "辅料信息模板",
+      "type": "table",
+      "seq": 12288
+    },
+    {
+      "id": "system",
+      "name": "系统打印"
+    }
+  ],
+  "canSearchAllFields": true,
+  "relationshipList": [],
+  "syncFields": {}
+}

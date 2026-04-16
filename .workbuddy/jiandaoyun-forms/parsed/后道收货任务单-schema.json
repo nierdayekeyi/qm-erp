@@ -1,0 +1,11 @@
+{
+  "name": "后道收货任务单-schema",
+  "fields": [],
+  "raw_key": [
+    "_id",
+    "appId",
+    "entryId",
+    "name",
+    "content"
+  ]
+}

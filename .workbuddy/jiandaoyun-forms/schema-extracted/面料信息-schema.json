@@ -1,0 +1,46 @@
+{
+  "name": "面料信息",
+  "fields": [
+    {
+      "label": "面料名称",
+      "type": "text",
+      "required": true
+    },
+    {
+      "label": "面料供应商",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "门幅",
+      "type": "number",
+      "required": false
+    },
+    {
+      "label": "单价",
+      "type": "number",
+      "required": false
+    },
+    {
+      "label": "单位",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "成分",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "克重",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "用途",
+      "type": "combocheck",
+      "required": false
+    }
+  ],
+  "count": 8
+}

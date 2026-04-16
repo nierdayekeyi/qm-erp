@@ -1,0 +1,11 @@
+{
+  "name": "执行标准管理",
+  "fields": [
+    {
+      "label": "执行标准名称",
+      "type": "text",
+      "required": true
+    }
+  ],
+  "count": 1
+}

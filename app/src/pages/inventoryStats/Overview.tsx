@@ -1,0 +1,55 @@
+import CrudPage, { CrudConfig } from '@/components/CrudPage';
+
+const config: CrudConfig = {
+  title: '库存预警概览',
+  tableName: 'inv_stats_overview',
+  columns: [
+    { key: 'warehouse', label: '仓库', sortable: false },
+    { key: 'category', label: '物料类别', sortable: false },
+    { key: 'itemCode', label: '物料编码', sortable: false },
+    { key: 'itemName', label: '物料名称', sortable: false },
+    { key: 'minQty', label: '最低库存', sortable: false },
+    { key: 'maxQty', label: '最高库存', sortable: false },
+    { key: 'currentQty', label: '当前库存', sortable: false },
+    { key: 'shortage', label: '短缺量', sortable: false },
+    { key: 'surplus', label: '过剩量', sortable: false },
+    { key: 'unit', label: '单位', sortable: false },
+    { key: 'remark', label: '备注', sortable: false },
+  ],
+  formFields: [
+    { key: 'warehouse', label: '仓库',
+    },
+    { key: 'category', label: '物料类别',
+    },
+    { key: 'itemCode', label: '物料编码',
+    },
+    { key: 'itemName', label: '物料名称',
+    },
+    { key: 'minQty', label: '最低库存',
+    type: 'number',
+    },
+    { key: 'maxQty', label: '最高库存',
+    type: 'number',
+    },
+    { key: 'currentQty', label: '当前库存',
+    type: 'number',
+    },
+    { key: 'shortage', label: '短缺量',
+    type: 'number',
+    },
+    { key: 'surplus', label: '过剩量',
+    type: 'number',
+    },
+    { key: 'unit', label: '单位',
+    },
+    { key: 'remark', label: '备注',
+    type: 'textarea',
+    },
+  ],
+  showExport: false,
+  defaultSortKey: "warehouse",
+};
+
+export default function Page() {
+  return <CrudPage config={config} />;
+}

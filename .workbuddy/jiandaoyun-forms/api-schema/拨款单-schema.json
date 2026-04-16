@@ -1,0 +1,281 @@
+{
+  "_id": "69b9093270ed57cfc8a4321f",
+  "appId": "69b9093170ed57cfc8a431cf",
+  "entryId": "5b29f82f1e7fea30f2b7696a",
+  "name": "拨款单",
+  "content": {
+    "items": [
+      {
+        "description": null,
+        "label": "日期时间",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "datetime",
+          "widgetName": "_widget_1529476810689",
+          "format": "yyyy-MM-dd HH:mm:ss",
+          "value": "today",
+          "rely": null
+        }
+      },
+      {
+        "description": null,
+        "label": "记账人",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "user",
+          "widgetName": "_widget_1529476810672",
+          "value": {
+            "_id": "100000000000000000000001",
+            "nickname": "当前用户"
+          },
+          "noRepeat": false,
+          "limit": {},
+          "valueOption": 0
+        }
+      },
+      {
+        "description": null,
+        "label": "事由",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "combo",
+          "widgetName": "_widget_1529476810493",
+          "colorEnable": false,
+          "items": [
+            {
+              "text": "公司内资金调拨",
+              "value": "公司内资金调拨",
+              "selected": true
+            },
+            {
+              "text": "其他",
+              "value": "其他"
+            }
+          ]
+        }
+      },
+      {
+        "description": "",
+        "label": "付款账号",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "combo",
+          "widgetName": "_widget_1529476810560",
+          "colorEnable": false,
+          "async": {
+            "data": {
+              "field": "_widget_1529375285633",
+              "formId": "5b25079ae2241f447560896c"
+            }
+          },
+          "rely": null
+        }
+      },
+      {
+        "description": "",
+        "label": "收款账号",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "combo",
+          "widgetName": "_widget_1529559529094",
+          "colorEnable": false,
+          "async": {
+            "data": {
+              "field": "_widget_1529375285633",
+              "formId": "5b25079ae2241f447560896c"
+            }
+          },
+          "rely": null
+        }
+      },
+      {
+        "description": null,
+        "label": "付款金额",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": false,
+          "type": "number",
+          "widgetName": "_widget_1529476810587",
+          "displayMode": "number"
+        }
+      },
+      {
+        "description": null,
+        "label": "备注",
+        "labelHidden": false,
+        "lineWidth": 12,
+        "widget": {
+          "visible": true,
+          "enable": true,
+          "allowBlank": true,
+          "type": "text",
+          "widgetName": "_widget_1529477172046",
+          "noRepeat": false
+        }
+      }
+    ],
+    "type": "form",
+    "validators": [],
+    "submitRule": 1,
+    "widget_submit_rules": {},
+    "fieldShowRules": [],
+    "subformFieldShowRules": {},
+    "layout": "normal",
+    "field_layout": [
+      "_widget_1529476810689",
+      "_widget_1529476810672",
+      "_widget_1529476810493",
+      "_widget_1529476810560",
+      "_widget_1529559529094",
+      "_widget_1529476810587",
+      "_widget_1529477172046"
+    ],
+    "layout_fields": []
+  },
+  "attr": {
+    "isPublic": false,
+    "hasExtParams": false,
+    "extParams": [],
+    "hasCoop": true,
+    "hasFlow": false,
+    "hasCache": false,
+    "parent": "5aa5f6ad75165e5939b03dc6",
+    "comment": {
+      "enable": true,
+      "channels": [
+        "site"
+      ]
+    },
+    "mobileLayout": {
+      "label": {
+        "layout": "vertical"
+      },
+      "description": {
+        "visible": true
+      }
+    },
+    "pcLayout": {
+      "label": {
+        "layout": "vertical"
+      },
+      "description": {
+        "visible": true
+      },
+      "input": {
+        "width": "normal"
+      }
+    },
+    "formEvents": [],
+    "submit_btn": {},
+    "draft_btn": {},
+    "maxWidgetCount": 500,
+    "flow": {
+      "verId": 0,
+      "designVer": [],
+      "versions": []
+    },
+    "isPublicData": false,
+    "publicOptAuth": {}
+  },
+  "is_system_form": false,
+  "dataPermOperations": [
+    {
+      "value": "read",
+      "text": "查看"
+    },
+    {
+      "value": "create",
+      "text": "添加"
+    },
+    {
+      "value": "copy",
+      "text": "复制"
+    },
+    {
+      "value": "update",
+      "text": "编辑"
+    },
+    {
+      "value": "delete",
+      "text": "删除"
+    },
+    {
+      "value": "batch_print",
+      "text": "批量打印"
+    },
+    {
+      "value": "batch_update",
+      "text": "批量修改"
+    },
+    {
+      "value": "import",
+      "text": "导入"
+    },
+    {
+      "value": "export",
+      "text": "导出"
+    }
+  ],
+  "optAuthConfigPerm": {
+    "_widget_1529476810689": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1529476810672": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1529476810493": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1529476810560": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1529559529094": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1529476810587": {
+      "visible": true,
+      "editable": true
+    },
+    "_widget_1529477172046": {
+      "visible": true,
+      "editable": true
+    }
+  },
+  "printList": [
+    {
+      "id": "system",
+      "name": "系统打印"
+    }
+  ],
+  "canSearchAllFields": true,
+  "relationshipList": [],
+  "syncFields": {}
+}

@@ -1,0 +1,11 @@
+{
+  "name": "加工厂管理-schema",
+  "fields": [],
+  "raw_key": [
+    "_id",
+    "appId",
+    "entryId",
+    "name",
+    "content"
+  ]
+}

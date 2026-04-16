@@ -1,0 +1,46 @@
+{
+  "name": "收款单",
+  "fields": [
+    {
+      "label": "日期时间",
+      "type": "datetime",
+      "required": true
+    },
+    {
+      "label": "事由",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "单位类型",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "付款单位",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "收款账号",
+      "type": "combo",
+      "required": true
+    },
+    {
+      "label": "收款金额",
+      "type": "number",
+      "required": true
+    },
+    {
+      "label": "应收金额",
+      "type": "text",
+      "required": false
+    },
+    {
+      "label": "备注",
+      "type": "text",
+      "required": false
+    }
+  ],
+  "count": 8
+}

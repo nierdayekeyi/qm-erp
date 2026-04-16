@@ -1,0 +1,17 @@
+{
+  "name": "发货账本",
+  "fields": [
+    {
+      "label": "发货经手人当前用户",
+      "required": false
+    },
+    {
+      "label": "发货经手人",
+      "required": false
+    },
+    {
+      "label": "日期时间",
+      "required": true
+    }
+  ]
+}
