@@ -1,1 +1,0 @@
-import{j as r}from"./index-CS3MfiYF.js";import{A as t,S as o}from"./AggregatePage-Da157UCB.js";import"./vendor-react-CZYYmKVy.js";import"./vendor-libs-DF5wnpzC.js";import"./db-BpcRXjUt.js";function s(){return r.jsx(t,{config:o.订货明细表_财务})}export{s as default};

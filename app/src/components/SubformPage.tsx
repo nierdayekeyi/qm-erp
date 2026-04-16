@@ -1,11 +1,12 @@
 // 支持主表 + 子表（多行明细）的通用 CRUD 页面组件
 import { useState, useEffect, useCallback, useMemo } from 'react';
-import { Search, Plus, Download, Pencil, Trash2, ChevronLeft, ChevronRight, X, PlusCircle } from 'lucide-react';
+import { Search, Plus, Download, Pencil, Trash2, ChevronLeft, ChevronRight, X, PlusCircle, Maximize2, Minimize2 } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogFooter } from '@/components/ui/dialog';
 import { Label } from '@/components/ui/label';
+import { Drawer, DrawerContent, DrawerHeader, DrawerTitle, DrawerClose } from '@/components/ui/drawer';
 import { dbGetAll, dbPut, dbDelete } from '@/lib/db';
 import { generateBillNo, calculateSubformTotal, calculateSubformAmount, handleReturnLinkage, BILL_PREFIX } from '@/lib/erp-service';
 
@@ -163,10 +164,12 @@ function SubformEditor({
   config,
   rows,
   onChange,
+  onMaximize,
 }: {
   config: SubformConfig;
   rows: Record<string, any>[];
   onChange: (rows: Record<string, any>[]) => void;
+  onMaximize?: () => void;
 }) {
   const addRow = () => onChange([...rows, emptyRow(config.fields)]);
   const removeRow = (idx: number) => onChange(rows.filter((_, i) => i !== idx));
@@ -181,10 +184,18 @@ function SubformEditor({
     <div className="mt-4 border rounded-md overflow-hidden">
       <div className="flex items-center justify-between bg-blue-50 px-4 py-2 border-b">
         <span className="text-sm font-semibold text-blue-700">{config.label}</span>
-        <Button type="button" variant="outline" size="sm" className="gap-1 h-7 text-xs" onClick={addRow}>
-          <PlusCircle className="w-3.5 h-3.5" />
-          添加行
-        </Button>
+        <div className="flex items-center gap-1">
+          {onMaximize && (
+            <Button type="button" variant="ghost" size="sm" className="gap-1 h-7 text-xs px-2" onClick={onMaximize}>
+              <Maximize2 className="w-3.5 h-3.5" />
+              全屏
+            </Button>
+          )}
+          <Button type="button" variant="outline" size="sm" className="gap-1 h-7 text-xs" onClick={addRow}>
+            <PlusCircle className="w-3.5 h-3.5" />
+            添加行
+          </Button>
+        </div>
       </div>
 
       {rows.length === 0 ? (
@@ -236,6 +247,84 @@ function SubformEditor({
   );
 }
 
+// ── 子表全屏抽屉 ────────────────────────────────────────────────
+
+function SubformDrawer({ config, rows, onChange, open, onClose }: {
+  config: SubformConfig;
+  rows: Record<string, any>[];
+  onChange: (rows: Record<string, any>[]) => void;
+  open: boolean;
+  onClose: () => void;
+}) {
+  const addRow = () => onChange([...rows, emptyRow(config.fields)]);
+  const removeRow = (idx: number) => onChange(rows.filter((_, i) => i !== idx));
+  const updateRow = (idx: number, key: string, val: any) => {
+    const next = rows.map((r, i) => i === idx ? { ...r, [key]: val } : r);
+    onChange(next);
+  };
+
+  return (
+    <Drawer open={open} onOpenChange={(o) => !o && onClose()}>
+      <DrawerContent direction="right" className="data-[vaul-drawer-direction=right]:w-full data-[vaul-drawer-direction=right]:max-w-full data-[vaul-drawer-direction=right]:sm:max-w-full">
+        <DrawerHeader className="flex flex-row items-center justify-between">
+          <DrawerTitle className="text-blue-700">{config.label}</DrawerTitle>
+          <div className="flex items-center gap-2">
+            <Button type="button" variant="outline" size="sm" className="gap-1 h-8 text-xs" onClick={addRow}>
+              <PlusCircle className="w-3.5 h-3.5" />
+              添加行
+            </Button>
+            <DrawerClose asChild>
+              <Button type="button" variant="ghost" size="sm" className="h-8 text-xs">
+                <X className="w-4 h-4 mr-1" />
+                关闭
+              </Button>
+            </DrawerClose>
+          </div>
+        </DrawerHeader>
+        <div className="flex-1 overflow-auto p-4">
+          {rows.length === 0 ? (
+            <div className="py-12 text-center text-gray-400">暂无明细，点击"添加行"</div>
+          ) : (
+            <div className="overflow-auto max-h-[calc(100vh-120px)]">
+              <table className="w-full text-xs border-collapse">
+                <thead className="sticky top-0">
+                  <tr className="bg-blue-50 border-b">
+                    <th className="px-3 py-3 text-left text-gray-600 w-10 font-medium">#</th>
+                    {config.fields.map(f => (
+                      <th key={f.key} className="px-3 py-3 text-left text-gray-600 font-medium whitespace-nowrap"
+                          style={f.width ? { minWidth: f.width } : { minWidth: 100 }}>
+                        {f.label}{f.required && <span className="text-red-500 ml-0.5">*</span>}
+                      </th>
+                    ))}
+                    <th className="px-3 py-3 text-center text-gray-600 w-10 font-medium"></th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {rows.map((row, idx) => (
+                    <tr key={row._rowId || idx} className="border-b hover:bg-gray-50">
+                      <td className="px-3 py-2 text-gray-400 text-center">{idx + 1}</td>
+                      {config.fields.map(f => (
+                        <td key={f.key} className="px-2 py-2">
+                          <FieldInput field={f} value={row[f.key]} onChange={v => updateRow(idx, f.key, v)} />
+                        </td>
+                      ))}
+                      <td className="px-3 py-2 text-center">
+                        <button type="button" onClick={() => removeRow(idx)} className="text-red-400 hover:text-red-600">
+                          <X className="w-4 h-4" />
+                        </button>
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          )}
+        </div>
+      </DrawerContent>
+    </Drawer>
+  );
+}
+
 // ── 主组件 ──────────────────────────────────────────────────────
 
 export default function SubformPage({
@@ -257,7 +346,8 @@ export default function SubformPage({
   const [dialogOpen, setDialogOpen] = useState(false);
   const [editingItem, setEditingItem] = useState<any>(null);
   const [formData, setFormData] = useState<Record<string, any>>({});
-  const [subRows, setSubRows] = useState<Record<string, any>[]>([]);
+  const [subRows, setSubRows] = useState<Record<string, any>>([]);
+  const [subformMaximized, setSubformMaximized] = useState(false);
   const [page, setPage] = useState(1);
   const pageSize = 20;
 
@@ -574,6 +664,16 @@ export default function SubformPage({
             config={subform}
             rows={subRows}
             onChange={setSubRows}
+            onMaximize={() => setSubformMaximized(true)}
+          />
+
+          {/* 子表全屏抽屉 */}
+          <SubformDrawer
+            config={subform}
+            rows={subRows}
+            onChange={setSubRows}
+            open={subformMaximized}
+            onClose={() => setSubformMaximized(false)}
           />
 
           <DialogFooter className="mt-4">

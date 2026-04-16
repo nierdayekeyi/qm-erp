@@ -1,0 +1,1 @@
+import{j as r}from"./index-CEBdzR3D.js";import{A as t,S as o}from"./AggregatePage-_l6Nju3t.js";import"./vendor-react-CZYYmKVy.js";import"./vendor-libs-p9vE_ngd.js";import"./db-BpcRXjUt.js";function s(){return r.jsx(t,{config:o.退货明细表_财务})}export{s as default};
