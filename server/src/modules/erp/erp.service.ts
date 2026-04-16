@@ -203,11 +203,13 @@ export class ErpService {
     // 优先用 Prisma 模型查（固定表）
     const model = this.getModelName(table);
     const hasModel = !!this.prisma[model];
+    // 去掉分页参数，只留过滤条件
+    const { page, pageSize, ...where } = query;
     console.log('[DEBUG] table:', table, 'model:', model, 'hasModel:', hasModel);
     if (hasModel) {
       // @ts-ignore
       return this.prisma[model].findMany({
-        where: query,
+        where,
         orderBy: { createdAt: 'desc' },
       });
     }

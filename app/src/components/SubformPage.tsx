@@ -375,7 +375,7 @@ export default function SubformPage({
       const json = await res.json();
       // 过滤出客户类型（单位类型 = '客户'，可配置）
       const customers = (Array.isArray(json) ? json : []).filter(
-        (c: any) => c['单位类型'] === (selectCustomerConfig?.contactType ?? '客户')
+        (c: any) => c.contactType === '客户'
       );
       setCustomerList(customers);
     } catch {
@@ -390,12 +390,7 @@ export default function SubformPage({
       setFormData(prev => {
         const next = { ...prev };
         Object.entries(selectCustomerConfig.fills).forEach(([formKey, apiKey]) => {
-          let val = c[apiKey] ?? '';
-          // 城市字段是 {province, city} 对象，取 city 字段
-          if (formKey === '城市' && typeof val === 'object' && val !== null) {
-            val = val.city ?? val.province ?? '';
-          }
-          next[formKey] = val;
+          next[formKey] = c[apiKey] ?? '';
         });
         return next;
       });

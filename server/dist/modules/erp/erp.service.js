@@ -184,10 +184,11 @@ let ErpService = class ErpService {
     async getRecordsByTable(table, query = {}) {
         const model = this.getModelName(table);
         const hasModel = !!this.prisma[model];
+        const { page, pageSize, ...where } = query;
         console.log('[DEBUG] table:', table, 'model:', model, 'hasModel:', hasModel);
         if (hasModel) {
             return this.prisma[model].findMany({
-                where: query,
+                where,
                 orderBy: { createdAt: 'desc' },
             });
         }
