@@ -371,11 +371,11 @@ export default function SubformPage({
     setCustomerSearch('');
     setCustomerLoading(true);
     try {
-      const res = await fetch('/api/crud/basic_contacts');
+      const res = await fetch('/api/crud/往来单位?pageSize=999');
       const json = await res.json();
-      // 过滤出客户类型
+      // 过滤出客户类型（单位类型 = '客户'，可配置）
       const customers = (Array.isArray(json) ? json : []).filter(
-        (c: any) => c.contactType === '客户'
+        (c: any) => c['单位类型'] === (selectCustomerConfig?.contactType ?? '客户')
       );
       setCustomerList(customers);
     } catch {
@@ -390,7 +390,12 @@ export default function SubformPage({
       setFormData(prev => {
         const next = { ...prev };
         Object.entries(selectCustomerConfig.fills).forEach(([formKey, apiKey]) => {
-          next[formKey] = c[apiKey] ?? '';
+          let val = c[apiKey] ?? '';
+          // 城市字段是 {province, city} 对象，取 city 字段
+          if (formKey === '城市' && typeof val === 'object' && val !== null) {
+            val = val.city ?? val.province ?? '';
+          }
+          next[formKey] = val;
         });
         return next;
       });

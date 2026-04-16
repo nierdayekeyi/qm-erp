@@ -1,0 +1,1 @@
+import{j as t}from"./index-D5u1TQk1.js";import{C as r}from"./ChartPage-C0WNBvWb.js";import"./vendor-react-CZYYmKVy.js";import"./vendor-libs-p9vE_ngd.js";import"./db-BpcRXjUt.js";function p(){return t.jsx(r,{title:"生产分析"})}export{p as default};

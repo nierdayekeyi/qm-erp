@@ -64,12 +64,18 @@ export default function Page() {
       subform={subformConfig}
       listFields={listFields}
       selectCustomerConfig={{
+        // 数据源：往来单位（/api/crud/往来单位）
+        // 过滤：单位类型 = '客户'
+        contactType: '客户',
         fills: {
-          '客户名称': 'name',
-          '客户品牌': 'brand',
-          '城市': 'city',
-          '手机号码': 'phone',
-          '是否现金客户': 'cashCustomer',
+          '单位名称': '单位名称',    // 往来单位.单位名称
+          '客户名称': '名称缩写',   // 往来单位.名称缩写（简称）
+          '客户品牌': '品牌',       // 往来单位.品牌
+          '城市': '城市',           // 往来单位.城市
+          '手机号码': '手机号',     // 往来单位.手机号
+          '是否现金客户': '是否现金客户', // 往来单位.是否现金客户
+          '跟单组': '设置跟单组',   // 往来单位.设置跟单组
+          '门店': '联系地址',       // 往来单位.联系地址
         },
       }}
       erpHooks={{
